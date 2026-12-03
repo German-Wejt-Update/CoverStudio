@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/German-Wejt-Update/CoverStudio?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK&style=for-the-badge&color=7c4dff" alt="Скачать APK"></a>
+  <a href="https://github.com/German-Wejt-Update/CoverStudio/releases/latest"><img src="https://img.shields.io/github/v/release/German-Wejt-Update/CoverStudio?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK&style=for-the-badge&color=7c4dff" alt="Скачать APK"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT">
 </p>
@@ -19,7 +19,7 @@
 Подходит для Steam Deck и других портативок на SteamOS или Bazzite. Приложение **не собирает никаких данных**: ключ SteamGridDB и ключи ИИ хранятся только на вашем устройстве.
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Скачать последнюю версию</b></a>
+  <a href="https://github.com/German-Wejt-Update/CoverStudio/releases/latest"><b>⬇ Скачать последнюю версию</b></a>
 </p>
 
 ## Как это выглядит
@@ -69,7 +69,7 @@
 
 ## Установка
 
-1. Откройте **[последний релиз](../../releases/latest)** и скачайте `CoverStudio_<версия>.apk`.
+1. Откройте **[последний релиз](https://github.com/German-Wejt-Update/CoverStudio/releases/latest)** и скачайте `CoverStudio_<версия>.apk`.
 2. Откройте файл на телефоне или планшете и разрешите установку из этого источника.
 
 **Обновление:** установите новый APK поверх старого — все проекты сохранятся. Потом удалите старый APK-файл из загрузок.
@@ -118,7 +118,7 @@ Works for Steam Deck and other SteamOS or Bazzite handhelds. The app **collects 
 - **16 languages.**
 
 ### Install
-1. Open the **[latest release](../../releases/latest)** and download `CoverStudio_<version>.apk`.
+1. Open the **[latest release](https://github.com/German-Wejt-Update/CoverStudio/releases/latest)** and download `CoverStudio_<version>.apk`.
 2. Open it on your phone or tablet and allow installs from this source.
 
 **Updating:** install the new APK over the old one — your projects are kept. Then delete the old APK file from Downloads.
