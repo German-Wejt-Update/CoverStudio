@@ -1,0 +1,1059 @@
+Открываю ваш профиль…	Odpiram tvoj profil…
+Не нашёл ссылку на профиль — откройте его в меню сайта (аватар справа вверху).	Povezave do profila ni mogoče najti — odpri ga v meniju strani (avatar zgoraj desno).
+вход через Steam · ключ подхватится сам	prijava s Steamom · ključ se prevzame samodejno
+сайт	stran
+Страница ключа	Stran s ključem
+Главная сайта	Domača stran
+Вставить ключ из буфера	Prilepi ključ iz odložišča
+Мой профиль	Moj profil
+Ваш профиль SteamGridDB · загрузки, избранное, коллекции	Tvoj profil SteamGridDB · nalaganja, priljubljene, zbirke
+Ключ SteamGridDB уже сохранён ✓ Загружать можно здесь кнопкой сайта «Add Images» — ваши файлы лежат в «Загрузки/SteamGrid».	Ključ SteamGridDB je že shranjen ✓ Nalagaš lahko tukaj z gumbom strani «Add Images» — tvoje datoteke so v «Downloads/SteamGrid».
+Войдите через Steam на сайте. Когда откроется страница «API», ключ подхватится сам (если ключа нет — нажмите на сайте кнопку создания ключа).	Na strani se prijavi s Steamom. Ko se odpre stran «API», se ključ prevzame samodejno (če ključa še ni, pritisni gumb strani za ustvarjanje ključa).
+Кнопка сайта «Add Images» открывает выбор файлов — готовые обложки лежат в «Загрузки/SteamGrid».	Gumb strani «Add Images» odpre izbiro datotek — končane naslovnice so v «Downloads/SteamGrid».
+В буфере нет ключа — скопируйте его на странице «API» сайта.	V odložišču ni ključa — kopiraj ga na strani «API».
+Страница ключа открыта, но ключ не виден — создайте его кнопкой на сайте или скопируйте и нажмите «Вставить ключ из буфера».	Stran s ključem je odprta, a ključa ni videti — ustvari ga z gumbom strani ali ga kopiraj in pritisni «Prilepi ključ iz odložišča».
+Проверяю ключ…	Preverjam ključ…
+Ключ найден, но сайт его не принял — попробуйте создать новый.	Ključ najden, a ga je stran zavrnila — poskusi ustvariti novega.
+Вход выполнен ✓ Ключ API получен и сохранён на телефоне.	Prijavljen ✓ Ključ API prejet in shranjen na tej napravi.
+SteamGridDB: вход выполнен	SteamGridDB: prijavljen
+Добавить своё	Dodaj svoje
+Добавить	Dodaj
+без игры — выберите игру в Библиотеке, чтобы загружать на сайт	ni igre — izberi igro v Igrah za nalaganje na stran
+Фото	Fotografija
+Рамка	Okvir
+Лого	Logotip
+Картинка получена — выберите, под какой формат её подогнать.	Slika prejeta — izberi format, ki mu jo prilagodimo.
+Под какой формат?	Kateri format?
+неактивна, пока не выбран формат	neaktivno, dokler ni izbran format
+Сначала выберите фигуру сверху	Najprej zgoraj izberi obliko
+от неё зависит размер и форма кадра	ta določa velikost in obliko slike
+лого игры отдельным файлом	logotip igre kot ločena datoteka
+лучше PNG с прозрачным фоном	najbolje je PNG s prozornim ozadjem
+лишние прозрачные поля обрежутся сами	odvečni prozorni robovi se obrežejo samodejno
+лого встанет поверх 	logotip gre čez 
+положение и размер — в конструкторе	položaj in velikost — v urejevalniku
+Добавить лого	Dodaj logotip
+своя рамка для 	tvoj lastni okvir za 
+нужен PNG с прозрачным окном	potreben je PNG s prozornim oknom
+подгонится без растяжения	prilagojeno brez raztegovanja
+Добавить рамку	Dodaj okvir
+лучше фото от 	najbolje fotografija od 
+ px в ширину	 px širine
+лишние поля обрежутся сами	odvečni robovi se obrežejo samodejno
+пропорции сохранятся, ничего не растянется	razmerja ostanejo, nič se ne raztegne
+Добавить фото	Dodaj fotografijo
+Создать	Ustvari
+Повторить сейчас	Poskusi zdaj
+Сервис завис — открыта новая сессия, продолжаю с последним запросом	Storitev je obstala — odprta je nova seja, nadaljujemo z zadnjo zahtevo
+Открываю новую сессию…	Odpiram novo sejo…
+Новая сессия	Nova seja
+Повторить	Poskusi znova
+Думаю…	Razmišljam…
+Рисую картинку…	Rišem sliko…
+ — не вышло после нескольких попыток	 — ni uspelo po več poskusih
+ — перезапускаю с последним запросом	 — znova zaganjam z zadnjo zahtevo
+Сбой: 	Napaka: 
+ — перезапускаю	 — znova zaganjam
+Отменено	Preklicano
+Сервис завис (нет ответа)	Storitev je obstala (ni odgovora)
+Связь оборвалась	Povezava je prekinjena
+Нет ключа Gemini — добавьте бесплатный ключ в разделе «Чат ИИ → Подключение»	Ni ključa Gemini — dodaj brezplačen ključ v «Klepet AI → Povezava»
+Пустой ответ	Prazen odgovor
+Нет ключа Pollinations — нажмите «Подключить бесплатный ИИ»	Ni ključa Pollinations — pritisni «Poveži brezplačni AI»
+Нет ключа OpenAI — добавьте его в разделе «Чат ИИ → Подключение»	Ni ključa OpenAI — dodaj ga v «Klepet AI → Povezava»
+Ключ Pollinations не подходит — подключите заново («Чат ИИ → Подключение»)	Ključ Pollinations ne deluje — poveži znova («Klepet AI → Povezava»)
+Бесплатный лимит Pollinations на сегодня закончился — жду пополнения	Današnja brezplačna omejitev Pollinations je porabljena — čakam na obnovitev
+Модель «	Model «
+» не найдена у Pollinations — очистите поле модели	» ni najden pri Pollinations — izprazni polje modela
+Нет ключа OpenAI для картинок	Ni ključa OpenAI za slike
+Пришла не картинка	Odgovor ni bil slika
+OpenAI: на счёте нет средств (insufficient_quota)	OpenAI: na računu ni sredstev (insufficient_quota)
+Лимит сервиса ИИ — пауза, потом продолжу сам	Omejitev storitve AI — premor, nadaljeval bom sam
+Сервис ИИ перегружен — подожду	Storitev AI je preobremenjena — čakam
+Разговор слишком длинный — сокращаю	Pogovor je predolg — krajšam ga
+Ключ OpenAI не подходит — проверьте его в «Подключении»	Ključ OpenAI ne deluje — preveri ga v «Povezava»
+ИИ: 	AI: 
+ошибка 	napaka 
+Лимит Google — пауза, потом продолжу сам	Omejitev Googla — premor, nadaljeval bom sam
+Сервис Google перегружен — подожду	Googlova storitev je preobremenjena — čakam
+Модель недоступна — пробую другую	Model ni na voljo — poskušam drugega
+Ключ Gemini не подходит — проверьте его в «Подключении»	Ključ Gemini ne deluje — preveri ga v «Povezava»
+Google отказал в доступе: 	Google je zavrnil dostop: 
+Для картинок нужен бесплатный ключ Pollinations — добавьте его в «Чат ИИ → Подключение»	Za slike je potreben brezplačen ključ Pollinations — dodaj ga v «Klepet AI → Povezava»
+Бесплатный лимит картинок закончился — жду пополнения	Brezplačna omejitev slik je porabljena — čakam na obnovitev
+Генератор просит подождать (кулдаун)	Generator prosi za čakanje (premor)
+Генератор перегружен — подожду	Generator je preobremenjen — čakam
+Генератор: ошибка 	Generator: napaka 
+Нет ключа Google для картинок	Ni ključa Google za slike
+Повтор без пропорций	Poskušam znova brez razmerja stranic
+Google не вернул картинку	Google ni vrnil slike
+Кто отвечает в чате	Kdo odgovarja v klepetu
+Pollinations · бесплатно	Pollinations · brezplačno
+Google Gemini · бесплатно	Google Gemini · brezplačno
+OpenAI · платный ключ	OpenAI · plačljiv ključ
+Подключить бесплатно (GitHub / почта)	Poveži brezplačno (GitHub / e-pošta)
+Войти / зарегистрироваться в OpenAI	Prijava / registracija pri OpenAI
+Войти в Google AI Studio	Prijava v Google AI Studio
+Вход прямо в приложении — ключ API подхватится сам. Или вставьте его вручную:	Prijavi se kar v aplikaciji — ključ API se prevzame samodejno. Ali ga prilepi ročno:
+Pollinations — бесплатный сервис: один ключ и для чата, и для картинок (Flux). Есть дневной бесплатный лимит — при упоре чат подождёт и продолжит сам.	Pollinations je brezplačna storitev: en ključ za klepet in slike (Flux). Obstaja dnevna brezplačna omejitev — ko je porabljena, klepet počaka in nadaljuje sam.
+Ключ Pollinations (sk_…)	Ključ Pollinations (sk_…)
+Модель чата (пусто = openai):	Model klepeta (prazno = openai):
+Ключ из platform.openai.com → API keys. Запросы оплачиваются с вашего счёта OpenAI.	Ključ s platform.openai.com → API keys. Zahteve se plačajo z računa OpenAI.
+Ключ OpenAI (sk-…)	Ključ OpenAI (sk-…)
+Получить ключ OpenAI	Pridobi ključ OpenAI
+Модель (пусто = gpt-4o-mini):	Model (prazno = gpt-4o-mini):
+Бесплатный ключ Google AI Studio (нужен аккаунт Google). Лимиты бесплатные, при упоре чат сам подождёт и продолжит.	Brezplačen ključ Google AI Studio (potreben je račun Google). Omejitve so brezplačne; ko so porabljene, klepet počaka in nadaljuje sam.
+Ключ Gemini	Ključ Gemini
+Получить ключ Gemini	Pridobi ključ Gemini
+Модель (пусто = автоматически):	Model (prazno = samodejno):
+✓ Ключ указан — чат готов	✓ Ključ nastavljen — klepet je pripravljen
+Без ключа чат умеет только рисовать картинки по описанию	Brez ključa lahko klepet le riše slike po opisu
+Кто рисует картинки	Kdo riše slike
+Flux · бесплатно	Flux · brezplačno
+Google · платный	Google · plačljivo
+OpenAI · платный	OpenAI · plačljivo
+Pollinations (модель Flux): бесплатный ключ на enter.pollinations.ai.	Pollinations (model Flux): brezplačen ključ na enter.pollinations.ai.
+Ключ Pollinations	Ključ Pollinations
+Получить ключ Pollinations	Pridobi ključ Pollinations
+Модель (по умолчанию flux):	Model (privzeto flux):
+Картинки Google («Nano Banana») через API работают только с платным ключом. Можно указать отдельный ключ, иначе берётся ключ Gemini.	Googlove slike («Nano Banana») prek API-ja delujejo le s plačljivim ključem. Nastaviš lahko ločen ključ, sicer se uporabi ključ Gemini.
+Платный ключ Google (необязательно)	Plačljiv ključ Google (neobvezno)
+Используется ключ OpenAI из блока чата. Модель по умолчанию — gpt-image-1.	Uporabi se ključ OpenAI iz bloka klepeta. Privzeti model — gpt-image-1.
+Если сервис завис	Če storitev obstane
+Чат следит за каждым запросом: при зависании или кулдауне он ждёт и сам повторяет последний запрос — переписка не теряется. Бесплатно от Google без ключей: сделайте картинку в приложении Gemini и нажмите «Поделиться» → Cover Studio.	Klepet spremlja vsako zahtevo: če obstane ali naleti na premor, počaka in sam ponovi zadnjo zahtevo — nič se ne izgubi. Brezplačno od Googla brez ključev: ustvari sliko v aplikaciji Gemini in tapni «Deli» → Cover Studio.
+Бесплатный ИИ · Pollinations	Brezplačni AI · Pollinations
+Вход в OpenAI	Prijava v OpenAI
+Вход в Google AI Studio	Prijava v Google AI Studio
+ключ API подхватится сам	ključ API se prevzame samodejno
+Ключи API	Ključi API
+Регистрация	Registracija
+Баланс	Stanje
+Ключ уже сохранён ✓ Можно создать новый — он заменит старый.	Ključ je že shranjen ✓ Ustvariš lahko novega — zamenjal bo starega.
+Бесплатно: войдите через GitHub (или почту) и нажмите создание ключа (Secret key). Ключ подхватится сам — он один на чат и на картинки.	Brezplačno: prijavi se z GitHubom (ali e-pošto) in ustvari ključ (Secret key). Prevzame se samodejno — en ključ za klepet in slike.
+Войдите или зарегистрируйтесь (почта, Microsoft или Apple). Затем «Create new secret key» — ключ подхватится сам. Ответы OpenAI оплачиваются с баланса аккаунта.	Prijavi se ali registriraj (e-pošta, Microsoft ali Apple). Nato «Create new secret key» — ključ se prevzame samodejno. Odgovori OpenAI se plačajo iz stanja na računu.
+Войдите в Google и нажмите «Create API key» — ключ подхватится сам. Если Google не пускает во встроенное окно, создайте ключ в браузере и нажмите «Вставить ключ из буфера».	Prijavi se v Google in pritisni «Create API key» — ključ se prevzame samodejno. Če Google blokira vgrajeno okno, ustvari ključ v brskalniku in pritisni «Prilepi ključ iz odložišča».
+В буфере нет ключа — скопируйте его на странице ключей.	V odložišču ni ključa — kopiraj ga na strani s ključi.
+Нашёл ключ — проверяю…	Ključ najden — preverjam…
+Ключ найден, но сервис его не принял (код 	Ključ najden, a ga je storitev zavrnila (koda 
+). Создайте новый.	). Ustvari novega.
+Ключ сохранён (проверить не удалось — нет связи). Чат переключён на 	Ključ shranjen (preverjanje ni uspelo — ni povezave). Klepet je preklopljen na 
+Готово ✓ Ключ сохранён, чат переключён на 	Končano ✓ Ključ shranjen, klepet je preklopljen na 
+ — и чат, и картинки бесплатно.	 — klepet in slike brezplačno.
+: ключ сохранён	: ključ shranjen
+Игры	Igre
+Конструктор	Urejevalnik
+Библиотека	Knjižnica
+Чат ИИ	Klepet AI
+Экспорт	Izvoz
+Профиль	Profil
+Настройки	Nastavitve
+Поиск	Iskanje
+Недавние	Nedavno
+Логотип	Logotip
+Текст	Besedilo
+Анимация	Animacija
+Рамки	Okvirji
+Логотипы игр	Logotipi iger
+Шаблоны лого	Predloge logotipov
+Анимации лого	Animacije logotipov
+Чат	Klepet
+Подключение	Povezava
+Сохранить	Shrani
+На SteamGridDB	Na SteamGridDB
+Аккаунт	Račun
+Мои загрузки	Moja nalaganja
+Хранилище	Shramba
+О приложении	O aplikaciji
+Найдите игру — обложки, лого и иконки подтянутся с SteamGridDB	Poišči igro — naslovnice, logotipi in ikone prihajajo s SteamGridDB
+Своё фото, рамка или лого: выберите размер, приложение подгонит без растяжения	Tvoja fotografija, okvir ali logotip: izberi velikost, aplikacija jo prilagodi brez raztegovanja
+Фото + рамка + лого + анимация, живой предпросмотр	Fotografija + okvir + logotip + animacija, sprotni predogled
+Рамки всех платформ, логотипы, шаблоны и анимации лого	Okvirji za vse platforme, logotipi, predloge in animacije logotipov
+Gemini или OpenAI: картинки и советы прямо в чате	Gemini ali OpenAI: slike in nasveti kar v klepetu
+PNG и анимированный APNG для Steam Deck	PNG in animirani APNG za Steam Deck
+Вход на SteamGridDB через Steam	Prijava v SteamGridDB s Steamom
+Анимация по умолчанию, хранилище, версия	Privzeta animacija, shramba, različica
+◆  Проект не выбран	◆  Ni izbranega projekta
+Лого готово	Logotip je pripravljen
+Анимировать лого шаблоном или сразу поставить на обложку?	Animiraš logotip s predlogo ali ga takoj postaviš na naslovnico?
+Анимировать	Animiraj
+На обложку	Na naslovnico
+Поделиться → Cover Studio	Deli → Cover Studio
+Не удалось открыть картинку	Slike ni bilo mogoče odpreti
+Выберите картинку	Izberi sliko
+Нет приложения для выбора картинок	Ni aplikacije za izbiro slik
+Файл для SteamGridDB	Datoteka za SteamGridDB
+Готовые обложки — в папке Загрузки/SteamGrid	Končane naslovnice so v mapi Downloads/SteamGrid
+Нет приложения для выбора файлов	Ni aplikacije za izbiro datotek
+Не удалось прочитать файл	Datoteke ni bilo mogoče prebrati
+Отмена	Prekliči
+Позже	Pozneje
+Не удалось открыть ссылку	Povezave ni bilo mogoče odpreti
+Без анимации	Brez animacije
+Блёстки	Bleščice
+Искры	Žerjavica
+Дождь	Dež
+Снег	Sneg
+Блик	Sijaj
+Свечение лого	Žarenje logotipa
+Мерцание	Utripanje
+Плавный зум	Počasni zoom
+Своя рамка	Lasten okvir
+Подгонка фото	Prilagoditev fotografije
+Открываю картинку…	Odpiram sliko…
+Сохранить лого	Shrani logotip
+Сохранить рамку	Shrani okvir
+Сохранить в 	Shrani v 
+Это не картинка или формат не поддерживается	To ni slika ali format ni podprt
+Ваше фото · 	Tvoja fotografija · 
+Пропорции не меняются — ничего не растягивается и не сплющивается	Razmerja se ne spremenijo — nič se ne raztegne ali stisne
+Если форма не совпадает:	Če se oblika ne ujema:
+Целиком	Cela
+Обрезать по фокусу	Obreži na fokus
+Цвет фона	Barva ozadja
+Рамка подгоняется под 	Okvir se prilagodi na 
+ обрезкой без растяжения. Прозрачные места рамки останутся прозрачными.	 z obrezovanjem, brez raztegovanja. Prozorni deli okvirja ostanejo prozorni.
+Результат · 	Rezultat · 
+Пропорции сохранены	Razmerja ohranjena
+Качественное масштабирование (Lanczos)	Kakovostno skaliranje (Lanczos)
+Фото целиком, по краям — размытое продолжение	Cela fotografija, zamegljeno podaljšani robovi
+Кадр по фокусу — двигайте рамку пальцем, щипок — масштаб	Obrez na fokus — povleci okvir s prstom, uščipni za povečavo
+Прозрачность сохраняется	Prozornost ostane
+Мало пикселей: картинка увеличена в %.1f раза и будет мягче	Malo pikslov: slika se poveča %.1f-krat in bo mehkejša
+Лого · 	Logotip · 
+У картинки нет прозрачного фона. Можно убрать однотонный фон автоматически.	Slika nima prozornega ozadja. Enobarvno ozadje je mogoče samodejno odstraniti.
+Убрать фон	Odstrani ozadje
+Оставить как есть	Pusti tako
+Результат (клетки = прозрачность)	Rezultat (šahovnica = prozornost)
+Лишние прозрачные поля обрезаны	Odvečni prozorni robovi obrezani
+Маленькое лого (	Majhen logotip (
+ px) — на Hero может быть мягким	 px) — na Hero je lahko mehak
+своё лого	lasten logotip
+Лого сохранено	Logotip shranjen
+Не удалось сохранить рамку	Okvirja ni bilo mogoče shraniti
+Рамка добавлена в «Мои»	Okvir dodan v «Moji»
+своё фото	lastna fotografija
+Без стиля	Brez sloga
+Эпоха PS2	Obdobje PS2
+Пиксель-арт	Pikselska umetnost
+Аниме	Anime
+Реализм	Realizem
+Комикс	Strip
+Неон / киберпанк	Neon / cyberpunk
+Хоррор	Grozljivka
+Минимализм	Minimalizem
+Формат: 	Format: 
+Стиль: 	Slog: 
+Новый чат	Nov klepet
+Новый чат?	Nov klepet?
+История и картинки этого чата будут удалены.	Zgodovina in slike tega klepeta bodo izbrisane.
+Очистить	Počisti
+⟳ Новая сессия	⟳ Nova seja
+Новая сессия — как новая вкладка; последний запрос отправлен заново	Nova seja — kot nov zavihek; zadnja zahteva je bila poslana znova
+Pollinations — бесплатно (один ключ на чат и картинки)	Pollinations — brezplačno (en ključ za klepet in slike)
+Google Gemini — бесплатный ключ	Google Gemini — brezplačen ključ
+OpenAI — платный ключ	OpenAI — plačljiv ključ
+Подключить бесплатно	Poveži brezplačno
+Войти в 	Prijava v 
+Опишите изображение	Opiši sliko
+Формат картинки	Format slike
+Стиль	Slog
+  фото прикреплено · убрать	  fotografija priložena · odstrani
+Подключить бесплатный ИИ?	Povežem brezplačni AI?
+Один бесплатный ключ Pollinations — и чат, и картинки. Вход прямо в приложении, ключ подхватится сам.	En brezplačen ključ Pollinations — za klepet in slike. Prijavi se kar v aplikaciji, ključ se prevzame samodejno.
+Подключить	Poveži
+Вот моё фото — что можно сделать для обложки?	Tukaj je moja fotografija — kaj se da iz nje narediti za naslovnico?
+Google (платный ключ)	Google (plačljiv ključ)
+OpenAI (платный ключ)	OpenAI (plačljiv ključ)
+Чат: 	Klepet: 
+нет ключа — запрос сразу идёт в генератор	ni ključa — zahteva gre neposredno generatorju
+ · Картинки: 	 · Slike: 
+Опишите картинку — сделаю её под выбранный формат	Opiši sliko — naredil jo bom v izbranem formatu
+Например: «рыцарь в маске под дождём, тёмные тона». Потом картинку можно оживить эффектом и отправить в конструктор.	Na primer: «zamaskiran vitez v dežju, temni toni». Sliko lahko nato animiraš z učinkom in pošlješ v urejevalnik.
+Подключите ИИ за минуту — вход прямо здесь, ключ подхватится сам. Pollinations бесплатен: один ключ и на чат, и на картинки.	Poveži AI v minuti — prijavi se kar tukaj, ključ se prevzame samodejno. Pollinations je brezplačen: en ključ za klepet in slike.
+Подключить бесплатный ИИ	Poveži brezplačni AI
+Бесплатно в Gemini → «Поделиться» → Cover Studio	Brezplačno v Gemini → «Deli» → Cover Studio
+В 	V 
+Ещё 4 варианта	Še 4 različice
+Оживить: 	Animiraj: 
+Оживить	Animiraj
+Другой формат	Drug format
+Подогнать под	Prilagodi na
+Работаю…	Delam…
+Последний запрос сохранён — продолжу сам с тем же разговором.	Zadnja zahteva je shranjena — isti pogovor bom nadaljeval sam.
+Повтор через 	Ponovni poskus čez 
+   ⟳ Новая сессия	   ⟳ Nova seja
+Отменить	Prekliči
+   Отменить	   Prekliči
+Если сервис завис дольше минуты — чат перезапускается сам	Če storitev obstane za več kot minuto, se klepet sam znova zažene
+Недавние игры	Nedavne igre
+Добавьте Grid и Hero — здесь появится превью	Dodaj Grid in Hero — tukaj se pojavi predogled
+Все	Vse
+пример	primer
+Это пример — пробуйте рамки, лого и анимации. Добавьте свою картинку, и настройки перенесутся на неё.	To je primer — preizkusi okvirje, logotipe in animacije. Dodaj svojo sliko in nastavitve se prenesejo nanjo.
+Своё фото	Lastna fotografija
+С SteamGridDB	S SteamGridDB
+В ИИ	V AI
+Сначала найдите игру	Najprej poišči igro
+Лого: тянуть — двигать · два пальца — размер и поворот · розовые линии — центр	Logotip: vleci za premik · dva prsta — velikost in vrtenje · rožnate črte — sredina
+Готово → в Экспорт	Končano → v izvoz
+Откуда взять лого	Kje dobiti logotip
+Лого на обложке	Logotip na naslovnici
+Без лого	Brez logotipa
+Сменить лого	Zamenjaj logotip
+Положение — как в Steam	Položaj — kot v Steamu
+Готовые места	Pripravljena mesta
+Внизу слева	Spodaj levo
+Сверху по центру	Zgoraj na sredini
+По центру	Sredina
+Внизу по центру	Spodaj na sredini
+Слева ↑90°	Levo ↑90°
+Справа ↓90°	Desno ↓90°
+Слева сверху ↑	Zgoraj levo ↑
+Свободно	Prosto
+Сверху	Zgoraj
+Снизу	Spodaj
+Размер	Velikost
+Прозрачность	Prekrivnost
+Тень / свечение	Senca / žarenje
+Поворот	Vrtenje
+Отступ от края	Odmik od roba
+Лого над рамкой	Logotip nad okvirjem
+Под рамкой	Pod okvirjem
+Сброс	Ponastavi
+Своё PNG	Lasten PNG
+Шаблон	Predloga
+Поиск рамок…	Iskanje okvirjev…
+Фото в окне рамки	Fotografija v oknu okvirja
+В окне	V oknu
+Фото на весь кадр	Fotografija zapolni okvir
+Шаблон коробки с оригинальной полосой платформы: на Wide и Hero полоса сама становится корешком.	Predloga škatle z izvirnim trakom platforme: pri Wide in Hero trak sam postane hrbet.
+Цвет полосы	Barva traku
+А	A
+Надпись на рамке	Besedilo na okvirju
+Значок платформы	Značka platforme
+Вместо надписи можно поставить свою картинку — значок консоли, лого издателя. Она встанет в слот рамки без искажений и будет у этой рамки на всех обложках.	Namesto besedila lahko vstaviš svojo sliko — značko konzole, logotip založnika. Vstavi se v mesto okvirja brez popačenja in ostane na tem okvirju na vseh naslovnicah.
+Загрузить значок	Naloži značko
+Не удалось сохранить значок	Značke ni bilo mogoče shraniti
+Убрать значок	Odstrani značko
++ Своя рамка (PNG)	+ Lasten okvir (PNG)
+PlayStation, Nintendo, Xbox и Steam — шаблоны коробок с оригинальными полосами: полоса, корешок, уголок, рамка со значком и тонкая плашка для больших лого. Для остальных платформ — нарисованные шаблоны со слотом под свой значок.	PlayStation, Nintendo, Xbox in Steam — predloge škatel z izvirnimi trakovi: trak, hrbet, vogal, okvir z značko in tanka ploščica za velike logotipe. Za druge platforme — narisane predloge z mestom za tvojo značko.
+Мои	Moji
+Без рамки	Brez okvirja
+Моя	Moji
+Анимация лого	Animacija logotipa
+Сначала добавьте лого — вкладка «Лого» или «Текст».	Najprej dodaj logotip — zavihek «Logotip» ali «Besedilo».
+Лого сейчас выключено на этой обложке — включите его во вкладке «Лого».	Logotip je na tej naslovnici izklopljen — vklopi ga v zavihku «Logotip».
+Все анимации лого →	Vse animacije logotipov →
+Цвет  	Barva  
+Фон и частицы	Ozadje in delci
+Этот эффект меняет всю картинку в каждом кадре — файл получится тяжелее.	Ta učinek v vsaki sličici spremeni celo sliko — datoteka bo težja.
+Длительность и плавность	Trajanje in tekočnost
+ с	 s
+ к/с	 sl/s
+Анимация сохраняется как APNG (.png) — Steam показывает её в библиотеке. Блёстки, искры, блик и свечение дают самые лёгкие файлы.	Animacija se shrani kot APNG (.png) — Steam jo prikaže v knjižnici. Bleščice, žerjavica, sijaj in žarenje dajo najlažje datoteke.
+Текстовое лого из шаблона	Besedilni logotip iz predloge
+Название игры	Naslov igre
+Нажмите на стиль — лого встанет на обложку. Потом его можно двигать и анимировать (вкладка «Анимация»).	Tapni slog — logotip gre na naslovnico. Nato ga lahko premikaš in animiraš (zavihek «Animacija»).
+Рисую лого…	Rišem logotip…
+шаблон «	predloga «
+Картинка	Slika
+Источник: 	Vir: 
+Размер 	Velikost 
+Это анимированная обложка с SteamGridDB. Пока вы её не меняете, она экспортируется как есть. 	To je animirana naslovnica s SteamGridDB. Dokler je ne spremeniš, se izvozi takšna, kot je. 
+Если добавить рамку, лого или эффект — сохранится ваш вариант (на основе первого кадра).	Če dodaš okvir, logotip ali učinek, se shrani tvoja različica (na podlagi prve sličice).
+Заменить фото	Zamenjaj fotografijo
+Взять с SGDB	Vzemi s SGDB
+Сделать в ИИ	Ustvari z AI
+Убрать 	Odstrani 
+ из проекта	 iz projekta
+Убрать картинку?	Odstranim sliko?
+ будет удалён из проекта.	 bo odstranjen iz projekta.
+Убрать	Odstrani
+Пока нечего сохранять	Še ni ničesar za shraniti
+Здесь появятся ваши обложки: Grid, Wide, Hero, лого и иконка — PNG или анимированный APNG, сразу в «Загрузки/SteamGrid». Создайте первую любым способом:	Tukaj se pojavijo tvoje naslovnice: Grid, Wide, Hero, logotip in ikona — PNG ali animirani APNG, neposredno v «Downloads/SteamGrid». Prvo ustvari, kakor želiš:
+Найти игру	Poišči igro
+Конструктор (пример)	Urejevalnik (primer)
+Без игры	Brez igre
+ · отметьте нужные размеры	 · označi potrebne velikosti
+анимированное лого · APNG · 	animirani logotip · APNG · 
+PNG с прозрачным фоном	PNG s prozornim ozadjem
+анимация · APNG (.png) · 	animacija · APNG (.png) · 
+с сайта	s strani
+лого: 	logotip: 
+статичная · PNG	statično · PNG
+эффект на весь кадр — файл будет тяжёлым	učinek čez celo sliko — datoteka bo težka
+по размеру лого	velikost logotipa
+основной	glavni
+ · тяжёлый в анимации	 · težko pri animaciji
+Анимация: 	Animacija: 
+ с · 	 s · 
+ кадров/с · формат APNG (.png). Steam показывает такие файлы анимированными.	 sl/s · format APNG (.png). Steam take datoteke prikaže animirane.
+Сохранить в Загрузки	Shrani v Downloads
+На SGDB	Na SGDB
+Папка: Загрузки/SteamGrid/	Mapa: Downloads/SteamGrid/
+Ничего не отмечено	Nič ni izbrano
+Готовлю 	Pripravljam 
+ из 	 od 
+не хватило памяти — уберите 4K или анимацию	premalo pomnilnika — odstrani 4K ali animacijo
+Не удалось сохранить	Shranjevanje ni uspelo
+Сохранено в 	Shranjeno v 
+Без названия	Brez naslova
+не удалось создать файл	datoteke ni bilo mogoče ustvariti
+Загрузки/	Downloads/
+прозрачный	prozorno
+обложка в библиотеке	naslovnica v knjižnici
+старый размер	stara velikost
+Grid широкий	Grid širok
+«недавние игры»	«nedavne igre»
+маленький	majhno
+ГЕРОЙ	HERO
+фон страницы игры	ozadje strani igre
+ЛОГО	LOGOTIP
+ИКОНКА	IKONA
+Иконка	Ikona
+КВАДРАТ	KVADRAT
+Квадрат	Kvadrat
+квадратный grid	kvadratni grid
+ПК / Steam	PC / Steam
+Постеры	Plakati
+Wii · кейс	Wii · škatla
+DS · корешок	DS · hrbet
+ПК	PC
+Аркада	Arkada
+Постер · белый	Plakat · bel
+Постер · чёрный	Plakat · črn
+Кино	Kino
+Только значок	Samo značka
+Раскладка как на коробках разных платформ: полоса, уголок, корешок, кейс, картридж, постер. На широких форматах полоса сама становится вертикальным корешком.	Postavitve kot na škatlah različnih platform: trak, vogal, hrbet, škatla, kartuša, plakat. Pri širokih formatih trak sam postane navpični hrbet.
+Здесь будут ваши рамки для 	Tukaj bodo tvoji okvirji za ta format: 
++ Своя рамка (PNG с прозрачным окном)	+ Lasten okvir (PNG s prozornim oknom)
+Сначала добавьте картинку для 	Najprej dodaj sliko za 
+Поставить рамку на 	Postavi okvir na 
+ или задать свой значок для её слота (картинка встанет вместо надписи на всех обложках с этой рамкой).	 ali nastavi svojo značko za njegovo mesto (slika nadomesti besedilo na vseh naslovnicah s tem okvirjem).
+\n\nСвой значок уже задан.	\n\nTvoja značka je že nastavljena.
+Свой значок	Lastna značka
+Значок сохранён	Značka shranjena
+ с SteamGridDB	 s SteamGridDB
+Статичные	Statične
+Анимированные	Animirane
+Загружаю…	Nalagam…
+Показать ещё	Pokaži več
+Здесь пока пусто — можно сделать свою обложку	Tukaj še ni ničesar — narediš lahko svojo naslovnico
+Нажмите на картинку, чтобы взять её в проект	Tapni sliko, da jo vzameš v projekt
+анимир.	anim.
+Скачиваю…	Prenašam…
+не удалось открыть картинку	slike ni bilo mogoče odpreti
+, автор 	, avtor 
+, анимированная	, animirana
+Ошибка: 	Napaka: 
+Поиск игры: название, сокращение, по-русски…	Iskanje igre: naslov, okrajšava, v ruščini…
+Не Steam / эмуляторы	Brez Steama / emulatorji
+Опечатки, сокращения («hk») и русские названия понимаются	Tipkarske napake, okrajšave («hk») in ruski naslovi so razumljeni
+Поиск игр работает через ваш аккаунт SteamGridDB	Iskanje iger deluje prek tvojega računa SteamGridDB
+Вход — через Steam, отдельного пароля нет. Ключ подхватится сам.	Prijava s Steamom, brez posebnega gesla. Ključ se prevzame samodejno.
+Войти в SteamGridDB	Prijava v SteamGridDB
++ Добавить своё фото, рамку или лого	+ Dodaj svojo fotografijo, okvir ali logotip
+Как будет на Steam Deck	Kako je videti na Steam Decku
+Главная и страница игры в игровом режиме: Hero с лого сверху, обложки Grid в ряду.	Domov in stran igre v načinu igre: Hero z logotipom zgoraj, naslovnice Grid v vrsti.
+без SteamGridDB	brez SteamGridDB
+Ищу…	Iščem…
+Ничего не нашлось — попробуйте по-английски	Ni zadetkov — poskusi v angleščini
+Найдено: 	Najdeno: 
+» сохранён в «Игры → Недавние»	» shranjeno v «Igre → Nedavno»
+ — инструменты	 — orodja
+Игра без SteamGridDB: можно делать свои обложки, загрузка на сайт недоступна	Igra brez SteamGridDB: lahko narediš svoje naslovnice, nalaganje na stran ni na voljo
+✓ готово — открыть конструктор	✓ pripravljeno — odpri urejevalnik
+на SGDB: …	na SGDB: …
+С SGDB	S SGDB
+ИИ	AI
+SteamGridDB не ответил	SteamGridDB se ni odzval
+на SGDB 	na SGDB 
+ · анимир. 	 · anim. 
+на SGDB пока нет — сделайте первым	na SGDB še ni ničesar — bodi prvi
+Ваше лого	Tvoj logotip
+Сейчас показан пример. Загрузите фото логотипа — фон уберётся на следующем шаге — или возьмите лого игры из библиотеки.	Zdaj je prikazan primer. Naloži fotografijo logotipa — ozadje se odstrani v naslednjem koraku — ali vzemi logotip igre iz knjižnice.
+Загрузить фото лого	Naloži fotografijo logotipa
+Текстом	Kot besedilo
+Сделать это текстовое лого моим	Prevzemi ta besedilni logotip
+шаблон «metal»	predloga «metal»
+Применить к лого и обложкам	Uporabi na logotipu in naslovnicah
+Сохранить анимированное лого	Shrani animirani logotip
+APNG с прозрачным фоном · 	APNG s prozornim ozadjem · 
+ с цикл	 s zanka
+» — на лого	» — na logotipu
+ и 	 in 
+ обложк	 naslovnica
+ах	s
+Готовлю анимацию…	Pripravljam animacijo…
+Кадры: 	Sličice: 
+✓ Сохранено: 	✓ Shranjeno: 
+Не вышло: 	Ni uspelo: 
+Пульс свечения	Utrip sijaja
+Золотой перелив	Zlati lesk
+Неон-мерцание	Neonsko utripanje
+Глитч	Glitch
+Голограмма	Hologram
+Появление	Pojav
+Сборка из искр	Sestavljanje iz isker
+Огонь	Ogenj
+Волна	Val
+3D-поворот	3D-vrtenje
+Парение	Lebdenje
+Удар	Udarec
+прозрачные PNG · SteamGridDB	prozoren PNG · SteamGridDB
+Поиск логотипа по игре…	Iskanje logotipov po igri…
+Официальный	Uradni
+Белый	Beli
+Чёрный	Črni
+Фанатский	Oboževalski
+♥ Избранное	♥ Priljubljene
+Логотипы игр — с SteamGridDB	Logotipi iger — s SteamGridDB
+Тысячи официальных и фанатских логотипов с прозрачным фоном. Чтобы искать их, войдите в SteamGridDB — через Steam, ключ подхватится сам.	Na tisoče uradnih in oboževalskih logotipov s prozornim ozadjem. Za iskanje se prijavi v SteamGridDB — s Steamom, ključ se prevzame samodejno.
+Долгое нажатие — в избранное (хранится на телефоне, работает без интернета).	Dolg pritisk — dodaj med priljubljene (shranjeno na napravi, deluje brez povezave).
+Войдите в SteamGridDB (раздел «Профиль»), чтобы искать логотипы	Prijavi se v SteamGridDB (razdelek «Profil») za iskanje logotipov
+Найдите игру, чтобы увидеть её логотипы	Poišči igro, da vidiš njene logotipe
+Логотипы «	Logotipi «
+Логотипов этого вида нет — попробуйте «Все» или сделайте своё лого из шаблона	Ni logotipov te vrste — poskusi «Vse» ali naredi svoj logotip iz predloge
+Избранного пока нет — долгое нажатие на лого добавит его сюда	Še ni priljubljenih — dolg pritisk na logotip ga doda sem
+Избранное: 	Priljubljene: 
+Убрать из избранного?	Odstranim iz priljubljenih?
+Добавлено в избранное	Dodano med priljubljene
+Не удалось сохранить: 	Shranjevanje ni uspelo: 
+Скачиваю лого…	Prenašam logotip…
+не картинка	ni slika
+Лого поставлено	Logotip postavljen
+Металл	Kovina
+Неон	Neon
+Пиксель 8-bit	Piksel 8-bit
+Золото	Zlato
+Минимал	Minimal
+SteamGridDB · вход выполнен	SteamGridDB · prijavljen
+Вход в SteamGridDB	Prijava v SteamGridDB
+Ключ API ✓ · загружено из приложения: 	Ključ API ✓ · naloženo iz aplikacije: 
+Регистрация и вход — через Steam, ключ API подхватится сам	Registriraj se in prijavi s Steamom, ključ API se prevzame samodejno
+Выйти	Odjava
+Выйти из аккаунта?	Se odjavim iz računa?
+Ключ будет удалён с устройства.	Ključ bo odstranjen z naprave.
+Пока нет проектов	Še ni projektov
+Найдите игру во вкладке «Поиск» — для каждой игры заводится свой проект, и он сохраняется здесь.	Poišči igro v zavihku «Iskanje» — vsaka igra dobi svoj projekt, ki se shrani tukaj.
+К поиску	Na iskanje
+Нажмите, чтобы продолжить. Удержите — удалить проект (файлы в Загрузках останутся).	Tapni za nadaljevanje. Pridrži za brisanje projekta (datoteke v Downloads ostanejo).
+открыт · 	odprto · 
+Открыт проект «	Projekt «
+Это открытый проект — сначала откройте другой	To je odprti projekt — najprej odpri drugega
+Удалить проект?	Izbrišem projekt?
+» исчезнет из приложения. Сохранённые файлы в Загрузках останутся.	» bo izginil iz aplikacije. Shranjene datoteke v Downloads ostanejo.
+Удалить	Izbriši
+Анимация по умолчанию	Privzeta animacija
+Длина цикла	Dolžina zanke
+Кадров в секунду	Sličic na sekundo
+Формат — APNG (.png): Steam и Steam Deck показывают его анимированным. Больше кадров — плавнее, но файл тяжелее.	Format — APNG (.png): Steam in Steam Deck ga prikažeta animiranega. Več sličic je bolj tekoče, a datoteka je težja.
+Проекты: 	Projekti: 
+ шт.	 kos
+Свои рамки и значки: 	Lastni okvirji in značke: 
+Картинки чата: 	Slike klepeta: 
+Кэш превью: 	Predpomnilnik predogledov: 
+Очистить кэш	Počisti predpomnilnik
+Очистить чат	Počisti klepet
+Кэш очищен	Predpomnilnik počiščen
+Очистить чат?	Počistim klepet?
+Вся переписка и картинки чата будут удалены.	Vsa sporočila in slike klepeta bodo izbrisani.
+Готовые обложки сохраняются в Загрузки/SteamGrid/<игра> и не зависят от этих данных.	Končane naslovnice se shranijo v Downloads/SteamGrid/<igra> in niso odvisne od teh podatkov.
+Обложки, герои, лого и иконки для Steam Deck и SteamGridDB: поиск игр, свои фото с умной подгонкой, рамки платформ, анимации лого, ИИ-чат и загрузка на сайт.	Naslovnice, hero slike, logotipi in ikone za Steam Deck in SteamGridDB: iskanje iger, tvoje fotografije s pametnim prilagajanjem, okvirji platform, animacije logotipov, klepet AI in nalaganje na stran.
+Рамки повторяют раскладку коробок и нарисованы с нуля; официальные логотипы консолей не встроены — для них есть слот «свой значок». Логотипы игр берутся с SteamGridDB.	Predloge škatel sledijo postavitvi pravih škatel; za platforme brez izvirnih trakov je mesto za tvojo značko. Logotipi iger prihajajo s SteamGridDB.
+Нет ключа SteamGridDB — войдите в аккаунт в Настройках	Ni ključa SteamGridDB — prijavi se v račun v Profilu
+Ключ SteamGridDB не подходит — войдите в аккаунт заново	Ključ SteamGridDB ne deluje — znova se prijavi v račun
+SteamGridDB просит подождать (слишком много запросов)	SteamGridDB prosi za čakanje (preveč zahtev)
+SteamGridDB: ошибка 	SteamGridDB: napaka 
+Не удалось скачать (	Prenos ni uspel (
+Сначала войдите в аккаунт SteamGridDB (Настройки)	Najprej se prijavi v račun SteamGridDB (Profil)
+Файл слишком большой для сайта	Datoteka je prevelika za stran
+Ошибка 	Napaka 
+Своё лого	Lasten logotip
+шаблоны · пишешь название — готово	predloge · vpiši naslov — končano
+Цвет	Barva
+«А» — цвета стиля. Шрифты, обводка и свечение подобраны под каждый стиль.	«A» — barve sloga. Pisava, obroba in žarenje so nastavljeni za vsak slog.
+Использовать	Uporabi
+Использовать «	Uporabi «
+Рисую…	Rišem…
+ · найдено на сайте ✓	 · najdeno na strani ✓
+Сначала войдите в аккаунт	Najprej se prijavi v račun
+Справа	Desno
+Ниже	Spodaj
+ — вход на SteamGridDB через Steam. Ключ подхватится сам, и здесь появится список обложек для загрузки, а рядом — ваш профиль на сайте.	 — prijavi se v SteamGridDB s Steamom. Ključ se prevzame samodejno, nato se tukaj pojavi seznam naslovnic za nalaganje, ob njem pa tvoj profil na strani.
+Игра не выбрана на SteamGridDB	Igra na SteamGridDB ni izbrana
+Найдите игру в разделе «Игры» — загрузка идёт на её страницу. 	Poišči igro v razdelku «Igre» — nalaganje gre na njeno stran. 
+ — ваш профиль на сайте.	 — tvoj profil na strani.
+К поиску игр	Na iskanje iger
+ · анимация	 · animacija
+Стиль (как на сайте)	Slog (kot na strani)
+Нечего загружать	Ni česa naložiti
+Картинки, взятые с SteamGridDB без изменений, уже есть на сайте.	Slike, vzete s SteamGridDB brez sprememb, so že na strani.
+Метки	Oznake
+Юмор	Humor
+«Мерцание» — если в анимации есть вспышки (правило сайта).	«Utripanje» — če ima animacija bliske (pravilo strani).
+Проверка перед загрузкой	Preveri pred nalaganjem
+Открыть страницу игры на сайте	Odpri stran igre na strani
+Проверяю…	Preverjam…
+: размер 	: velikost 
+ совпадает с форматом	 ustreza formatu
+ не совпадает	 ne ustreza
+: файл 	: datoteka 
+: не удалось подготовить файл	: datoteke ni bilo mogoče pripraviti
+Без растяжения: картинки подогнаны с сохранением пропорций	Brez raztegovanja: slike se prilagodijo z ohranjenimi razmerji
+Большие файлы сайт может не принять — тогда уменьшите длительность анимации или кадры в секунду.	Stran lahko zavrne velike datoteke — takrat skrajšaj animacijo ali zmanjšaj število sličic na sekundo.
+Загрузить	Naloži
+Загружаю 	Nalagam 
+ загружен — появится на сайте после проверки	 naloženo — na strani se pojavi po pregledu
+Готово	Končano
+Часть не загрузилась — можно загрузить вручную на странице игры (файлы есть в Экспорте)	Nekatera nalaganja niso uspela — naložiš jih lahko ročno na strani igre (datoteke so v Izvozu)
+Загрузок пока нет	Še ni nalaganj
+Когда отправите обложки на SteamGridDB из раздела «Экспорт → На SteamGridDB», они появятся здесь со ссылкой на страницу игры.	Ko pošlješ naslovnice na SteamGridDB iz «Izvoz → Na SteamGridDB», se pojavijo tukaj s povezavo na stran igre.
+К загрузке	Na nalaganje
+Загружено отсюда: 	Naloženo od tod: 
+. Новые работы появляются на сайте после проверки модераторами.	. Nova dela se pojavijo na strani po pregledu moderatorjev.
+На сайте ›	Na strani ›
+Очистить список	Počisti seznam
+Очистить список?	Počistim seznam?
+Работы на сайте не удалятся — только этот список.	Dela na strani ne bodo izbrisana — samo ta seznam.
+полоса	trak
+корешок	hrbet
+уголок	vogal
+рамка	okvir
+плашка	ploščica
+чёрный кейс	črna škatla
+тёмная рамка	temen okvir
+кейс	škatla
+КБ	KB
+МБ	MB
+обложк	naslovnica
+Язык	Jezik
+Язык интерфейса	Jezik vmesnika
+Как в системе	Sistemski privzeti
+Меняется только язык меню и подсказок. Проекты, ключи, чат и файлы остаются как есть. ИИ в чате отвечает на выбранном языке.	Spremeni se le jezik menijev in namigov. Projekti, ključi, klepet in datoteke ostanejo, kot so. AI v klepetu odgovarja v izbranem jeziku.
+Анимация по умолчанию, хранилище, версия, язык	Privzeta animacija, shramba, različica, jezik
+Pollinations, Gemini или OpenAI: картинки и советы прямо в чате	Pollinations, Gemini ali OpenAI: slike in nasveti kar v klepetu
+ МБ	 MB
+ КБ	 KB
+Без ключей	Brez ključev
+Чат без ключей	Klepet brez ključev
+Вход / регистрация	Prijava / registracija
+⟳ Новый чат	⟳ Nov klepet
+Без ключей: пишите сразу как гость или войдите в свой аккаунт сервиса. Долгое нажатие на картинку в чате — забрать её в обложку.	Brez ključev: piši takoj kot gost ali se prijavi v svoj račun storitve. Pridrži sliko v klepetu, da jo uporabiš za naslovnico.
+Картинка из чата	Slika iz klepeta
+Забрать эту картинку в приложение и подогнать под формат обложки?	Vzamem to sliko v aplikacijo in jo prilagodim formatu naslovnice?
+Забрать	Vzemi
+Скачивание файлов в веб-чате не поддерживается	Prenos datotek v spletnem klepetu ni podprt
+Забираю картинку…	Jemljem sliko…
+Не удалось забрать картинку — сохраните её на сайте кнопкой загрузки и добавьте через «Добавить».	Slike ni bilo mogoče vzeti — shrani jo z gumbom strani za prenos in jo dodaj prek «Dodaj».
+Готово ✓ Выберите формат — картинка подгонится без растяжения.	Končano ✓ Izberi format — slika se prilagodi brez raztegovanja.
+Чат с ИИ	Klepet AI
+Можно сразу общаться без ключей — в чате ChatGPT, Copilot или Duck.ai прямо в приложении (как гость или со входом). Или подключить бесплатный ключ Pollinations для этого чата.	Klepetaš lahko takoj brez ključev — v ChatGPT, Copilot ali Duck.ai kar v aplikaciji (kot gost ali prijavljen). Ali poveži brezplačen ključ Pollinations za ta klepet.
+Ключ Pollinations	Ključ Pollinations
+: файл 	: datoteka 
+Проекты → SteamGridDB	Projekti → SteamGridDB
+Сохранить на планшет	Shrani na tablico
+Проекты наборами — прямо на SteamGridDB или на планшет	Projekti v kompletih — neposredno na SteamGridDB ali na tablico
+Сначала войдите в аккаунт SteamGridDB	Najprej se prijavi v svoj račun SteamGridDB
+Ниже — вход на сайт через Steam. Ключ подхватится сам, и здесь появятся ваши проекты для загрузки.	Spodaj — prijavi se na stran s Steamom. Ključ se prevzame samodejno in tukaj se pojavijo tvoji projekti za nalaganje.
+Пока нет проектов	Še ni projektov
+Соберите обложку в «Конструкторе» или найдите игру в «Игры» — проект появится здесь, и его можно будет загрузить на сайт одной кнопкой.	Naredi naslovnico v «Urejevalniku» ali poišči igro v «Igre» — projekt se pojavi tukaj in ga lahko z enim gumbom naložiš na stran.
+Мой профиль на сайте	Moj profil na strani
+Загрузить на SteamGridDB	Naloži na SteamGridDB
+Мои проекты	Moji projekti
+Все	Vse
+Снять	Počisti
+✓ игра на сайте	✓ igra na strani
+ищу игру на сайте…	iščem igro na strani…
+⚠ выберите игру	⚠ izberi igro
+ файлов	 datotek
+ файла	 datoteke
+ файл	 datoteka
+Отмечено: 	Izbrano: 
+ проектов	 projektov
+ проекта	 projekti
+ проект	 projekt
+Открываю проект…	Odpiram projekt…
+Как будет на Steam Deck	Kako bo videti na Steam Decku
+Что и куда загрузится	Kaj gre kam
+Метки для сайта	Oznake za stran
+Вспышки (эпилепсия)	Utripanje (epilepsija)
+«Вспышки» отмечены сами: в анимации есть мерцание — так требует сайт.	«Utripanje» je bilo označeno samodejno: animacija utripa — stran to zahteva.
+Всё заполнено автоматически: игра, раздел, стиль, формат файла и метки. Достаточно нажать «Загрузить на SteamGridDB». Если сайт не примет файл из‑за веса, приложение само пережмёт его и отправит ещё раз.	Vse se izpolni samodejno: igra, razdelek, slog, format datoteke in oznake. Samo pritisni «Naloži na SteamGridDB». Če stran zavrne datoteko zaradi velikosti, jo aplikacija olajša in pošlje znova.
+Игра на SteamGridDB:	Igra na SteamGridDB:
+Сменить	Spremeni
+Выберите другую игру	Izberi drugo igro
+Ищу игру на сайте по названию проекта…	Iščem igro na strani po imenu projekta…
+⚠ Игра не указана — выберите, к какой игре загрузить	⚠ Ni igre — izberi, za katero igro naložiti
+Найти	Najdi
+Выбрать	Izberi
+Ищу «	Iščem «
+Ничего не найдено — попробуйте по-английски, как в Steam	Ni zadetkov — poskusi angleški naslov, kot v Steamu
+→ раздел 	→ razdelek 
+уже есть на сайте	že na strani
+лого с ваших обложек	logotip iz tvojih naslovnic
+анимация · WebP	animacija · WebP
+файл как есть	datoteka, kot je
+ · стиль: 	 · slog: 
+Укажите игру для проекта «	Izberi igro za projekt «
+» — без неё сайт не примет загрузку.	» — brez nje stran ne sprejme nalaganja.
+ → раздел 	 → razdelek 
+ · появится после проверки сайтом	 · se pojavi po pregledu strani
+Готово: всё отправлено на SteamGridDB. Проверить — «Мой профиль на сайте».	Končano: vse je bilo poslano na SteamGridDB. Za preverjanje — «Moj profil na strani».
+Загружено 	Naloženo 
+. Причины — в строках выше.	. Razlogi so v vrsticah zgoraj.
+не удалось подготовить файл	datoteke ni bilo mogoče pripraviti
+Через сайт	Prek strani
+Файл подставлен из приложения	Datoteka izpolnjena iz aplikacije
+На сайте нажмите загрузку (Upload) и выберите раздел — файл подставится сам	Na strani pritisni Upload in izberi razdelek — datoteka se izpolni samodejno
+Не удалось подготовить файл для сайта	Datoteke za stran ni bilo mogoče pripraviti
+Сайт не принял сохранённый ключ — войдите заново, новый ключ подхватится сам	Stran je zavrnila shranjeni ključ — znova se prijavi, nov ključ se prevzame samodejno
+анимация как на обложке: 	animacija kot na naslovnici: 
+Свой шаблон	Lastna predloga
+Свой шаблон · правка	Lastna predloga · uredi
+собирается как встроенные и сам подстраивается под Grid, Wide и Hero	zgrajena kot vgrajene in se sama prilagodi na Grid, Wide in Hero
+Живой предпросмотр сразу на всех форматах	Sprotni predogled na vseh formatih hkrati
+Wide — полоса сама становится корешком	Wide — trak sam postane hrbet
+Мои шаблоны — появятся в списке рамок рядом со встроенными	Moje predloge — pojavijo se na seznamu okvirjev ob vgrajenih
+Дублировать	Podvoji
+Удалить	Izbriši
+Удалить шаблон?	Izbrišem predlogo?
+Сохранить шаблон	Shrani predlogo
+Основа	Osnova
+С нуля	Od začetka
+На основе встроенного	Na podlagi vgrajene
+Из своей картинки	Iz lastne slike
+Нажмите на шаблон — его цвета, надпись и значок станут основой, дальше меняйте что угодно.	Tapni predlogo — njene barve, besedilo in značka postanejo osnova, nato spremeni karkoli.
+Тип	Vrsta
+Полоса сверху	Zgornji trak
+Полоса снизу	Spodnji trak
+Корешок слева	Levi hrbet
+Корешок справа	Desni hrbet
+Узкая плашка	Tanka ploščica
+Уголок	Vogal
+Рамка	Okvir
+Рамка + полоса	Okvir + trak
+Цвета	Barve
+Плашка	Ploščica
+Надпись	Besedilo
+Кант	Rob
+Свой	Po meri
+Градиент	Preliv
+Толщина	Debelina
+Текст на плашке (можно пусто)	Besedilo na ploščici (lahko je prazno)
+Жирный	Krepko
+Курсив	Ležeče
+Узкий	Ozko
+Слева	Levo
+По центру	Sredina
+Значок или логотип	Značka ali logotip
+Свой файл (фон уберётся сам)	Tvoja datoteka (ozadje odstranjeno samodejno)
+Заменить значок	Zamenjaj značko
+Без значка	Brez značke
+В начале	Na začetku
+В конце	Na koncu
+Название и раздел	Ime in razdelek
+Название шаблона	Ime predloge
+Оттенок	Odtenek
+Насыщенность	Nasičenost
+Яркость	Svetlost
+Не удалось сохранить шаблон	Predloge ni bilo mogoče shraniti
+Шаблон удалён	Predloga izbrisana
+Копия сохранена	Kopija shranjena
+Не удалось скопировать	Kopiranje ni uspelo
+Не удалось удалить	Brisanje ni uspelo
++ Свой шаблон	+ Lastna predloga
+Изменить	Uredi
+Удалить фон	Odstrani ozadje
+розовым — что станет прозрачным (там будет видно фото)	rožnato — kar postane prozorno (tam se vidi fotografija)
+Готовые формы	Pripravljene oblike
+Вручную — заливка	Ročno — zapolnjevanje
+Формат:	Format:
+⤢ целиком	⤢ prilagodi
+Сохранить и для:	Shrani tudi za:
+Сделать шаблон	Ustvari predlogo
+Считаю…	Delam…
+ · фото подогнано без растяжения	 · slika prilagojena brez raztegovanja
+По цвету картинки	Po barvah slike
+Окно для фото — по форме	Okno za fotografijo — po obliki
+Оставить только часть картинки	Ohrani le del slike
+Форма — только основа: дальше любой кусок можно убрать или вернуть на вкладке «Вручную — заливка».	Oblika je le osnova: vsak del lahko nato odstraniš ali vrneš v zavihku «Ročno — zapolnjevanje».
+Середину и фон вокруг	Sredina in ozadje okoli
+Только середину	Samo sredina
+Только фон вокруг	Samo ozadje okoli
+Прямоугольное окно	Pravokotno okno
+Под полосой сверху	Pod zgornjim trakom
+Справа от корешка	Desno od hrbta
+Над полосой снизу	Nad spodnjim trakom
+Между двумя полосами	Med dvema trakovoma
+Только уголок	Samo vogal
+Лента в углу	Vogalni trak
+Только тонкие края	Samo tanki robovi
+Овальное окно	Ovalno okno
+Оставить как есть	Ohrani, kot je
+Инструмент	Orodje
+Убрать заливкой	Odstrani z zapolnjevanjem
+станет прозрачным	postane prozorno
+Залить цветом	Zapolni z barvo
+перекрасить область	prebarvaj območje
+Вернуть заливкой	Vrni z zapolnjevanjem
+вернуть как было	obnovi, kot je bilo
+Пипетка	Kapalka
+взять цвет	izberi barvo
+Цвет заливки:	Barva zapolnitve:
+Допуск цвета — сколько похожих оттенков захватить	Toleranca barve — koliko podobnih odtenkov zajeti
+Мало … много	Malo … veliko
+Сгладить край	Zgladi rob
+Только связанная область	Samo povezano območje
+Этот цвет по всей картинке	Ta barva po vsej sliki
+Как это работает	Kako deluje
+1. Нажмите на картинку — область под пальцем и всё похожее по цвету рядом зальётся.\n2. Захватило лишнее — «Отменить» и уменьшите допуск. Не хватило — увеличьте.\n3. Мелкие места — приблизьте двумя пальцами или кнопкой ＋, двигайте одним пальцем.	1. Tapni sliko — zapolni se območje pod prstom in vse podobne barve ob njem.\n2. Zajelo preveč — «Razveljavi» in znižaj toleranco. Premalo — zvišaj jo.\n3. Majhna mesta — povečaj z dvema prstoma ali gumbom ＋, premikaj z enim prstom.
+↶ Отменить	↶ Razveljavi
+↷ Повторить	↷ Uveljavi znova
+⟲ Сбросить всё	⟲ Ponastavi vse
+Показать прозрачное:	Prozorno prikaži kot:
+розовым	rožnato
+клетками	šahovnica
+на фото	čez fotografijo
+Цвет взят — нажмите, что залить им	Barva izbrana — tapni, kaj zapolniti z njo
+Сохраняю шаблон…	Shranjujem predlogo…
+Шаблон готов для 	Predloga pripravljena za 
+ формата — он в «Мои»	 format — je v «Moji»
+ форматов — он в «Мои»	 formatov — je v «Moji»
+Не удалось открыть картинку	Slike ni bilo mogoče odpreti
+Изменить шаблон «	Uredi predlogo «
+Страница не открылась — нажмите «←», чтобы вернуться, или «⟳», чтобы повторить.	Stran se ni odprla — pritisni «←» za nazaj ali «⟳» za ponovni poskus.
+Свой шаблон. Удалить его или перенести в другой раздел списка рамок?	Lastna predloga. Jo izbrišem ali premaknem v drug razdelek seznama okvirjev?
+В другой раздел	V drug razdelek
+В какой раздел перенести «	V kateri razdelek premaknem «
+»?	»?
+Шаблон перенесён в «	Predloga premaknjena v «
+Свои шаблоны: удержите плитку — удалить или перенести в другой раздел.	Lastne predloge: pridrži ploščico, da jo izbrišeš ali premakneš v drug razdelek.
++ Сразу несколько	+ Več naenkrat
+Выберите картинки	Izberi slike
+Добавляю рамки: 	Dodajam okvirje: 
+Не удалось добавить рамки	Okvirjev ni bilo mogoče dodati
+Добавлено рамок для 	Okvirji dodani za 
+. У картинок без прозрачности середина вырезана сама — точнее можно через «+ Свой шаблон».	. Pri slikah brez prozornosti je bila sredina izrezana samodejno — za večjo natančnost uporabi «+ Lastna predloga».
+Нажмите, чтобы продолжить. Кружок с тремя точками или удержание — переименовать или удалить проект (файлы в Загрузках останутся).	Tapni za nadaljevanje. Gumb s tremi pikami ali pridržanje — preimenuj ali izbriši projekt (datoteke v Downloads ostanejo).
+Что сделать с проектом?	Kaj naj naredim s projektom?
+Переименовать	Preimenuj
+Сбросить название	Ponastavi ime
+Сохранить	Shrani
+Своё название видно только вам.	Tvoje lastno ime vidiš samo ti.
+Своё название видно только вам. Загрузка на SteamGridDB по-прежнему уйдёт в игру «	Tvoje lastno ime vidiš samo ti. Nalaganja na SteamGridDB še vedno gredo k igri «
+Взять в приложение	Vzemi v aplikacijo
+Обложка Grid · 600×900	Naslovnica Grid · 600×900
+Обложка Wide · 920×430	Naslovnica Wide · 920×430
+Hero · 1920×620	Hero · 1920×620
+Квадрат · 1024×1024	Kvadrat · 1024×1024
+Лого — для текущего проекта	Logotip — za trenutni projekt
+Иконка	Ikona
+Рамка или плашка — «Удалить фон» → «Сделать шаблон»	Okvir ali ploščica — «Odstrani ozadje» → «Ustvari predlogo»
+Беру картинку с сайта…	Jemljem sliko s strani…
+Не удалось взять картинку — откройте её на сайте и попробуйте ещё раз.	Slike ni bilo mogoče vzeti — odpri jo na strani in poskusi znova.
+Это уменьшенная копия: для полного размера откройте картинку на сайте и возьмите её там.	To je majhen predogled: za polno velikost odpri sliko na strani in jo vzemi tam.
+Картинка получена — выберите, чем она станет.	Slika prejeta — izberi, kaj bo postala.
+Этот файл не картинка — его нельзя взять в приложение	Ta datoteka ni slika — ni je mogoče vzeti v aplikacijo
+можно выбрать сразу несколько файлов	izbereš lahko več datotek naenkrat
+Добавить рамки	Dodaj okvirje
+Добавить с SteamGridDB	Dodaj s SteamGridDB
+Удержите картинку или нажмите на сайте кнопку скачивания — она сразу станет: 	Pridrži sliko ali tapni gumb strani za prenos — takoj postane: 
+фото для 	fotografija za 
+иконка	ikona
+Шаблоны	Predloge
+Переместить шаблоны	Premakni predloge
+Удалить шаблоны	Izbriši predloge
+Переместить	Premakni
+Перенесено шаблонов: 	Premaknjene predloge: 
+Отмечено шаблонов: 	Označene predloge: 
+. Они пропадут из списка рамок. Обложки с ними останутся без этой рамки.	. Izginile bodo s seznama okvirjev. Naslovnice, ki jih uporabljajo, bodo ostale brez tega okvirja.
+Удалить шаблоны?	Izbrišem predloge?
+Удалено шаблонов: 	Izbrisane predloge: 
+Поиск фото	Iskanje fotografij
+Поиск рамок	Iskanje okvirjev
+Поиск лого	Iskanje logotipov
+Поиск работает через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Iskanje deluje prek tvojega računa SteamGridDB — prijavi se v «Profil»
+Ничего не нашлось — попробуйте другое название	Ni zadetkov — poskusi drugo ime
+Рамки для 	Okvirji za 
+двойное нажатие или синий значок — поставить	dvojni tap ali modri gumb — postavi
+Открываю «Steam»…	Odpiram «Steam»…
+Не удалось открыть «Steam» — найдите игру в строке поиска	«Steam» ni bilo mogoče odpreti — poišči igro v iskalni vrstici
+Дважды нажмите на картинку или на синий значок загрузки, чтобы взять её	Dvakrat tapni sliko ali njen modri gumb za prenos, da jo vzameš
+ рамкой	 kot okvir
+ в проект	 v projekt
+Страница не открылась — нажмите «←», чтобы вернуться, или круглые стрелки, чтобы повторить.	Stran se ni odprla — tapni «←» za nazaj ali okrogli puščici za ponovni poskus.
+Лого с SteamGridDB	Logotipi s SteamGridDB
+Найдите игру в строке поиска выше	Poišči igro v iskalni vrstici zgoraj
+ Конструктор станет пустым — можно начать новый проект.	 Urejevalnik bo prazen — začneš lahko nov projekt.
+У проекта ещё нет игры — введите её название в строке поиска выше, и здесь появятся картинки	Projekt še nima igre — vpiši njeno ime v iskalno vrstico zgoraj in tukaj se pojavijo slike
+Подбираю картинки с SteamGridDB…	Izbiram slike s SteamGridDB…
+Картинки берутся через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Slike prihajajo prek tvojega računa SteamGridDB — prijavi se v «Profil»
+Не удалось загрузить картинки — проверьте интернет	Slik ni bilo mogoče naložiti — preveri internetno povezavo
+Подборка с SteamGridDB · найдите свою игру в поиске выше · дважды нажмите на картинку или на синий значок, чтобы взять её	Izbor s SteamGridDB · poišči svojo igro v iskanju zgoraj · dvakrat tapni sliko ali njen modri gumb, da jo vzameš
+Лого игры	Logotip igre
+Лого игр	Logotipi iger
+Выбор лого	Izberi logotip
+Расположение	Postavitev
+Мои шаблоны	Moje predloge
+С сайта	S spletne strani
+Все шаблоны	Vse predloge
+⟳ Обновить ключ	⟳ Osveži ključ
+Обновляю ключ…	Osvežujem ključ…
+Рамки всех платформ и логотипы игр	Okvirji za vse platforme in logotipi iger
++ Своё PNG	+ Lasten PNG
++ Добавить с SteamGridDB	+ Dodaj s SteamGridDB
+Шаблон сохранён: 	Predloga shranjena: 
+Библиотека → Лого игр	Knjižnica → Logotipi iger
+Не удалось сохранить шаблон: 	Predloge ni bilo mogoče shraniti: 
+Шаблоны лого · 	Predloge logotipov · 
+шаблон лого · 	predloga logotipa · 
+Выберите консоль или «Все шаблоны»	Izberite konzolo ali «Vse predloge»
+Шаблонов в «	V «
+» пока нет	» še ni predlog
+Шаблонов пока нет — в конструкторе: «Лого игры» → «Анимация» → «Сделать шаблон»	Predlog še ni — v urejevalniku: «Logotip igre» → «Animacija» → «Ustvari predlogo»
+. Они пропадут из «Лого игр».	. Izginile bodo iz «Logotipi iger».
+Сначала выберите лого — «Лого игры» → «Выбор лого» или «Лого» → «Текст».	Najprej izberite logotip — «Logotip igre» → «Izberi logotip» ali «Logotip» → «Besedilo».
+Лого сейчас выключено на этой обложке — включите его в «Расположении».	Logotip je na tej naslovnici izklopljen — vklopite ga v «Postavitev».
+Цвет лого  	Barva logotipa  
+Сначала выберите лого	Najprej izberite logotip
+↺ Фото по центру	↺ Fotografija na sredino
+Положение фото: тяни фото прямо на обложке · два пальца — масштаб	Položaj fotografije: povlecite jo kar na naslovnici · dva prsta — povečava
+Стиль текста с сайта	Slog besedila s spletne strani
+Анимация с сайта	Animacija s spletne strani
+Откройте шрифт и скачайте его («Download family» / «Download») — он сам появится в стилях. Форматы: TTF, OTF или ZIP с ними.	Odprite pisavo in jo prenesite («Download family» / «Download») — sama se pojavi med slogi. Formati: TTF, OTF ali ZIP z njimi.
+Нажмите на стикер и подержите — он добавится в анимации лого. Формат: GIF с прозрачным фоном (берётся сам).	Pridržite nalepko — doda se med animacije logotipa. Format: GIF s prozornim ozadjem (vzame se sam).
+Забираю файл…	Jemljem datoteko…
+Не удалось забрать файл	Datoteke ni bilo mogoče vzeti
+Не удалось скачать файл	Datoteke ni bilo mogoče prenesti
+Готово ✓ Добавлено стилей: 	Končano ✓ Dodani slogi: 
+Можно взять ещё или нажать «Готово».	Lahko vzamete še ali tapnete «Končano».
+Готово ✓ Анимация добавлена: 	Končano ✓ Dodana animacija: 
+Пустой файл	Prazna datoteka
+WOFF / WOFF2 не подходят — нужен TTF или OTF	WOFF / WOFF2 ne ustrezata — potreben je TTF ali OTF
+Это не шрифт — нужен TTF, OTF или ZIP с ними	To ni pisava — potreben je TTF, OTF ali ZIP z njimi
+В архиве нет шрифтов TTF или OTF	V arhivu ni pisav TTF ali OTF
+Шрифты из архива не открылись	Pisave iz arhiva se niso odprle
+WebP не подходит — нужен GIF или APNG (на GIPHY берётся GIF сам)	WebP ne ustreza — potreben je GIF ali APNG (na GIPHY se GIF vzame sam)
+Нужен GIF или APNG с прозрачным фоном (видео и Lottie не подходят)	Potreben je GIF ali APNG s prozornim ozadjem (video in Lottie ne ustrezata)
+Это обычная картинка, а не анимация — нужен анимированный PNG или GIF	To je mirujoča slika, ne animacija — potreben je animiran PNG ali GIF
+Анимация не открылась	Animacija se ni odprla
+Анимация: GIF или APNG	Animacija: GIF ali APNG
+Шрифт: TTF, OTF или ZIP	Pisava: TTF, OTF ali ZIP
++ Анимация с сайта (GIPHY)	+ Animacija s spletne strani (GIPHY)
++ Свой файл	+ Lastna datoteka
+Анимация добавлена: 	Dodana animacija: 
+Форматы: GIF или APNG (анимированный PNG) с прозрачным фоном · видео, WebP и Lottie не подходят · долгое нажатие на свою — удалить	Formati: GIF ali APNG (animiran PNG) s prozornim ozadjem · video, WebP in Lottie ne ustrezajo · dolg pritisk na svojo — izbriši
+Удалить анимацию?	Izbrišem animacijo?
++ Стиль с сайта (Google Fonts)	+ Slog s spletne strani (Google Fonts)
+Добавлено стилей: 	Dodani slogi: 
+Форматы: TTF, OTF или ZIP с ними · WOFF / WOFF2 не подходят · долгое нажатие на свой стиль — удалить	Formati: TTF, OTF ali ZIP z njimi · WOFF / WOFF2 ne ustrezata · dolg pritisk na svoj slog — izbriši
+Удалить стиль?	Izbrišem slog?
+Откройте страницу шрифта и нажмите «Скачать в приложение» — регистрация не нужна. Форматы: TTF, OTF, ZIP.	Odprite stran pisave in tapnite «Prenesi v aplikacijo» — brez registracije. Formati: TTF, OTF, ZIP.
+Откройте стикер и нажмите «Скачать в приложение» — без входа и регистрации, берётся GIF.	Odprite nalepko in tapnite «Prenesi v aplikacijo» — brez prijave, vzame se GIF.
+Скачать в приложение	Prenesi v aplikacijo
+Сначала откройте страницу шрифта (нажмите на шрифт), потом «Скачать в приложение».	Najprej odprite stran pisave (tapnite pisavo), nato «Prenesi v aplikacijo».
+Сначала откройте стикер (нажмите на него), потом «Скачать в приложение».	Najprej odprite nalepko (tapnite jo), nato «Prenesi v aplikacijo».
+Animista · текст	Animista · besedilo
+Выберите анимацию — она проиграется на образце — и нажмите «Скачать в приложение». Формат: CSS-анимация.	Izberite animacijo — predvaja se na vzorcu — in tapnite «Prenesi v aplikacijo». Format: CSS-animacija.
+Забираю анимацию…	Jemljem animacijo…
+Сначала выберите анимацию на сайте — пусть проиграется на образце, потом «Скачать в приложение».	Najprej izberite animacijo na strani — naj se predvaja na vzorcu — nato «Prenesi v aplikacijo».
++ Анимация с сайта (Animista · текст)	+ Animacija s spletne strani (Animista · besedilo)
++ Анимация с сайта (Animate.css)	+ Animacija s spletne strani (Animate.css)
++ Свой файл (.css)	+ Lastna datoteka (.css)
+CSS-анимация (.css)	CSS-animacija (.css)
+Формат: CSS-анимация (@keyframes): движение, масштаб, поворот, прозрачность, размытие · GIF и видео не подходят · долгое нажатие на свою — удалить	Format: CSS-animacija (@keyframes): premik, velikost, vrtenje, prosojnost, zamegljenost · GIF in video ne ustrezata · dolg pritisk na svojo — izbriši
+Стандартные	Standardne
+Не нашёл анимацию (@keyframes) — выберите анимацию на сайте, чтобы она проигралась, и нажмите ещё раз	Animacije (@keyframes) ni — izberite animacijo na strani, da se predvaja, in tapnite znova
+В файле нет CSS-анимации (@keyframes)	V datoteki ni CSS-animacije (@keyframes)
+Анимация из файла не прочиталась	Animacije iz datoteke ni bilo mogoče prebrati
+Откуда:	Od kod:
++ Другой сайт	+ Druga stran
+Мои сайты	Moje strani
+Удалить сайты	Izbriši strani
+В «Моих сайтах» пока пусто — сохраните сайт кнопкой «☆ Сохранить в «Мои сайты»»	«Moje strani» so še prazne — shranite stran z gumbom «☆ Shrani v «Moje strani»»
+Отметьте лишние сайты · встроенные удалить нельзя	Označite odvečne strani · vgrajenih ni mogoče izbrisati
+Отметьте лишние сайты	Označite odvečne strani
+Другой сайт	Druga stran
+Адрес сайта, например cssanimation.io — он откроется в приложении. Там его можно сохранить в «Мои сайты».	Naslov strani, npr. cssanimation.io — odpre se v aplikaciji. Tam jo lahko shranite v «Moje strani».
+Открыть	Odpri
+Это не похоже на адрес сайта	To ni videti kot naslov strani
+текст	besedilo
+лого игр	logotipi iger
+стили текста	slogi besedila
+Анимации для текста	Animacije za besedilo
+Анимации для лого игр	Animacije za logotipe iger
+Каталог Magic.css · все анимации сразу играют на вашем тексте	Katalog Magic.css · vse animacije se predvajajo na vašem besedilu
+Каталог Animate.css · все анимации сразу играют на вашем лого	Katalog Animate.css · vse animacije se predvajajo na vašem logotipu
+Загружаю каталог…	Nalagam katalog…
+Не удалось загрузить каталог — проверьте интернет и нажмите ещё раз	Kataloga ni bilo mogoče naložiti — preverite internet in tapnite znova
+Магия	Čarovnija
+Блеск	Blešč
+Космос	Vesolje
+Перспектива	Perspektiva
+Повороты	Vrtenja
+Скольжение	Drsenje
+Взрыв	Eksplozija
+Пружина	Vzmet
+Другие	Drugo
+Внимание	Pozornost
+Исчезновение	Izginjanje
+Отскоки	Odboji
+Зум	Zoom
++ В «Мои»	+ V «Moji»
+✓ В «Моих»	✓ V «Mojih»
+Добавлено в «Мои»: 	Dodano v «Moji»: 
+Адрес сайта	Naslov strani
+☆ Сохранить в «Мои сайты»	☆ Shrani v «Moje strani»
+★ В Моих сайтах	★ V Mojih straneh
+Сайт сохранён в «Мои сайты»	Stran shranjena v «Moje strani»
++ Анимации (Magic.css)	+ Animacije (Magic.css)
++ Анимации (Animate.css)	+ Animacije (Animate.css)
+Буквы по одной	Črka za črko
+Сборка и рассыпание	Sestavljanje in razpadanje
+Разрез и шторки	Rezi in žaluzije
+Объём и контур	Globina in obris
+Свечение	Sij
+Блики	Bleščice
+Взрывы	Eksplozije
+Печатная машинка	Pisalni stroj
+Волна букв	Val črk
+Буквы падают по одной	Črke padajo ena za drugo
+Пружинки по очереди	Vzmetne črke
+Сборка из разлёта	Sestavljanje iz razpršitve
+Домино	Domino
+Рассыпание	Razpadanje
+Дрожь букв	Tresoče črke
+Радуга по буквам	Mavrične črke
+Перелив цвета	Tok barve
+Разрез пополам	Prerez na pol
+Жалюзи	Žaluzije
+Шторка	Zavesa
+Из пикселей	Iz pikslov
+Выдавливание 3D	3D-izboklina
+Отражение	Odsev
+Контур рисуется	Obris se riše
+Качели букв	Gugajoče črke
+Бегущий огонёк	Tekoča luč
+Лучи из-за текста	Žarki za besedilom
+Световой контур	Svetleč obris
+Кольцо света	Svetlobni obroč
+Подсветка снизу	Luč od spodaj
+Двойной блик	Dvojni odsev
+Звёздочки-искорки	Iskrive zvezdice
+Блик по буквам	Blisk po črkah
+Хромовый отлив	Kromasti odsev
+Вспышка объектива	Odsev leče
+Взрыв букв	Črke eksplodirajo
+Ударная волна	Udarni val
+Осколки стекла	Stekleni drobci
+Салют	Ognjemet
+Из облака пыли	Iz oblaka prahu
+Вспышка взрыва	Blisk eksplozije
++ Эффекты текста	+ Učinki besedila
+Эффекты текста	Učinki besedila
+Эффекты текста и Magic.css · все анимации сразу играют на вашем тексте	Učinki besedila in Magic.css · vse animacije se predvajajo na vašem besedilu
+Возврат	Vrnitev
+Убрать из «Моих»?	Odstranim iz «Mojih»?
+— его можно снова взять в «Эффектах текста».	— znova ga lahko vzamete v «Učinkih besedila».
+Здесь будут ваши шрифты — добавьте их кнопками выше (Google Fonts, DaFont, другой сайт или свой файл).	Tu bodo vaše pisave — dodajte jih z gumbi zgoraj (Google Fonts, DaFont, druga stran ali svoja datoteka).

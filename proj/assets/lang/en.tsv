@@ -1,0 +1,1059 @@
+Открываю ваш профиль…	Opening your profile…
+Не нашёл ссылку на профиль — откройте его в меню сайта (аватар справа вверху).	Couldn't find the profile link — open it from the site menu (avatar at the top right).
+вход через Steam · ключ подхватится сам	sign in with Steam · the key is picked up automatically
+сайт	site
+Страница ключа	Key page
+Главная сайта	Site home
+Вставить ключ из буфера	Paste key from clipboard
+Мой профиль	My profile
+Ваш профиль SteamGridDB · загрузки, избранное, коллекции	Your SteamGridDB profile · uploads, favorites, collections
+Ключ SteamGridDB уже сохранён ✓ Загружать можно здесь кнопкой сайта «Add Images» — ваши файлы лежат в «Загрузки/SteamGrid».	SteamGridDB key is already saved ✓ You can upload here with the site's «Add Images» button — your files are in «Downloads/SteamGrid».
+Войдите через Steam на сайте. Когда откроется страница «API», ключ подхватится сам (если ключа нет — нажмите на сайте кнопку создания ключа).	Sign in with Steam on the site. When the «API» page opens, the key is picked up automatically (if there is no key yet, press the site's create-key button).
+Кнопка сайта «Add Images» открывает выбор файлов — готовые обложки лежат в «Загрузки/SteamGrid».	The site's «Add Images» button opens the file picker — finished covers are in «Downloads/SteamGrid».
+В буфере нет ключа — скопируйте его на странице «API» сайта.	No key in the clipboard — copy it on the site's «API» page.
+Страница ключа открыта, но ключ не виден — создайте его кнопкой на сайте или скопируйте и нажмите «Вставить ключ из буфера».	The key page is open but no key is visible — create one with the site's button, or copy it and press «Paste key from clipboard».
+Проверяю ключ…	Checking the key…
+Ключ найден, но сайт его не принял — попробуйте создать новый.	Key found, but the site rejected it — try creating a new one.
+Вход выполнен ✓ Ключ API получен и сохранён на телефоне.	Signed in ✓ API key received and saved on this device.
+SteamGridDB: вход выполнен	SteamGridDB: signed in
+Добавить своё	Add your own
+Добавить	Add
+без игры — выберите игру в Библиотеке, чтобы загружать на сайт	no game — pick a game in Games to upload to the site
+Фото	Photo
+Рамка	Frame
+Лого	Logo
+Картинка получена — выберите, под какой формат её подогнать.	Picture received — choose the format to fit it to.
+Под какой формат?	Which format?
+неактивна, пока не выбран формат	inactive until a format is chosen
+Сначала выберите фигуру сверху	First choose a shape above
+от неё зависит размер и форма кадра	it sets the size and shape of the image
+лого игры отдельным файлом	game logo as a separate file
+лучше PNG с прозрачным фоном	PNG with a transparent background works best
+лишние прозрачные поля обрежутся сами	extra transparent margins are trimmed automatically
+лого встанет поверх 	the logo goes on top of 
+положение и размер — в конструкторе	position and size — in the constructor
+Добавить лого	Add logo
+своя рамка для 	your own frame for 
+нужен PNG с прозрачным окном	needs a PNG with a transparent window
+подгонится без растяжения	fitted without stretching
+Добавить рамку	Add frame
+лучше фото от 	best a photo from 
+ px в ширину	 px wide
+лишние поля обрежутся сами	extra margins are trimmed automatically
+пропорции сохранятся, ничего не растянется	proportions are kept, nothing gets stretched
+Добавить фото	Add photo
+Создать	Create
+Повторить сейчас	Retry now
+Сервис завис — открыта новая сессия, продолжаю с последним запросом	The service hung — a new session was opened, continuing with the last request
+Открываю новую сессию…	Opening a new session…
+Новая сессия	New session
+Повторить	Retry
+Думаю…	Thinking…
+Рисую картинку…	Drawing the picture…
+ — не вышло после нескольких попыток	 — failed after several attempts
+ — перезапускаю с последним запросом	 — restarting with the last request
+Сбой: 	Error: 
+ — перезапускаю	 — restarting
+Отменено	Cancelled
+Сервис завис (нет ответа)	The service hung (no response)
+Связь оборвалась	Connection lost
+Нет ключа Gemini — добавьте бесплатный ключ в разделе «Чат ИИ → Подключение»	No Gemini key — add a free key in «AI Chat → Connection»
+Пустой ответ	Empty reply
+Нет ключа Pollinations — нажмите «Подключить бесплатный ИИ»	No Pollinations key — press «Connect free AI»
+Нет ключа OpenAI — добавьте его в разделе «Чат ИИ → Подключение»	No OpenAI key — add it in «AI Chat → Connection»
+Ключ Pollinations не подходит — подключите заново («Чат ИИ → Подключение»)	The Pollinations key doesn't work — connect again («AI Chat → Connection»)
+Бесплатный лимит Pollinations на сегодня закончился — жду пополнения	Today's free Pollinations limit is used up — waiting for a refill
+Модель «	Model «
+» не найдена у Pollinations — очистите поле модели	» not found at Pollinations — clear the model field
+Нет ключа OpenAI для картинок	No OpenAI key for pictures
+Пришла не картинка	The reply was not a picture
+OpenAI: на счёте нет средств (insufficient_quota)	OpenAI: no funds on the account (insufficient_quota)
+Лимит сервиса ИИ — пауза, потом продолжу сам	AI service limit — pausing, will continue on my own
+Сервис ИИ перегружен — подожду	The AI service is overloaded — waiting
+Разговор слишком длинный — сокращаю	The conversation is too long — shortening it
+Ключ OpenAI не подходит — проверьте его в «Подключении»	The OpenAI key doesn't work — check it in «Connection»
+ИИ: 	AI: 
+ошибка 	error 
+Лимит Google — пауза, потом продолжу сам	Google limit — pausing, will continue on my own
+Сервис Google перегружен — подожду	Google service overloaded — waiting
+Модель недоступна — пробую другую	Model unavailable — trying another one
+Ключ Gemini не подходит — проверьте его в «Подключении»	The Gemini key doesn't work — check it in «Connection»
+Google отказал в доступе: 	Google denied access: 
+Для картинок нужен бесплатный ключ Pollinations — добавьте его в «Чат ИИ → Подключение»	Pictures need a free Pollinations key — add it in «AI Chat → Connection»
+Бесплатный лимит картинок закончился — жду пополнения	The free picture limit is used up — waiting for a refill
+Генератор просит подождать (кулдаун)	The generator asks to wait (cooldown)
+Генератор перегружен — подожду	The generator is overloaded — waiting
+Генератор: ошибка 	Generator: error 
+Нет ключа Google для картинок	No Google key for pictures
+Повтор без пропорций	Retrying without aspect ratio
+Google не вернул картинку	Google returned no picture
+Кто отвечает в чате	Who answers in the chat
+Pollinations · бесплатно	Pollinations · free
+Google Gemini · бесплатно	Google Gemini · free
+OpenAI · платный ключ	OpenAI · paid key
+Подключить бесплатно (GitHub / почта)	Connect for free (GitHub / email)
+Войти / зарегистрироваться в OpenAI	Sign in / sign up to OpenAI
+Войти в Google AI Studio	Sign in to Google AI Studio
+Вход прямо в приложении — ключ API подхватится сам. Или вставьте его вручную:	Sign in right in the app — the API key is picked up automatically. Or paste it manually:
+Pollinations — бесплатный сервис: один ключ и для чата, и для картинок (Flux). Есть дневной бесплатный лимит — при упоре чат подождёт и продолжит сам.	Pollinations is a free service: one key for both chat and pictures (Flux). There is a daily free limit — when it runs out, the chat waits and continues on its own.
+Ключ Pollinations (sk_…)	Pollinations key (sk_…)
+Модель чата (пусто = openai):	Chat model (empty = openai):
+Ключ из platform.openai.com → API keys. Запросы оплачиваются с вашего счёта OpenAI.	Key from platform.openai.com → API keys. Requests are paid from your OpenAI account.
+Ключ OpenAI (sk-…)	OpenAI key (sk-…)
+Получить ключ OpenAI	Get an OpenAI key
+Модель (пусто = gpt-4o-mini):	Model (empty = gpt-4o-mini):
+Бесплатный ключ Google AI Studio (нужен аккаунт Google). Лимиты бесплатные, при упоре чат сам подождёт и продолжит.	Free Google AI Studio key (needs a Google account). Limits are free; when they run out, the chat waits and continues on its own.
+Ключ Gemini	Gemini key
+Получить ключ Gemini	Get a Gemini key
+Модель (пусто = автоматически):	Model (empty = automatic):
+✓ Ключ указан — чат готов	✓ Key set — chat is ready
+Без ключа чат умеет только рисовать картинки по описанию	Without a key the chat can only draw pictures from a description
+Кто рисует картинки	Who draws pictures
+Flux · бесплатно	Flux · free
+Google · платный	Google · paid
+OpenAI · платный	OpenAI · paid
+Pollinations (модель Flux): бесплатный ключ на enter.pollinations.ai.	Pollinations (Flux model): free key at enter.pollinations.ai.
+Ключ Pollinations	Pollinations key
+Получить ключ Pollinations	Get a Pollinations key
+Модель (по умолчанию flux):	Model (default flux):
+Картинки Google («Nano Banana») через API работают только с платным ключом. Можно указать отдельный ключ, иначе берётся ключ Gemini.	Google pictures («Nano Banana») work over the API only with a paid key. You can set a separate key, otherwise the Gemini key is used.
+Платный ключ Google (необязательно)	Paid Google key (optional)
+Используется ключ OpenAI из блока чата. Модель по умолчанию — gpt-image-1.	The OpenAI key from the chat block is used. Default model — gpt-image-1.
+Если сервис завис	If the service hangs
+Чат следит за каждым запросом: при зависании или кулдауне он ждёт и сам повторяет последний запрос — переписка не теряется. Бесплатно от Google без ключей: сделайте картинку в приложении Gemini и нажмите «Поделиться» → Cover Studio.	The chat watches every request: if it hangs or hits a cooldown, it waits and repeats the last request itself — nothing is lost. Free from Google without keys: make a picture in the Gemini app and tap «Share» → Cover Studio.
+Бесплатный ИИ · Pollinations	Free AI · Pollinations
+Вход в OpenAI	Sign in to OpenAI
+Вход в Google AI Studio	Sign in to Google AI Studio
+ключ API подхватится сам	the API key is picked up automatically
+Ключи API	API keys
+Регистрация	Sign up
+Баланс	Balance
+Ключ уже сохранён ✓ Можно создать новый — он заменит старый.	Key already saved ✓ You can create a new one — it will replace the old one.
+Бесплатно: войдите через GitHub (или почту) и нажмите создание ключа (Secret key). Ключ подхватится сам — он один на чат и на картинки.	Free: sign in with GitHub (or email) and create a key (Secret key). It is picked up automatically — one key for chat and pictures.
+Войдите или зарегистрируйтесь (почта, Microsoft или Apple). Затем «Create new secret key» — ключ подхватится сам. Ответы OpenAI оплачиваются с баланса аккаунта.	Sign in or sign up (email, Microsoft or Apple). Then «Create new secret key» — the key is picked up automatically. OpenAI replies are paid from the account balance.
+Войдите в Google и нажмите «Create API key» — ключ подхватится сам. Если Google не пускает во встроенное окно, создайте ключ в браузере и нажмите «Вставить ключ из буфера».	Sign in to Google and press «Create API key» — the key is picked up automatically. If Google blocks the built-in window, create the key in a browser and press «Paste key from clipboard».
+В буфере нет ключа — скопируйте его на странице ключей.	No key in the clipboard — copy it on the keys page.
+Нашёл ключ — проверяю…	Found a key — checking…
+Ключ найден, но сервис его не принял (код 	Key found, but the service rejected it (code 
+). Создайте новый.	). Create a new one.
+Ключ сохранён (проверить не удалось — нет связи). Чат переключён на 	Key saved (couldn't check it — no connection). The chat is switched to 
+Готово ✓ Ключ сохранён, чат переключён на 	Done ✓ Key saved, the chat is switched to 
+ — и чат, и картинки бесплатно.	 — chat and pictures for free.
+: ключ сохранён	: key saved
+Игры	Games
+Конструктор	Constructor
+Библиотека	Library
+Чат ИИ	AI Chat
+Экспорт	Export
+Профиль	Profile
+Настройки	Settings
+Поиск	Search
+Недавние	Recent
+Логотип	Logo
+Текст	Text
+Анимация	Animation
+Рамки	Frames
+Логотипы игр	Game logos
+Шаблоны лого	Logo templates
+Анимации лого	Logo animations
+Чат	Chat
+Подключение	Connection
+Сохранить	Save
+На SteamGridDB	To SteamGridDB
+Аккаунт	Account
+Мои загрузки	My uploads
+Хранилище	Storage
+О приложении	About
+Найдите игру — обложки, лого и иконки подтянутся с SteamGridDB	Find a game — covers, logos and icons come from SteamGridDB
+Своё фото, рамка или лого: выберите размер, приложение подгонит без растяжения	Your own photo, frame or logo: choose the size, the app fits it without stretching
+Фото + рамка + лого + анимация, живой предпросмотр	Photo + frame + logo + animation, live preview
+Рамки всех платформ, логотипы, шаблоны и анимации лого	Frames for all platforms, logos, templates and logo animations
+Gemini или OpenAI: картинки и советы прямо в чате	Gemini or OpenAI: pictures and tips right in the chat
+PNG и анимированный APNG для Steam Deck	PNG and animated APNG for Steam Deck
+Вход на SteamGridDB через Steam	Sign in to SteamGridDB with Steam
+Анимация по умолчанию, хранилище, версия	Default animation, storage, version
+◆  Проект не выбран	◆  No project selected
+Лого готово	Logo ready
+Анимировать лого шаблоном или сразу поставить на обложку?	Animate the logo with a template or put it on a cover right away?
+Анимировать	Animate
+На обложку	To a cover
+Поделиться → Cover Studio	Share → Cover Studio
+Не удалось открыть картинку	Couldn't open the picture
+Выберите картинку	Choose a picture
+Нет приложения для выбора картинок	No app to pick pictures
+Файл для SteamGridDB	File for SteamGridDB
+Готовые обложки — в папке Загрузки/SteamGrid	Finished covers are in the Downloads/SteamGrid folder
+Нет приложения для выбора файлов	No app to pick files
+Не удалось прочитать файл	Couldn't read the file
+Отмена	Cancel
+Позже	Later
+Не удалось открыть ссылку	Couldn't open the link
+Без анимации	No animation
+Блёстки	Sparkles
+Искры	Embers
+Дождь	Rain
+Снег	Snow
+Блик	Shine
+Свечение лого	Logo glow
+Мерцание	Flicker
+Плавный зум	Slow zoom
+Своя рамка	Own frame
+Подгонка фото	Photo fitting
+Открываю картинку…	Opening the picture…
+Сохранить лого	Save logo
+Сохранить рамку	Save frame
+Сохранить в 	Save to 
+Это не картинка или формат не поддерживается	This is not a picture or the format is not supported
+Ваше фото · 	Your photo · 
+Пропорции не меняются — ничего не растягивается и не сплющивается	Proportions don't change — nothing is stretched or squashed
+Если форма не совпадает:	If the shape doesn't match:
+Целиком	Whole
+Обрезать по фокусу	Crop to focus
+Цвет фона	Background color
+Рамка подгоняется под 	The frame is fitted to 
+ обрезкой без растяжения. Прозрачные места рамки останутся прозрачными.	 by cropping, without stretching. Transparent areas of the frame stay transparent.
+Результат · 	Result · 
+Пропорции сохранены	Proportions kept
+Качественное масштабирование (Lanczos)	High-quality scaling (Lanczos)
+Фото целиком, по краям — размытое продолжение	Whole photo, blurred extension at the edges
+Кадр по фокусу — двигайте рамку пальцем, щипок — масштаб	Focus crop — drag the frame with a finger, pinch to zoom
+Прозрачность сохраняется	Transparency is kept
+Мало пикселей: картинка увеличена в %.1f раза и будет мягче	Few pixels: the picture is enlarged %.1f times and will be softer
+Лого · 	Logo · 
+У картинки нет прозрачного фона. Можно убрать однотонный фон автоматически.	The picture has no transparent background. A solid background can be removed automatically.
+Убрать фон	Remove background
+Оставить как есть	Leave as is
+Результат (клетки = прозрачность)	Result (checkers = transparency)
+Лишние прозрачные поля обрезаны	Extra transparent margins trimmed
+Маленькое лого (	Small logo (
+ px) — на Hero может быть мягким	 px) — may look soft on Hero
+своё лого	own logo
+Лого сохранено	Logo saved
+Не удалось сохранить рамку	Couldn't save the frame
+Рамка добавлена в «Мои»	Frame added to «Mine»
+своё фото	own photo
+Без стиля	No style
+Эпоха PS2	PS2 era
+Пиксель-арт	Pixel art
+Аниме	Anime
+Реализм	Realism
+Комикс	Comic
+Неон / киберпанк	Neon / cyberpunk
+Хоррор	Horror
+Минимализм	Minimalism
+Формат: 	Format: 
+Стиль: 	Style: 
+Новый чат	New chat
+Новый чат?	New chat?
+История и картинки этого чата будут удалены.	The history and pictures of this chat will be deleted.
+Очистить	Clear
+⟳ Новая сессия	⟳ New session
+Новая сессия — как новая вкладка; последний запрос отправлен заново	New session — like a new tab; the last request was sent again
+Pollinations — бесплатно (один ключ на чат и картинки)	Pollinations — free (one key for chat and pictures)
+Google Gemini — бесплатный ключ	Google Gemini — free key
+OpenAI — платный ключ	OpenAI — paid key
+Подключить бесплатно	Connect for free
+Войти в 	Sign in to 
+Опишите изображение	Describe the image
+Формат картинки	Picture format
+Стиль	Style
+  фото прикреплено · убрать	  photo attached · remove
+Подключить бесплатный ИИ?	Connect free AI?
+Один бесплатный ключ Pollinations — и чат, и картинки. Вход прямо в приложении, ключ подхватится сам.	One free Pollinations key — both chat and pictures. Sign in right in the app, the key is picked up automatically.
+Подключить	Connect
+Вот моё фото — что можно сделать для обложки?	Here is my photo — what can be done for a cover?
+Google (платный ключ)	Google (paid key)
+OpenAI (платный ключ)	OpenAI (paid key)
+Чат: 	Chat: 
+нет ключа — запрос сразу идёт в генератор	no key — the request goes straight to the generator
+ · Картинки: 	 · Pictures: 
+Опишите картинку — сделаю её под выбранный формат	Describe a picture — I'll make it in the chosen format
+Например: «рыцарь в маске под дождём, тёмные тона». Потом картинку можно оживить эффектом и отправить в конструктор.	For example: «a masked knight in the rain, dark tones». The picture can then be animated with an effect and sent to the constructor.
+Подключите ИИ за минуту — вход прямо здесь, ключ подхватится сам. Pollinations бесплатен: один ключ и на чат, и на картинки.	Connect AI in a minute — sign in right here, the key is picked up automatically. Pollinations is free: one key for both chat and pictures.
+Подключить бесплатный ИИ	Connect free AI
+Бесплатно в Gemini → «Поделиться» → Cover Studio	Free in Gemini → «Share» → Cover Studio
+В 	To 
+Ещё 4 варианта	4 more variants
+Оживить: 	Animate: 
+Оживить	Animate
+Другой формат	Other format
+Подогнать под	Fit to
+Работаю…	Working…
+Последний запрос сохранён — продолжу сам с тем же разговором.	The last request is saved — I'll continue the same conversation on my own.
+Повтор через 	Retry in 
+   ⟳ Новая сессия	   ⟳ New session
+Отменить	Cancel
+   Отменить	   Cancel
+Если сервис завис дольше минуты — чат перезапускается сам	If the service hangs for over a minute, the chat restarts itself
+Недавние игры	Recent games
+Добавьте Grid и Hero — здесь появится превью	Add Grid and Hero — a preview appears here
+Все	All
+пример	example
+Это пример — пробуйте рамки, лого и анимации. Добавьте свою картинку, и настройки перенесутся на неё.	This is an example — try frames, logos and animations. Add your own picture and the settings carry over to it.
+Своё фото	Own photo
+С SteamGridDB	From SteamGridDB
+В ИИ	In AI
+Сначала найдите игру	Find a game first
+Лого: тянуть — двигать · два пальца — размер и поворот · розовые линии — центр	Logo: drag to move · two fingers — size and rotation · pink lines — center
+Готово → в Экспорт	Done → to Export
+Откуда взять лого	Where to get a logo
+Лого на обложке	Logo on cover
+Без лого	No logo
+Сменить лого	Change logo
+Положение — как в Steam	Position — as in Steam
+Готовые места	Preset spots
+Внизу слева	Bottom left
+Сверху по центру	Top center
+По центру	Center
+Внизу по центру	Bottom center
+Слева ↑90°	Left ↑90°
+Справа ↓90°	Right ↓90°
+Слева сверху ↑	Top left ↑
+Свободно	Free
+Сверху	Top
+Снизу	Bottom
+Размер	Size
+Прозрачность	Opacity
+Тень / свечение	Shadow / glow
+Поворот	Rotation
+Отступ от края	Edge margin
+Лого над рамкой	Logo above frame
+Под рамкой	Below frame
+Сброс	Reset
+Своё PNG	Own PNG
+Шаблон	Template
+Поиск рамок…	Search frames…
+Фото в окне рамки	Photo in the frame window
+В окне	In window
+Фото на весь кадр	Photo fills the frame
+Шаблон коробки с оригинальной полосой платформы: на Wide и Hero полоса сама становится корешком.	Box template with the original platform strip: on Wide and Hero the strip becomes a spine by itself.
+Цвет полосы	Strip color
+А	A
+Надпись на рамке	Text on the frame
+Значок платформы	Platform badge
+Вместо надписи можно поставить свою картинку — значок консоли, лого издателя. Она встанет в слот рамки без искажений и будет у этой рамки на всех обложках.	Instead of the text you can put your own picture — a console badge, a publisher logo. It fits into the frame slot without distortion and stays on this frame on all covers.
+Загрузить значок	Upload badge
+Не удалось сохранить значок	Couldn't save the badge
+Убрать значок	Remove badge
++ Своя рамка (PNG)	+ Own frame (PNG)
+PlayStation, Nintendo, Xbox и Steam — шаблоны коробок с оригинальными полосами: полоса, корешок, уголок, рамка со значком и тонкая плашка для больших лого. Для остальных платформ — нарисованные шаблоны со слотом под свой значок.	PlayStation, Nintendo, Xbox and Steam — box templates with original strips: strip, spine, corner, frame with badge and a slim plate for big logos. For other platforms — drawn templates with a slot for your own badge.
+Мои	Mine
+Без рамки	No frame
+Моя	Mine
+Анимация лого	Logo animation
+Сначала добавьте лого — вкладка «Лого» или «Текст».	Add a logo first — the «Logo» or «Text» tab.
+Лого сейчас выключено на этой обложке — включите его во вкладке «Лого».	The logo is off on this cover — turn it on in the «Logo» tab.
+Все анимации лого →	All logo animations →
+Цвет  	Color  
+Фон и частицы	Background and particles
+Этот эффект меняет всю картинку в каждом кадре — файл получится тяжелее.	This effect changes the whole picture every frame — the file will be heavier.
+Длительность и плавность	Duration and smoothness
+ с	 s
+ к/с	 fps
+Анимация сохраняется как APNG (.png) — Steam показывает её в библиотеке. Блёстки, искры, блик и свечение дают самые лёгкие файлы.	The animation is saved as APNG (.png) — Steam shows it in the library. Sparkles, embers, shine and glow give the lightest files.
+Текстовое лого из шаблона	Text logo from a template
+Название игры	Game title
+Нажмите на стиль — лого встанет на обложку. Потом его можно двигать и анимировать (вкладка «Анимация»).	Tap a style — the logo goes onto the cover. Then it can be moved and animated («Animation» tab).
+Рисую лого…	Drawing the logo…
+шаблон «	template «
+Картинка	Picture
+Источник: 	Source: 
+Размер 	Size 
+Это анимированная обложка с SteamGridDB. Пока вы её не меняете, она экспортируется как есть. 	This is an animated cover from SteamGridDB. While you don't change it, it is exported as is. 
+Если добавить рамку, лого или эффект — сохранится ваш вариант (на основе первого кадра).	If you add a frame, logo or effect, your version is saved (based on the first frame).
+Заменить фото	Replace photo
+Взять с SGDB	Take from SGDB
+Сделать в ИИ	Make with AI
+Убрать 	Remove 
+ из проекта	 from the project
+Убрать картинку?	Remove the picture?
+ будет удалён из проекта.	 will be removed from the project.
+Убрать	Remove
+Пока нечего сохранять	Nothing to save yet
+Здесь появятся ваши обложки: Grid, Wide, Hero, лого и иконка — PNG или анимированный APNG, сразу в «Загрузки/SteamGrid». Создайте первую любым способом:	Your covers will appear here: Grid, Wide, Hero, logo and icon — PNG or animated APNG, straight to «Downloads/SteamGrid». Create the first one any way you like:
+Найти игру	Find a game
+Конструктор (пример)	Constructor (example)
+Без игры	No game
+ · отметьте нужные размеры	 · tick the sizes you need
+анимированное лого · APNG · 	animated logo · APNG · 
+PNG с прозрачным фоном	PNG with transparent background
+анимация · APNG (.png) · 	animation · APNG (.png) · 
+с сайта	from the site
+лого: 	logo: 
+статичная · PNG	static · PNG
+эффект на весь кадр — файл будет тяжёлым	full-frame effect — the file will be heavy
+по размеру лого	logo size
+основной	main
+ · тяжёлый в анимации	 · heavy when animated
+Анимация: 	Animation: 
+ с · 	 s · 
+ кадров/с · формат APNG (.png). Steam показывает такие файлы анимированными.	 fps · APNG format (.png). Steam shows such files animated.
+Сохранить в Загрузки	Save to Downloads
+На SGDB	To SGDB
+Папка: Загрузки/SteamGrid/	Folder: Downloads/SteamGrid/
+Ничего не отмечено	Nothing selected
+Готовлю 	Preparing 
+ из 	 of 
+не хватило памяти — уберите 4K или анимацию	not enough memory — remove 4K or the animation
+Не удалось сохранить	Couldn't save
+Сохранено в 	Saved to 
+Без названия	Untitled
+не удалось создать файл	couldn't create the file
+Загрузки/	Downloads/
+прозрачный	transparent
+обложка в библиотеке	cover in the library
+старый размер	old size
+Grid широкий	Grid wide
+«недавние игры»	«recent games»
+маленький	small
+ГЕРОЙ	HERO
+фон страницы игры	game page background
+ЛОГО	LOGO
+ИКОНКА	ICON
+Иконка	Icon
+КВАДРАТ	SQUARE
+Квадрат	Square
+квадратный grid	square grid
+ПК / Steam	PC / Steam
+Постеры	Posters
+Wii · кейс	Wii · case
+DS · корешок	DS · spine
+ПК	PC
+Аркада	Arcade
+Постер · белый	Poster · white
+Постер · чёрный	Poster · black
+Кино	Cinema
+Только значок	Badge only
+Раскладка как на коробках разных платформ: полоса, уголок, корешок, кейс, картридж, постер. На широких форматах полоса сама становится вертикальным корешком.	Layouts like on boxes of different platforms: strip, corner, spine, case, cartridge, poster. On wide formats the strip becomes a vertical spine by itself.
+Здесь будут ваши рамки для 	Your frames for this format will be here: 
++ Своя рамка (PNG с прозрачным окном)	+ Own frame (PNG with a transparent window)
+Сначала добавьте картинку для 	First add a picture for 
+Поставить рамку на 	Put the frame on 
+ или задать свой значок для её слота (картинка встанет вместо надписи на всех обложках с этой рамкой).	 or set your own badge for its slot (the picture replaces the text on all covers with this frame).
+\n\nСвой значок уже задан.	\n\nYour own badge is already set.
+Свой значок	Own badge
+Значок сохранён	Badge saved
+ с SteamGridDB	 from SteamGridDB
+Статичные	Static
+Анимированные	Animated
+Загружаю…	Loading…
+Показать ещё	Show more
+Здесь пока пусто — можно сделать свою обложку	Nothing here yet — you can make your own cover
+Нажмите на картинку, чтобы взять её в проект	Tap a picture to take it into the project
+анимир.	anim.
+Скачиваю…	Downloading…
+не удалось открыть картинку	couldn't open the picture
+, автор 	, by 
+, анимированная	, animated
+Ошибка: 	Error: 
+Поиск игры: название, сокращение, по-русски…	Search a game: title, abbreviation, in Russian…
+Не Steam / эмуляторы	Non-Steam / emulators
+Опечатки, сокращения («hk») и русские названия понимаются	Typos, abbreviations («hk») and Russian titles are understood
+Поиск игр работает через ваш аккаунт SteamGridDB	Game search works through your SteamGridDB account
+Вход — через Steam, отдельного пароля нет. Ключ подхватится сам.	Sign in with Steam, no separate password. The key is picked up automatically.
+Войти в SteamGridDB	Sign in to SteamGridDB
++ Добавить своё фото, рамку или лого	+ Add your own photo, frame or logo
+Как будет на Steam Deck	How it looks on Steam Deck
+Главная и страница игры в игровом режиме: Hero с лого сверху, обложки Grid в ряду.	Home and game page in game mode: Hero with the logo on top, Grid covers in a row.
+без SteamGridDB	without SteamGridDB
+Ищу…	Searching…
+Ничего не нашлось — попробуйте по-английски	Nothing found — try in English
+Найдено: 	Found: 
+» сохранён в «Игры → Недавние»	» saved in «Games → Recent»
+ — инструменты	 — tools
+Игра без SteamGridDB: можно делать свои обложки, загрузка на сайт недоступна	Game without SteamGridDB: you can make your own covers, uploading to the site is unavailable
+✓ готово — открыть конструктор	✓ ready — open the constructor
+на SGDB: …	on SGDB: …
+С SGDB	From SGDB
+ИИ	AI
+SteamGridDB не ответил	SteamGridDB didn't respond
+на SGDB 	on SGDB 
+ · анимир. 	 · anim. 
+на SGDB пока нет — сделайте первым	nothing on SGDB yet — be the first
+Ваше лого	Your logo
+Сейчас показан пример. Загрузите фото логотипа — фон уберётся на следующем шаге — или возьмите лого игры из библиотеки.	An example is shown now. Upload a photo of a logo — the background is removed in the next step — or take a game logo from the library.
+Загрузить фото лого	Upload logo photo
+Текстом	As text
+Сделать это текстовое лого моим	Make this text logo mine
+шаблон «metal»	template «metal»
+Применить к лого и обложкам	Apply to logo and covers
+Сохранить анимированное лого	Save animated logo
+APNG с прозрачным фоном · 	APNG with transparent background · 
+ с цикл	 s loop
+» — на лого	» — on the logo
+ и 	 and 
+ обложк	 cover
+ах	s
+Готовлю анимацию…	Preparing the animation…
+Кадры: 	Frames: 
+✓ Сохранено: 	✓ Saved: 
+Не вышло: 	Failed: 
+Пульс свечения	Glow pulse
+Золотой перелив	Golden shimmer
+Неон-мерцание	Neon flicker
+Глитч	Glitch
+Голограмма	Hologram
+Появление	Appear
+Сборка из искр	Spark assembly
+Огонь	Fire
+Волна	Wave
+3D-поворот	3D spin
+Парение	Float
+Удар	Impact
+прозрачные PNG · SteamGridDB	transparent PNG · SteamGridDB
+Поиск логотипа по игре…	Search logos by game…
+Официальный	Official
+Белый	White
+Чёрный	Black
+Фанатский	Fan-made
+♥ Избранное	♥ Favorites
+Логотипы игр — с SteamGridDB	Game logos — from SteamGridDB
+Тысячи официальных и фанатских логотипов с прозрачным фоном. Чтобы искать их, войдите в SteamGridDB — через Steam, ключ подхватится сам.	Thousands of official and fan-made logos with transparent backgrounds. To search them, sign in to SteamGridDB — with Steam, the key is picked up automatically.
+Долгое нажатие — в избранное (хранится на телефоне, работает без интернета).	Long press — add to favorites (stored on the device, works offline).
+Войдите в SteamGridDB (раздел «Профиль»), чтобы искать логотипы	Sign in to SteamGridDB («Profile» section) to search logos
+Найдите игру, чтобы увидеть её логотипы	Find a game to see its logos
+Логотипы «	Logos «
+Логотипов этого вида нет — попробуйте «Все» или сделайте своё лого из шаблона	No logos of this kind — try «All» or make your own logo from a template
+Избранного пока нет — долгое нажатие на лого добавит его сюда	No favorites yet — a long press on a logo adds it here
+Избранное: 	Favorites: 
+Убрать из избранного?	Remove from favorites?
+Добавлено в избранное	Added to favorites
+Не удалось сохранить: 	Couldn't save: 
+Скачиваю лого…	Downloading the logo…
+не картинка	not a picture
+Лого поставлено	Logo placed
+Металл	Metal
+Неон	Neon
+Пиксель 8-bit	Pixel 8-bit
+Золото	Gold
+Минимал	Minimal
+SteamGridDB · вход выполнен	SteamGridDB · signed in
+Вход в SteamGridDB	Sign in to SteamGridDB
+Ключ API ✓ · загружено из приложения: 	API key ✓ · uploaded from the app: 
+Регистрация и вход — через Steam, ключ API подхватится сам	Sign up and sign in with Steam, the API key is picked up automatically
+Выйти	Sign out
+Выйти из аккаунта?	Sign out of the account?
+Ключ будет удалён с устройства.	The key will be removed from the device.
+Пока нет проектов	No projects yet
+Найдите игру во вкладке «Поиск» — для каждой игры заводится свой проект, и он сохраняется здесь.	Find a game in the «Search» tab — each game gets its own project, and it is saved here.
+К поиску	To search
+Нажмите, чтобы продолжить. Удержите — удалить проект (файлы в Загрузках останутся).	Tap to continue. Hold to delete a project (files in Downloads stay).
+открыт · 	open · 
+Открыт проект «	Project «
+Это открытый проект — сначала откройте другой	This is the open project — open another one first
+Удалить проект?	Delete the project?
+» исчезнет из приложения. Сохранённые файлы в Загрузках останутся.	» will disappear from the app. Saved files in Downloads stay.
+Удалить	Delete
+Анимация по умолчанию	Default animation
+Длина цикла	Loop length
+Кадров в секунду	Frames per second
+Формат — APNG (.png): Steam и Steam Deck показывают его анимированным. Больше кадров — плавнее, но файл тяжелее.	Format — APNG (.png): Steam and Steam Deck show it animated. More frames are smoother, but the file is heavier.
+Проекты: 	Projects: 
+ шт.	 pcs.
+Свои рамки и значки: 	Own frames and badges: 
+Картинки чата: 	Chat pictures: 
+Кэш превью: 	Preview cache: 
+Очистить кэш	Clear cache
+Очистить чат	Clear chat
+Кэш очищен	Cache cleared
+Очистить чат?	Clear the chat?
+Вся переписка и картинки чата будут удалены.	All messages and pictures of the chat will be deleted.
+Готовые обложки сохраняются в Загрузки/SteamGrid/<игра> и не зависят от этих данных.	Finished covers are saved to Downloads/SteamGrid/<game> and don't depend on this data.
+Обложки, герои, лого и иконки для Steam Deck и SteamGridDB: поиск игр, свои фото с умной подгонкой, рамки платформ, анимации лого, ИИ-чат и загрузка на сайт.	Covers, heroes, logos and icons for Steam Deck and SteamGridDB: game search, your own photos with smart fitting, platform frames, logo animations, AI chat and uploading to the site.
+Рамки повторяют раскладку коробок и нарисованы с нуля; официальные логотипы консолей не встроены — для них есть слот «свой значок». Логотипы игр берутся с SteamGridDB.	Box templates follow the layout of real boxes; for platforms without original strips there is a slot for your own badge. Game logos come from SteamGridDB.
+Нет ключа SteamGridDB — войдите в аккаунт в Настройках	No SteamGridDB key — sign in to the account in Profile
+Ключ SteamGridDB не подходит — войдите в аккаунт заново	The SteamGridDB key doesn't work — sign in to the account again
+SteamGridDB просит подождать (слишком много запросов)	SteamGridDB asks to wait (too many requests)
+SteamGridDB: ошибка 	SteamGridDB: error 
+Не удалось скачать (	Couldn't download (
+Сначала войдите в аккаунт SteamGridDB (Настройки)	Sign in to the SteamGridDB account first (Profile)
+Файл слишком большой для сайта	File too large for the site
+Ошибка 	Error 
+Своё лого	Own logo
+шаблоны · пишешь название — готово	templates · type a title — done
+Цвет	Color
+«А» — цвета стиля. Шрифты, обводка и свечение подобраны под каждый стиль.	«A» — style colors. Fonts, outline and glow are tuned for each style.
+Использовать	Use
+Использовать «	Use «
+Рисую…	Drawing…
+ · найдено на сайте ✓	 · found on the site ✓
+Сначала войдите в аккаунт	Sign in to the account first
+Справа	On the right
+Ниже	Below
+ — вход на SteamGridDB через Steam. Ключ подхватится сам, и здесь появится список обложек для загрузки, а рядом — ваш профиль на сайте.	 — sign in to SteamGridDB with Steam. The key is picked up automatically, then the list of covers to upload appears here, with your profile on the site next to it.
+Игра не выбрана на SteamGridDB	Game not selected on SteamGridDB
+Найдите игру в разделе «Игры» — загрузка идёт на её страницу. 	Find a game in the «Games» section — the upload goes to its page. 
+ — ваш профиль на сайте.	 — your profile on the site.
+К поиску игр	To game search
+ · анимация	 · animation
+Стиль (как на сайте)	Style (as on the site)
+Нечего загружать	Nothing to upload
+Картинки, взятые с SteamGridDB без изменений, уже есть на сайте.	Pictures taken from SteamGridDB unchanged are already on the site.
+Метки	Tags
+Юмор	Humor
+«Мерцание» — если в анимации есть вспышки (правило сайта).	«Flicker» — if the animation has flashes (site rule).
+Проверка перед загрузкой	Check before upload
+Открыть страницу игры на сайте	Open the game page on the site
+Проверяю…	Checking…
+: размер 	: size 
+ совпадает с форматом	 matches the format
+ не совпадает	 doesn't match
+: файл 	: file 
+: не удалось подготовить файл	: couldn't prepare the file
+Без растяжения: картинки подогнаны с сохранением пропорций	No stretching: pictures are fitted with proportions kept
+Большие файлы сайт может не принять — тогда уменьшите длительность анимации или кадры в секунду.	The site may reject large files — then shorten the animation or lower the frames per second.
+Загрузить	Upload
+Загружаю 	Uploading 
+ загружен — появится на сайте после проверки	 uploaded — appears on the site after review
+Готово	Done
+Часть не загрузилась — можно загрузить вручную на странице игры (файлы есть в Экспорте)	Some uploads failed — you can upload manually on the game page (the files are in Export)
+Загрузок пока нет	No uploads yet
+Когда отправите обложки на SteamGridDB из раздела «Экспорт → На SteamGridDB», они появятся здесь со ссылкой на страницу игры.	When you send covers to SteamGridDB from «Export → To SteamGridDB», they appear here with a link to the game page.
+К загрузке	To upload
+Загружено отсюда: 	Uploaded from here: 
+. Новые работы появляются на сайте после проверки модераторами.	. New works appear on the site after moderator review.
+На сайте ›	On the site ›
+Очистить список	Clear list
+Очистить список?	Clear the list?
+Работы на сайте не удалятся — только этот список.	Works on the site won't be deleted — only this list.
+полоса	strip
+корешок	spine
+уголок	corner
+рамка	frame
+плашка	plate
+чёрный кейс	black case
+тёмная рамка	dark frame
+кейс	case
+КБ	KB
+МБ	MB
+обложк	cover
+Язык	Language
+Язык интерфейса	Interface language
+Как в системе	System default
+Меняется только язык меню и подсказок. Проекты, ключи, чат и файлы остаются как есть. ИИ в чате отвечает на выбранном языке.	Only the language of menus and hints changes. Projects, keys, chat and files stay as they are. The AI in the chat answers in the chosen language.
+Анимация по умолчанию, хранилище, версия, язык	Default animation, storage, version, language
+Pollinations, Gemini или OpenAI: картинки и советы прямо в чате	Pollinations, Gemini or OpenAI: pictures and tips right in the chat
+ МБ	 MB
+ КБ	 KB
+Без ключей	No keys
+Чат без ключей	Chat without keys
+Вход / регистрация	Sign in / sign up
+⟳ Новый чат	⟳ New chat
+Без ключей: пишите сразу как гость или войдите в свой аккаунт сервиса. Долгое нажатие на картинку в чате — забрать её в обложку.	No keys: write right away as a guest or sign in to your account of the service. Long press a picture in the chat to take it into a cover.
+Картинка из чата	Picture from the chat
+Забрать эту картинку в приложение и подогнать под формат обложки?	Take this picture into the app and fit it to a cover format?
+Забрать	Take
+Скачивание файлов в веб-чате не поддерживается	Downloading files in the web chat is not supported
+Забираю картинку…	Taking the picture…
+Не удалось забрать картинку — сохраните её на сайте кнопкой загрузки и добавьте через «Добавить».	Couldn't take the picture — save it with the site's download button and add it via «Add».
+Готово ✓ Выберите формат — картинка подгонится без растяжения.	Done ✓ Choose a format — the picture is fitted without stretching.
+Чат с ИИ	AI chat
+Можно сразу общаться без ключей — в чате ChatGPT, Copilot или Duck.ai прямо в приложении (как гость или со входом). Или подключить бесплатный ключ Pollinations для этого чата.	You can chat right away without keys — in ChatGPT, Copilot or Duck.ai right in the app (as a guest or signed in). Or connect a free Pollinations key for this chat.
+Ключ Pollinations	Pollinations key
+: файл 	: file 
+Проекты → SteamGridDB	Projects → SteamGridDB
+Сохранить на планшет	Save to tablet
+Проекты наборами — прямо на SteamGridDB или на планшет	Projects as sets — straight to SteamGridDB or to the tablet
+Сначала войдите в аккаунт SteamGridDB	First sign in to your SteamGridDB account
+Ниже — вход на сайт через Steam. Ключ подхватится сам, и здесь появятся ваши проекты для загрузки.	Below — sign in to the site with Steam. The key is picked up automatically, and your projects for upload will appear here.
+Пока нет проектов	No projects yet
+Соберите обложку в «Конструкторе» или найдите игру в «Игры» — проект появится здесь, и его можно будет загрузить на сайт одной кнопкой.	Make a cover in «Constructor» or find a game in «Games» — the project appears here and can be uploaded to the site with one button.
+Мой профиль на сайте	My profile on the site
+Загрузить на SteamGridDB	Upload to SteamGridDB
+Мои проекты	My projects
+Все	All
+Снять	Clear
+✓ игра на сайте	✓ game on the site
+ищу игру на сайте…	looking for the game on the site…
+⚠ выберите игру	⚠ choose the game
+ файлов	 files
+ файла	 files
+ файл	 file
+Отмечено: 	Selected: 
+ проектов	 projects
+ проекта	 projects
+ проект	 project
+Открываю проект…	Opening the project…
+Как будет на Steam Deck	How it will look on Steam Deck
+Что и куда загрузится	What goes where
+Метки для сайта	Tags for the site
+Вспышки (эпилепсия)	Flashing (epilepsy)
+«Вспышки» отмечены сами: в анимации есть мерцание — так требует сайт.	«Flashing» was ticked automatically: the animation flickers — the site requires it.
+Всё заполнено автоматически: игра, раздел, стиль, формат файла и метки. Достаточно нажать «Загрузить на SteamGridDB». Если сайт не примет файл из‑за веса, приложение само пережмёт его и отправит ещё раз.	Everything is filled in automatically: game, section, style, file format and tags. Just press «Upload to SteamGridDB». If the site refuses a file for its size, the app makes it lighter and sends it again.
+Игра на SteamGridDB:	Game on SteamGridDB:
+Сменить	Change
+Выберите другую игру	Choose another game
+Ищу игру на сайте по названию проекта…	Looking for the game on the site by the project name…
+⚠ Игра не указана — выберите, к какой игре загрузить	⚠ No game — choose which game to upload to
+Найти	Find
+Выбрать	Choose
+Ищу «	Searching «
+Ничего не найдено — попробуйте по-английски, как в Steam	Nothing found — try the English title, as in Steam
+→ раздел 	→ section 
+уже есть на сайте	already on the site
+лого с ваших обложек	logo from your covers
+анимация · WebP	animation · WebP
+файл как есть	file as is
+ · стиль: 	 · style: 
+Укажите игру для проекта «	Choose the game for the project «
+» — без неё сайт не примет загрузку.	» — the site won't accept the upload without it.
+ → раздел 	 → section 
+ · появится после проверки сайтом	 · will appear after the site's review
+Готово: всё отправлено на SteamGridDB. Проверить — «Мой профиль на сайте».	Done: everything was sent to SteamGridDB. To check — «My profile on the site».
+Загружено 	Uploaded 
+. Причины — в строках выше.	. Reasons are in the lines above.
+не удалось подготовить файл	could not prepare the file
+Через сайт	Via the site
+Файл подставлен из приложения	File filled in from the app
+На сайте нажмите загрузку (Upload) и выберите раздел — файл подставится сам	On the site press Upload and choose the section — the file is filled in automatically
+Не удалось подготовить файл для сайта	Could not prepare the file for the site
+Сайт не принял сохранённый ключ — войдите заново, новый ключ подхватится сам	The site refused the saved key — sign in again, the new key is picked up automatically
+анимация как на обложке: 	animation as on the cover: 
+Свой шаблон	Own template
+Свой шаблон · правка	Own template · edit
+собирается как встроенные и сам подстраивается под Grid, Wide и Hero	built like the built-in ones and adapts to Grid, Wide and Hero by itself
+Живой предпросмотр сразу на всех форматах	Live preview on all formats at once
+Wide — полоса сама становится корешком	Wide — the band turns into a spine by itself
+Мои шаблоны — появятся в списке рамок рядом со встроенными	My templates — they appear in the frame list next to the built-in ones
+Дублировать	Duplicate
+Удалить	Delete
+Удалить шаблон?	Delete the template?
+Сохранить шаблон	Save template
+Основа	Base
+С нуля	From scratch
+На основе встроенного	Based on a built-in one
+Из своей картинки	From your own picture
+Нажмите на шаблон — его цвета, надпись и значок станут основой, дальше меняйте что угодно.	Tap a template — its colours, text and badge become the base, then change anything.
+Тип	Type
+Полоса сверху	Top band
+Полоса снизу	Bottom band
+Корешок слева	Left spine
+Корешок справа	Right spine
+Узкая плашка	Thin plate
+Уголок	Corner
+Рамка	Frame
+Рамка + полоса	Frame + band
+Цвета	Colours
+Плашка	Plate
+Надпись	Text
+Кант	Edge
+Свой	Custom
+Градиент	Gradient
+Толщина	Thickness
+Текст на плашке (можно пусто)	Text on the plate (may be empty)
+Жирный	Bold
+Курсив	Italic
+Узкий	Narrow
+Слева	Left
+По центру	Centre
+Значок или логотип	Badge or logo
+Свой файл (фон уберётся сам)	Your file (background removed automatically)
+Заменить значок	Replace the badge
+Без значка	No badge
+В начале	At the start
+В конце	At the end
+Название и раздел	Name and section
+Название шаблона	Template name
+Оттенок	Hue
+Насыщенность	Saturation
+Яркость	Brightness
+Не удалось сохранить шаблон	Could not save the template
+Шаблон удалён	Template deleted
+Копия сохранена	Copy saved
+Не удалось скопировать	Could not copy
+Не удалось удалить	Could not delete
++ Свой шаблон	+ Own template
+Изменить	Edit
+Удалить фон	Remove background
+розовым — что станет прозрачным (там будет видно фото)	pink — what becomes transparent (the photo shows there)
+Готовые формы	Ready shapes
+Вручную — заливка	Manual — fill
+Формат:	Format:
+⤢ целиком	⤢ fit
+Сохранить и для:	Also save for:
+Сделать шаблон	Make template
+Считаю…	Working…
+ · фото подогнано без растяжения	 · picture fitted without stretching
+По цвету картинки	By the picture's colours
+Окно для фото — по форме	Window for the photo — by shape
+Оставить только часть картинки	Keep only part of the picture
+Форма — только основа: дальше любой кусок можно убрать или вернуть на вкладке «Вручную — заливка».	The shape is only the base: any part can then be removed or brought back on the «Manual — fill» tab.
+Середину и фон вокруг	Middle and background around
+Только середину	Only the middle
+Только фон вокруг	Only the background around
+Прямоугольное окно	Rectangular window
+Под полосой сверху	Below a top band
+Справа от корешка	Right of a spine
+Над полосой снизу	Above a bottom band
+Между двумя полосами	Between two bands
+Только уголок	Only a corner
+Лента в углу	Corner ribbon
+Только тонкие края	Only thin edges
+Овальное окно	Oval window
+Оставить как есть	Keep as is
+Инструмент	Tool
+Убрать заливкой	Remove by fill
+станет прозрачным	becomes transparent
+Залить цветом	Fill with colour
+перекрасить область	recolour an area
+Вернуть заливкой	Bring back by fill
+вернуть как было	restore as it was
+Пипетка	Eyedropper
+взять цвет	pick a colour
+Цвет заливки:	Fill colour:
+Допуск цвета — сколько похожих оттенков захватить	Colour tolerance — how many similar shades to take
+Мало … много	Few … many
+Сгладить край	Smooth the edge
+Только связанная область	Connected area only
+Этот цвет по всей картинке	This colour across the picture
+Как это работает	How it works
+1. Нажмите на картинку — область под пальцем и всё похожее по цвету рядом зальётся.\n2. Захватило лишнее — «Отменить» и уменьшите допуск. Не хватило — увеличьте.\n3. Мелкие места — приблизьте двумя пальцами или кнопкой ＋, двигайте одним пальцем.	1. Tap the picture — the area under your finger and everything similar in colour next to it is filled.\n2. Took too much — «Undo» and lower the tolerance. Not enough — raise it.\n3. Small spots — zoom with two fingers or the ＋ button, move with one finger.
+↶ Отменить	↶ Undo
+↷ Повторить	↷ Redo
+⟲ Сбросить всё	⟲ Reset all
+Показать прозрачное:	Show transparent as:
+розовым	pink
+клетками	checkerboard
+на фото	over the photo
+Цвет взят — нажмите, что залить им	Colour picked — tap what to fill with it
+Сохраняю шаблон…	Saving the template…
+Шаблон готов для 	Template ready for 
+ формата — он в «Мои»	 format — it is in «Mine»
+ форматов — он в «Мои»	 formats — it is in «Mine»
+Не удалось открыть картинку	Could not open the picture
+Изменить шаблон «	Edit template «
+Страница не открылась — нажмите «←», чтобы вернуться, или «⟳», чтобы повторить.	The page didn't open — press «←» to go back or «⟳» to try again.
+Свой шаблон. Удалить его или перенести в другой раздел списка рамок?	Own template. Delete it or move it to another section of the frame list?
+В другой раздел	To another section
+В какой раздел перенести «	Which section to move «
+»?	» to?
+Шаблон перенесён в «	Template moved to «
+Свои шаблоны: удержите плитку — удалить или перенести в другой раздел.	Own templates: press and hold a tile to delete it or move it to another section.
++ Сразу несколько	+ Several at once
+Выберите картинки	Choose pictures
+Добавляю рамки: 	Adding frames: 
+Не удалось добавить рамки	Could not add the frames
+Добавлено рамок для 	Frames added for 
+. У картинок без прозрачности середина вырезана сама — точнее можно через «+ Свой шаблон».	. For pictures without transparency the middle was cut out automatically — for more precision use «+ Own template».
+Нажмите, чтобы продолжить. Кружок с тремя точками или удержание — переименовать или удалить проект (файлы в Загрузках останутся).	Tap to continue. The three-dot button or press and hold — rename or delete a project (files in Downloads stay).
+Что сделать с проектом?	What to do with the project?
+Переименовать	Rename
+Сбросить название	Reset name
+Сохранить	Save
+Своё название видно только вам.	Your own name is visible only to you.
+Своё название видно только вам. Загрузка на SteamGridDB по-прежнему уйдёт в игру «	Your own name is visible only to you. Uploads to SteamGridDB still go to the game «
+Взять в приложение	Take into the app
+Обложка Grid · 600×900	Grid cover · 600×900
+Обложка Wide · 920×430	Wide cover · 920×430
+Hero · 1920×620	Hero · 1920×620
+Квадрат · 1024×1024	Square · 1024×1024
+Лого — для текущего проекта	Logo — for the current project
+Иконка	Icon
+Рамка или плашка — «Удалить фон» → «Сделать шаблон»	Frame or plate — «Remove background» → «Make template»
+Беру картинку с сайта…	Taking the picture from the site…
+Не удалось взять картинку — откройте её на сайте и попробуйте ещё раз.	Could not take the picture — open it on the site and try again.
+Это уменьшенная копия: для полного размера откройте картинку на сайте и возьмите её там.	This is a small preview: for the full size, open the picture on the site and take it there.
+Картинка получена — выберите, чем она станет.	Picture received — choose what it becomes.
+Этот файл не картинка — его нельзя взять в приложение	This file is not a picture — it can't be taken into the app
+можно выбрать сразу несколько файлов	you can pick several files at once
+Добавить рамки	Add frames
+Добавить с SteamGridDB	Add from SteamGridDB
+Удержите картинку или нажмите на сайте кнопку скачивания — она сразу станет: 	Hold a picture or tap the site's download button — it goes straight in as: 
+фото для 	photo for 
+иконка	icon
+Шаблоны	Templates
+Переместить шаблоны	Move templates
+Удалить шаблоны	Delete templates
+Переместить	Move
+Перенесено шаблонов: 	Templates moved: 
+Отмечено шаблонов: 	Templates marked: 
+. Они пропадут из списка рамок. Обложки с ними останутся без этой рамки.	. They will disappear from the frame list. Covers that use them will be left without this frame.
+Удалить шаблоны?	Delete templates?
+Удалено шаблонов: 	Templates deleted: 
+Поиск фото	Search photos
+Поиск рамок	Search frames
+Поиск лого	Search logos
+Поиск работает через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Search works through your SteamGridDB account — sign in under «Profile»
+Ничего не нашлось — попробуйте другое название	Nothing found — try another name
+Рамки для 	Frames for 
+двойное нажатие или синий значок — поставить	double tap or the blue button — put it on
+Открываю «Steam»…	Opening «Steam»…
+Не удалось открыть «Steam» — найдите игру в строке поиска	Couldn't open «Steam» — find a game in the search line
+Дважды нажмите на картинку или на синий значок загрузки, чтобы взять её	Double-tap a picture or tap its blue download button to take it
+ рамкой	 as a frame
+ в проект	 into the project
+Страница не открылась — нажмите «←», чтобы вернуться, или круглые стрелки, чтобы повторить.	The page didn't open — tap «←» to go back or the round arrows to try again.
+Лого с SteamGridDB	Logos from SteamGridDB
+Найдите игру в строке поиска выше	Find a game in the search line above
+ Конструктор станет пустым — можно начать новый проект.	 The editor will be empty — you can start a new project.
+У проекта ещё нет игры — введите её название в строке поиска выше, и здесь появятся картинки	The project has no game yet — type its name in the search line above and the pictures will appear here
+Подбираю картинки с SteamGridDB…	Picking pictures from SteamGridDB…
+Картинки берутся через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Pictures come through your SteamGridDB account — sign in under «Profile»
+Не удалось загрузить картинки — проверьте интернет	Couldn't load pictures — check the internet connection
+Подборка с SteamGridDB · найдите свою игру в поиске выше · дважды нажмите на картинку или на синий значок, чтобы взять её	A selection from SteamGridDB · find your game in the search above · double-tap a picture or tap its blue button to take it
+Лого игры	Game logo
+Лого игр	Game logos
+Выбор лого	Choose logo
+Расположение	Placement
+Мои шаблоны	My templates
+С сайта	From the site
+Все шаблоны	All templates
+⟳ Обновить ключ	⟳ Refresh key
+Обновляю ключ…	Refreshing key…
+Рамки всех платформ и логотипы игр	Frames for every platform and game logos
++ Своё PNG	+ Own PNG
++ Добавить с SteamGridDB	+ Add from SteamGridDB
+Шаблон сохранён: 	Template saved: 
+Библиотека → Лого игр	Library → Game logos
+Не удалось сохранить шаблон: 	Couldn't save template: 
+Шаблоны лого · 	Logo templates · 
+шаблон лого · 	logo template · 
+Выберите консоль или «Все шаблоны»	Pick a console or «All templates»
+Шаблонов в «	No templates in «
+» пока нет	» yet
+Шаблонов пока нет — в конструкторе: «Лого игры» → «Анимация» → «Сделать шаблон»	No templates yet — in the Constructor: «Game logo» → «Animation» → «Make template»
+. Они пропадут из «Лого игр».	. They will disappear from «Game logos».
+Сначала выберите лого — «Лого игры» → «Выбор лого» или «Лого» → «Текст».	Choose a logo first — «Game logo» → «Choose logo» or «Logo» → «Text».
+Лого сейчас выключено на этой обложке — включите его в «Расположении».	The logo is turned off on this cover — turn it on in «Placement».
+Цвет лого  	Logo color  
+Сначала выберите лого	Choose a logo first
+↺ Фото по центру	↺ Centre photo
+Положение фото: тяни фото прямо на обложке · два пальца — масштаб	Photo position: drag the photo right on the cover · two fingers — zoom
+Стиль текста с сайта	Text style from a site
+Анимация с сайта	Animation from a site
+Откройте шрифт и скачайте его («Download family» / «Download») — он сам появится в стилях. Форматы: TTF, OTF или ZIP с ними.	Open a font and download it («Download family» / «Download») — it shows up in the styles by itself. Formats: TTF, OTF or a ZIP with them.
+Нажмите на стикер и подержите — он добавится в анимации лого. Формат: GIF с прозрачным фоном (берётся сам).	Press and hold a sticker — it is added to the logo animations. Format: GIF with a transparent background (taken by itself).
+Забираю файл…	Taking the file…
+Не удалось забрать файл	Couldn't take the file
+Не удалось скачать файл	Couldn't download the file
+Готово ✓ Добавлено стилей: 	Done ✓ Styles added: 
+Можно взять ещё или нажать «Готово».	You can take more or tap «Done».
+Готово ✓ Анимация добавлена: 	Done ✓ Animation added: 
+Пустой файл	Empty file
+WOFF / WOFF2 не подходят — нужен TTF или OTF	WOFF / WOFF2 don't fit — TTF or OTF is needed
+Это не шрифт — нужен TTF, OTF или ZIP с ними	This is not a font — TTF, OTF or a ZIP with them is needed
+В архиве нет шрифтов TTF или OTF	No TTF or OTF fonts in the archive
+Шрифты из архива не открылись	The fonts in the archive didn't open
+WebP не подходит — нужен GIF или APNG (на GIPHY берётся GIF сам)	WebP doesn't fit — GIF or APNG is needed (on GIPHY the GIF is taken by itself)
+Нужен GIF или APNG с прозрачным фоном (видео и Lottie не подходят)	GIF or APNG with a transparent background is needed (video and Lottie don't fit)
+Это обычная картинка, а не анимация — нужен анимированный PNG или GIF	This is a still picture, not an animation — an animated PNG or a GIF is needed
+Анимация не открылась	The animation didn't open
+Анимация: GIF или APNG	Animation: GIF or APNG
+Шрифт: TTF, OTF или ZIP	Font: TTF, OTF or ZIP
++ Анимация с сайта (GIPHY)	+ Animation from a site (GIPHY)
++ Свой файл	+ Own file
+Анимация добавлена: 	Animation added: 
+Форматы: GIF или APNG (анимированный PNG) с прозрачным фоном · видео, WebP и Lottie не подходят · долгое нажатие на свою — удалить	Formats: GIF or APNG (animated PNG) with a transparent background · video, WebP and Lottie don't fit · long press on your own one — delete
+Удалить анимацию?	Delete the animation?
++ Стиль с сайта (Google Fonts)	+ Style from a site (Google Fonts)
+Добавлено стилей: 	Styles added: 
+Форматы: TTF, OTF или ZIP с ними · WOFF / WOFF2 не подходят · долгое нажатие на свой стиль — удалить	Formats: TTF, OTF or a ZIP with them · WOFF / WOFF2 don't fit · long press on your own style — delete
+Удалить стиль?	Delete the style?
+Откройте страницу шрифта и нажмите «Скачать в приложение» — регистрация не нужна. Форматы: TTF, OTF, ZIP.	Open a font's page and tap «Download to the app» — no sign-up needed. Formats: TTF, OTF, ZIP.
+Откройте стикер и нажмите «Скачать в приложение» — без входа и регистрации, берётся GIF.	Open a sticker and tap «Download to the app» — no sign-in or sign-up, a GIF is taken.
+Скачать в приложение	Download to the app
+Сначала откройте страницу шрифта (нажмите на шрифт), потом «Скачать в приложение».	Open a font's page first (tap a font), then «Download to the app».
+Сначала откройте стикер (нажмите на него), потом «Скачать в приложение».	Open a sticker first (tap it), then «Download to the app».
+Animista · текст	Animista · text
+Выберите анимацию — она проиграется на образце — и нажмите «Скачать в приложение». Формат: CSS-анимация.	Pick an animation — it plays on the sample — and tap «Download to the app». Format: CSS animation.
+Забираю анимацию…	Taking the animation…
+Сначала выберите анимацию на сайте — пусть проиграется на образце, потом «Скачать в приложение».	First pick an animation on the site — let it play on the sample — then «Download to the app».
++ Анимация с сайта (Animista · текст)	+ Animation from a site (Animista · text)
++ Анимация с сайта (Animate.css)	+ Animation from a site (Animate.css)
++ Свой файл (.css)	+ Own file (.css)
+CSS-анимация (.css)	CSS animation (.css)
+Формат: CSS-анимация (@keyframes): движение, масштаб, поворот, прозрачность, размытие · GIF и видео не подходят · долгое нажатие на свою — удалить	Format: CSS animation (@keyframes): movement, scale, rotation, opacity, blur · GIF and video don't fit · long press on your own one — delete
+Стандартные	Standard
+Не нашёл анимацию (@keyframes) — выберите анимацию на сайте, чтобы она проигралась, и нажмите ещё раз	No animation (@keyframes) found — pick an animation on the site so it plays, then tap again
+В файле нет CSS-анимации (@keyframes)	No CSS animation (@keyframes) in the file
+Анимация из файла не прочиталась	The animation from the file couldn't be read
+Откуда:	From:
++ Другой сайт	+ Other site
+Мои сайты	My sites
+Удалить сайты	Delete sites
+В «Моих сайтах» пока пусто — сохраните сайт кнопкой «☆ Сохранить в «Мои сайты»»	«My sites» is empty so far — save a site with «☆ Save to «My sites»»
+Отметьте лишние сайты · встроенные удалить нельзя	Mark the sites to remove · built-in ones can't be deleted
+Отметьте лишние сайты	Mark the sites to remove
+Другой сайт	Other site
+Адрес сайта, например cssanimation.io — он откроется в приложении. Там его можно сохранить в «Мои сайты».	Site address, e.g. cssanimation.io — it opens in the app. There you can save it to «My sites».
+Открыть	Open
+Это не похоже на адрес сайта	This doesn't look like a site address
+текст	text
+лого игр	game logos
+стили текста	text styles
+Анимации для текста	Text animations
+Анимации для лого игр	Game logo animations
+Каталог Magic.css · все анимации сразу играют на вашем тексте	Magic.css catalog · every animation plays right on your text
+Каталог Animate.css · все анимации сразу играют на вашем лого	Animate.css catalog · every animation plays right on your logo
+Загружаю каталог…	Loading the catalog…
+Не удалось загрузить каталог — проверьте интернет и нажмите ещё раз	Couldn't load the catalog — check the internet and tap again
+Магия	Magic
+Блеск	Bling
+Космос	Space
+Перспектива	Perspective
+Повороты	Rotations
+Скольжение	Sliding
+Взрыв	Blast
+Пружина	Spring
+Другие	Other
+Внимание	Attention
+Исчезновение	Disappear
+Отскоки	Bounces
+Зум	Zoom
++ В «Мои»	+ To «Mine»
+✓ В «Моих»	✓ In «Mine»
+Добавлено в «Мои»: 	Added to «Mine»: 
+Адрес сайта	Site address
+☆ Сохранить в «Мои сайты»	☆ Save to «My sites»
+★ В Моих сайтах	★ In My sites
+Сайт сохранён в «Мои сайты»	Site saved to «My sites»
++ Анимации (Magic.css)	+ Animations (Magic.css)
++ Анимации (Animate.css)	+ Animations (Animate.css)
+Буквы по одной	Letter by letter
+Сборка и рассыпание	Assemble & crumble
+Разрез и шторки	Cuts & blinds
+Объём и контур	Depth & outline
+Свечение	Glow
+Блики	Shine
+Взрывы	Explosions
+Печатная машинка	Typewriter
+Волна букв	Letter wave
+Буквы падают по одной	Letters drop one by one
+Пружинки по очереди	Springy letters
+Сборка из разлёта	Assemble from scatter
+Домино	Domino
+Рассыпание	Crumble
+Дрожь букв	Shaking letters
+Радуга по буквам	Rainbow letters
+Перелив цвета	Colour flow
+Разрез пополам	Split in half
+Жалюзи	Blinds
+Шторка	Curtain
+Из пикселей	From pixels
+Выдавливание 3D	3D extrude
+Отражение	Reflection
+Контур рисуется	Outline draws
+Качели букв	Swinging letters
+Бегущий огонёк	Running light
+Лучи из-за текста	Rays behind text
+Световой контур	Light outline
+Кольцо света	Ring of light
+Подсветка снизу	Underlight
+Двойной блик	Double shine
+Звёздочки-искорки	Twinkling stars
+Блик по буквам	Letter flash
+Хромовый отлив	Chrome sweep
+Вспышка объектива	Lens flare
+Взрыв букв	Letters explode
+Ударная волна	Shockwave
+Осколки стекла	Glass shards
+Салют	Fireworks
+Из облака пыли	Out of a dust cloud
+Вспышка взрыва	Blast flash
++ Эффекты текста	+ Text effects
+Эффекты текста	Text effects
+Эффекты текста и Magic.css · все анимации сразу играют на вашем тексте	Text effects and Magic.css · every animation plays right on your text
+Возврат	Return
+Убрать из «Моих»?	Remove from «Mine»?
+— его можно снова взять в «Эффектах текста».	— you can take it again in «Text effects».
+Здесь будут ваши шрифты — добавьте их кнопками выше (Google Fonts, DaFont, другой сайт или свой файл).	Your fonts will be here — add them with the buttons above (Google Fonts, DaFont, another site or your own file).

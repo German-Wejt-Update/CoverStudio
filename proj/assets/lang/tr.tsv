@@ -1,0 +1,1059 @@
+Открываю ваш профиль…	Profilin açılıyor…
+Не нашёл ссылку на профиль — откройте его в меню сайта (аватар справа вверху).	Profil bağlantısı bulunamadı — sitenin menüsünden aç (sağ üstteki avatar).
+вход через Steam · ключ подхватится сам	Steam ile giriş · anahtar otomatik alınır
+сайт	site
+Страница ключа	Anahtar sayfası
+Главная сайта	Site ana sayfası
+Вставить ключ из буфера	Anahtarı panodan yapıştır
+Мой профиль	Profilim
+Ваш профиль SteamGridDB · загрузки, избранное, коллекции	SteamGridDB profilin · yüklemeler, favoriler, koleksiyonlar
+Ключ SteamGridDB уже сохранён ✓ Загружать можно здесь кнопкой сайта «Add Images» — ваши файлы лежат в «Загрузки/SteamGrid».	SteamGridDB anahtarı zaten kayıtlı ✓ Buradan sitenin «Add Images» düğmesiyle yükleyebilirsin — dosyaların «Downloads/SteamGrid» klasöründe.
+Войдите через Steam на сайте. Когда откроется страница «API», ключ подхватится сам (если ключа нет — нажмите на сайте кнопку создания ключа).	Sitede Steam ile giriş yap. «API» sayfası açılınca anahtar otomatik alınır (henüz anahtar yoksa sitedeki anahtar oluşturma düğmesine bas).
+Кнопка сайта «Add Images» открывает выбор файлов — готовые обложки лежат в «Загрузки/SteamGrid».	Sitenin «Add Images» düğmesi dosya seçimini açar — hazır kapaklar «Downloads/SteamGrid» klasöründe.
+В буфере нет ключа — скопируйте его на странице «API» сайта.	Panoda anahtar yok — sitenin «API» sayfasından kopyala.
+Страница ключа открыта, но ключ не виден — создайте его кнопкой на сайте или скопируйте и нажмите «Вставить ключ из буфера».	Anahtar sayfası açık ama anahtar görünmüyor — sitenin düğmesiyle bir tane oluştur ya da kopyalayıp «Anahtarı panodan yapıştır»a bas.
+Проверяю ключ…	Anahtar kontrol ediliyor…
+Ключ найден, но сайт его не принял — попробуйте создать новый.	Anahtar bulundu ama site reddetti — yeni bir tane oluşturmayı dene.
+Вход выполнен ✓ Ключ API получен и сохранён на телефоне.	Giriş yapıldı ✓ API anahtarı alındı ve bu cihaza kaydedildi.
+SteamGridDB: вход выполнен	SteamGridDB: giriş yapıldı
+Добавить своё	Kendininkini ekle
+Добавить	Ekle
+без игры — выберите игру в Библиотеке, чтобы загружать на сайт	oyun yok — siteye yüklemek için Oyunlar bölümünden bir oyun seç
+Фото	Fotoğraf
+Рамка	Çerçeve
+Лого	Logo
+Картинка получена — выберите, под какой формат её подогнать.	Görsel alındı — uyarlanacağı formatı seç.
+Под какой формат?	Hangi format?
+неактивна, пока не выбран формат	format seçilene kadar etkin değil
+Сначала выберите фигуру сверху	Önce yukarıdan bir şekil seç
+от неё зависит размер и форма кадра	görselin boyutunu ve şeklini belirler
+лого игры отдельным файлом	oyun logosu ayrı dosya olarak
+лучше PNG с прозрачным фоном	en iyisi şeffaf arka planlı PNG
+лишние прозрачные поля обрежутся сами	fazla şeffaf kenarlar otomatik kırpılır
+лого встанет поверх 	logo şunun üstüne gelir: 
+положение и размер — в конструкторе	konum ve boyut — editörde
+Добавить лого	Logo ekle
+своя рамка для 	şunun için kendi çerçeven: 
+нужен PNG с прозрачным окном	şeffaf pencereli bir PNG gerekir
+подгонится без растяжения	esnetmeden uyarlanır
+Добавить рамку	Çerçeve ekle
+лучше фото от 	en iyisi genişliği en az 
+ px в ширину	 px olan bir fotoğraf
+лишние поля обрежутся сами	fazla kenarlar otomatik kırpılır
+пропорции сохранятся, ничего не растянется	oranlar korunur, hiçbir şey esnetilmez
+Добавить фото	Fotoğraf ekle
+Создать	Oluştur
+Повторить сейчас	Şimdi tekrar dene
+Сервис завис — открыта новая сессия, продолжаю с последним запросом	Servis takıldı — yeni oturum açıldı, son istekle devam ediliyor
+Открываю новую сессию…	Yeni oturum açılıyor…
+Новая сессия	Yeni oturum
+Повторить	Tekrar dene
+Думаю…	Düşünüyorum…
+Рисую картинку…	Görsel çiziliyor…
+ — не вышло после нескольких попыток	 — birkaç denemeden sonra başarısız oldu
+ — перезапускаю с последним запросом	 — son istekle yeniden başlatılıyor
+Сбой: 	Hata: 
+ — перезапускаю	 — yeniden başlatılıyor
+Отменено	İptal edildi
+Сервис завис (нет ответа)	Servis takıldı (yanıt yok)
+Связь оборвалась	Bağlantı koptu
+Нет ключа Gemini — добавьте бесплатный ключ в разделе «Чат ИИ → Подключение»	Gemini anahtarı yok — «AI sohbet → Bağlantı» bölümünden ücretsiz anahtar ekle
+Пустой ответ	Boş yanıt
+Нет ключа Pollinations — нажмите «Подключить бесплатный ИИ»	Pollinations anahtarı yok — «Ücretsiz AI bağla»ya bas
+Нет ключа OpenAI — добавьте его в разделе «Чат ИИ → Подключение»	OpenAI anahtarı yok — «AI sohbet → Bağlantı» bölümünden ekle
+Ключ Pollinations не подходит — подключите заново («Чат ИИ → Подключение»)	Pollinations anahtarı çalışmıyor — yeniden bağlan («AI sohbet → Bağlantı»)
+Бесплатный лимит Pollinations на сегодня закончился — жду пополнения	Bugünkü ücretsiz Pollinations sınırı doldu — yenilenmesi bekleniyor
+Модель «	«
+» не найдена у Pollinations — очистите поле модели	» modeli Pollinations'ta bulunamadı — model alanını boşalt
+Нет ключа OpenAI для картинок	Görseller için OpenAI anahtarı yok
+Пришла не картинка	Yanıt bir görsel değildi
+OpenAI: на счёте нет средств (insufficient_quota)	OpenAI: hesapta bakiye yok (insufficient_quota)
+Лимит сервиса ИИ — пауза, потом продолжу сам	AI servis sınırı — duraklama, kendim devam edeceğim
+Сервис ИИ перегружен — подожду	AI servisi aşırı yüklü — bekleniyor
+Разговор слишком длинный — сокращаю	Sohbet çok uzun — kısaltılıyor
+Ключ OpenAI не подходит — проверьте его в «Подключении»	OpenAI anahtarı çalışmıyor — «Bağlantı» bölümünden kontrol et
+ИИ: 	AI: 
+ошибка 	hata 
+Лимит Google — пауза, потом продолжу сам	Google sınırı — duraklama, kendim devam edeceğim
+Сервис Google перегружен — подожду	Google servisi aşırı yüklü — bekleniyor
+Модель недоступна — пробую другую	Model kullanılamıyor — başkası deneniyor
+Ключ Gemini не подходит — проверьте его в «Подключении»	Gemini anahtarı çalışmıyor — «Bağlantı» bölümünden kontrol et
+Google отказал в доступе: 	Google erişimi reddetti: 
+Для картинок нужен бесплатный ключ Pollinations — добавьте его в «Чат ИИ → Подключение»	Görseller için ücretsiz Pollinations anahtarı gerekir — «AI sohbet → Bağlantı» bölümünden ekle
+Бесплатный лимит картинок закончился — жду пополнения	Ücretsiz görsel sınırı doldu — yenilenmesi bekleniyor
+Генератор просит подождать (кулдаун)	Üretici beklemeni istiyor (bekleme süresi)
+Генератор перегружен — подожду	Üretici aşırı yüklü — bekleniyor
+Генератор: ошибка 	Üretici: hata 
+Нет ключа Google для картинок	Görseller için Google anahtarı yok
+Повтор без пропорций	En-boy oranı olmadan tekrar deneniyor
+Google не вернул картинку	Google görsel döndürmedi
+Кто отвечает в чате	Sohbette kim yanıtlar
+Pollinations · бесплатно	Pollinations · ücretsiz
+Google Gemini · бесплатно	Google Gemini · ücretsiz
+OpenAI · платный ключ	OpenAI · ücretli anahtar
+Подключить бесплатно (GitHub / почта)	Ücretsiz bağla (GitHub / e-posta)
+Войти / зарегистрироваться в OpenAI	OpenAI'ye giriş yap / kaydol
+Войти в Google AI Studio	Google AI Studio'ya giriş yap
+Вход прямо в приложении — ключ API подхватится сам. Или вставьте его вручную:	Doğrudan uygulamada giriş yap — API anahtarı otomatik alınır. Ya da elle yapıştır:
+Pollinations — бесплатный сервис: один ключ и для чата, и для картинок (Flux). Есть дневной бесплатный лимит — при упоре чат подождёт и продолжит сам.	Pollinations ücretsiz bir servis: sohbet ve görseller (Flux) için tek anahtar. Günlük ücretsiz sınır var — dolunca sohbet bekler ve kendisi devam eder.
+Ключ Pollinations (sk_…)	Pollinations anahtarı (sk_…)
+Модель чата (пусто = openai):	Sohbet modeli (boş = openai):
+Ключ из platform.openai.com → API keys. Запросы оплачиваются с вашего счёта OpenAI.	platform.openai.com → API keys adresinden anahtar. İstekler OpenAI hesabından ödenir.
+Ключ OpenAI (sk-…)	OpenAI anahtarı (sk-…)
+Получить ключ OpenAI	OpenAI anahtarı al
+Модель (пусто = gpt-4o-mini):	Model (boş = gpt-4o-mini):
+Бесплатный ключ Google AI Studio (нужен аккаунт Google). Лимиты бесплатные, при упоре чат сам подождёт и продолжит.	Ücretsiz Google AI Studio anahtarı (Google hesabı gerekir). Sınırlar ücretsizdir; dolunca sohbet bekler ve kendisi devam eder.
+Ключ Gemini	Gemini anahtarı
+Получить ключ Gemini	Gemini anahtarı al
+Модель (пусто = автоматически):	Model (boş = otomatik):
+✓ Ключ указан — чат готов	✓ Anahtar ayarlandı — sohbet hazır
+Без ключа чат умеет только рисовать картинки по описанию	Anahtar olmadan sohbet yalnızca açıklamaya göre görsel çizebilir
+Кто рисует картинки	Görselleri kim çizer
+Flux · бесплатно	Flux · ücretsiz
+Google · платный	Google · ücretli
+OpenAI · платный	OpenAI · ücretli
+Pollinations (модель Flux): бесплатный ключ на enter.pollinations.ai.	Pollinations (Flux modeli): enter.pollinations.ai adresinde ücretsiz anahtar.
+Ключ Pollinations	Pollinations anahtarı
+Получить ключ Pollinations	Pollinations anahtarı al
+Модель (по умолчанию flux):	Model (varsayılan flux):
+Картинки Google («Nano Banana») через API работают только с платным ключом. Можно указать отдельный ключ, иначе берётся ключ Gemini.	Google görselleri («Nano Banana») API üzerinden yalnızca ücretli anahtarla çalışır. Ayrı bir anahtar belirleyebilirsin, yoksa Gemini anahtarı kullanılır.
+Платный ключ Google (необязательно)	Ücretli Google anahtarı (isteğe bağlı)
+Используется ключ OpenAI из блока чата. Модель по умолчанию — gpt-image-1.	Sohbet bölümündeki OpenAI anahtarı kullanılır. Varsayılan model — gpt-image-1.
+Если сервис завис	Servis takılırsa
+Чат следит за каждым запросом: при зависании или кулдауне он ждёт и сам повторяет последний запрос — переписка не теряется. Бесплатно от Google без ключей: сделайте картинку в приложении Gemini и нажмите «Поделиться» → Cover Studio.	Sohbet her isteği izler: takılırsa ya da bekleme süresine denk gelirse bekler ve son isteği kendisi tekrarlar — hiçbir şey kaybolmaz. Anahtarsız Google'dan ücretsiz: Gemini uygulamasında görsel oluştur ve «Paylaş» → Cover Studio'ya dokun.
+Бесплатный ИИ · Pollinations	Ücretsiz AI · Pollinations
+Вход в OpenAI	OpenAI'ye giriş yap
+Вход в Google AI Studio	Google AI Studio'ya giriş yap
+ключ API подхватится сам	API anahtarı otomatik alınır
+Ключи API	API anahtarları
+Регистрация	Kaydol
+Баланс	Bakiye
+Ключ уже сохранён ✓ Можно создать новый — он заменит старый.	Anahtar zaten kayıtlı ✓ Yenisini oluşturabilirsin — eskisinin yerini alır.
+Бесплатно: войдите через GitHub (или почту) и нажмите создание ключа (Secret key). Ключ подхватится сам — он один на чат и на картинки.	Ücretsiz: GitHub (ya da e-posta) ile giriş yap ve bir anahtar (Secret key) oluştur. Otomatik alınır — sohbet ve görseller için tek anahtar.
+Войдите или зарегистрируйтесь (почта, Microsoft или Apple). Затем «Create new secret key» — ключ подхватится сам. Ответы OpenAI оплачиваются с баланса аккаунта.	Giriş yap ya da kaydol (e-posta, Microsoft veya Apple). Sonra «Create new secret key» — anahtar otomatik alınır. OpenAI yanıtları hesap bakiyesinden ödenir.
+Войдите в Google и нажмите «Create API key» — ключ подхватится сам. Если Google не пускает во встроенное окно, создайте ключ в браузере и нажмите «Вставить ключ из буфера».	Google'a giriş yap ve «Create API key»e bas — anahtar otomatik alınır. Google yerleşik pencereyi engellerse anahtarı tarayıcıda oluştur ve «Anahtarı panodan yapıştır»a bas.
+В буфере нет ключа — скопируйте его на странице ключей.	Panoda anahtar yok — anahtar sayfasından kopyala.
+Нашёл ключ — проверяю…	Anahtar bulundu — kontrol ediliyor…
+Ключ найден, но сервис его не принял (код 	Anahtar bulundu ama servis reddetti (kod 
+). Создайте новый.	). Yenisini oluştur.
+Ключ сохранён (проверить не удалось — нет связи). Чат переключён на 	Anahtar kaydedildi (kontrol edilemedi — bağlantı yok). Sohbet şuna geçirildi: 
+Готово ✓ Ключ сохранён, чат переключён на 	Tamam ✓ Anahtar kaydedildi, sohbet şuna geçirildi: 
+ — и чат, и картинки бесплатно.	 — sohbet ve görseller ücretsiz.
+: ключ сохранён	: anahtar kaydedildi
+Игры	Oyunlar
+Конструктор	Editör
+Библиотека	Kitaplık
+Чат ИИ	AI sohbet
+Экспорт	Dışa aktar
+Профиль	Profil
+Настройки	Ayarlar
+Поиск	Arama
+Недавние	Son açılanlar
+Логотип	Logo
+Текст	Metin
+Анимация	Animasyon
+Рамки	Çerçeveler
+Логотипы игр	Oyun logoları
+Шаблоны лого	Logo şablonları
+Анимации лого	Logo animasyonları
+Чат	Sohbet
+Подключение	Bağlantı
+Сохранить	Kaydet
+На SteamGridDB	SteamGridDB'ye
+Аккаунт	Hesap
+Мои загрузки	Yüklemelerim
+Хранилище	Depolama
+О приложении	Hakkında
+Найдите игру — обложки, лого и иконки подтянутся с SteamGridDB	Bir oyun bul — kapaklar, logolar ve simgeler SteamGridDB'den gelir
+Своё фото, рамка или лого: выберите размер, приложение подгонит без растяжения	Kendi fotoğrafın, çerçeven veya logon: boyutu seç, uygulama esnetmeden uyarlar
+Фото + рамка + лого + анимация, живой предпросмотр	Fotoğraf + çerçeve + logo + animasyon, canlı önizleme
+Рамки всех платформ, логотипы, шаблоны и анимации лого	Tüm platformlar için çerçeveler, logolar, şablonlar ve logo animasyonları
+Gemini или OpenAI: картинки и советы прямо в чате	Gemini veya OpenAI: görseller ve ipuçları doğrudan sohbette
+PNG и анимированный APNG для Steam Deck	Steam Deck için PNG ve animasyonlu APNG
+Вход на SteamGridDB через Steam	Steam ile SteamGridDB'ye giriş yap
+Анимация по умолчанию, хранилище, версия	Varsayılan animasyon, depolama, sürüm
+◆  Проект не выбран	◆  Proje seçilmedi
+Лого готово	Logo hazır
+Анимировать лого шаблоном или сразу поставить на обложку?	Logo bir şablonla canlandırılsın mı, yoksa hemen bir kapağa mı konsun?
+Анимировать	Canlandır
+На обложку	Kapağa
+Поделиться → Cover Studio	Paylaş → Cover Studio
+Не удалось открыть картинку	Görsel açılamadı
+Выберите картинку	Görsel seç
+Нет приложения для выбора картинок	Görsel seçmek için uygulama yok
+Файл для SteamGridDB	SteamGridDB için dosya
+Готовые обложки — в папке Загрузки/SteamGrid	Hazır kapaklar Downloads/SteamGrid klasöründe
+Нет приложения для выбора файлов	Dosya seçmek için uygulama yok
+Не удалось прочитать файл	Dosya okunamadı
+Отмена	İptal
+Позже	Sonra
+Не удалось открыть ссылку	Bağlantı açılamadı
+Без анимации	Animasyon yok
+Блёстки	Parıltı
+Искры	Kıvılcımlar
+Дождь	Yağmur
+Снег	Kar
+Блик	Işıltı
+Свечение лого	Logo parlaması
+Мерцание	Titreşim
+Плавный зум	Yavaş yakınlaştırma
+Своя рамка	Kendi çerçeven
+Подгонка фото	Fotoğraf uyarlama
+Открываю картинку…	Görsel açılıyor…
+Сохранить лого	Logoyu kaydet
+Сохранить рамку	Çerçeveyi kaydet
+Сохранить в 	Şuraya kaydet: 
+Это не картинка или формат не поддерживается	Bu bir görsel değil ya da format desteklenmiyor
+Ваше фото · 	Fotoğrafın · 
+Пропорции не меняются — ничего не растягивается и не сплющивается	Oranlar değişmez — hiçbir şey esnetilmez ya da sıkıştırılmaz
+Если форма не совпадает:	Şekil uymazsa:
+Целиком	Tamamı
+Обрезать по фокусу	Odağa göre kırp
+Цвет фона	Arka plan rengi
+Рамка подгоняется под 	Çerçeve şuna uyarlanır: 
+ обрезкой без растяжения. Прозрачные места рамки останутся прозрачными.	 kırparak, esnetmeden. Çerçevenin şeffaf alanları şeffaf kalır.
+Результат · 	Sonuç · 
+Пропорции сохранены	Oranlar korundu
+Качественное масштабирование (Lanczos)	Yüksek kaliteli ölçekleme (Lanczos)
+Фото целиком, по краям — размытое продолжение	Fotoğrafın tamamı, kenarlar bulanık uzatılmış
+Кадр по фокусу — двигайте рамку пальцем, щипок — масштаб	Odak kırpma — çerçeveyi parmakla sürükle, yakınlaştırmak için iki parmakla sıkıştır
+Прозрачность сохраняется	Şeffaflık korunur
+Мало пикселей: картинка увеличена в %.1f раза и будет мягче	Az piksel: görsel %.1f kat büyütülür ve daha yumuşak görünür
+Лого · 	Logo · 
+У картинки нет прозрачного фона. Можно убрать однотонный фон автоматически.	Görselin şeffaf arka planı yok. Tek renkli arka plan otomatik kaldırılabilir.
+Убрать фон	Arka planı kaldır
+Оставить как есть	Böyle bırak
+Результат (клетки = прозрачность)	Sonuç (dama = şeffaflık)
+Лишние прозрачные поля обрезаны	Fazla şeffaf kenarlar kırpıldı
+Маленькое лого (	Küçük logo (
+ px) — на Hero может быть мягким	 px) — Hero'da yumuşak görünebilir
+своё лого	kendi logon
+Лого сохранено	Logo kaydedildi
+Не удалось сохранить рамку	Çerçeve kaydedilemedi
+Рамка добавлена в «Мои»	Çerçeve «Benimkiler»e eklendi
+своё фото	kendi fotoğrafın
+Без стиля	Stil yok
+Эпоха PS2	PS2 dönemi
+Пиксель-арт	Piksel sanatı
+Аниме	Anime
+Реализм	Gerçekçilik
+Комикс	Çizgi roman
+Неон / киберпанк	Neon / cyberpunk
+Хоррор	Korku
+Минимализм	Minimalizm
+Формат: 	Format: 
+Стиль: 	Stil: 
+Новый чат	Yeni sohbet
+Новый чат?	Yeni sohbet?
+История и картинки этого чата будут удалены.	Bu sohbetin geçmişi ve görselleri silinecek.
+Очистить	Temizle
+⟳ Новая сессия	⟳ Yeni oturum
+Новая сессия — как новая вкладка; последний запрос отправлен заново	Yeni oturum — yeni bir sekme gibi; son istek yeniden gönderildi
+Pollinations — бесплатно (один ключ на чат и картинки)	Pollinations — ücretsiz (sohbet ve görseller için tek anahtar)
+Google Gemini — бесплатный ключ	Google Gemini — ücretsiz anahtar
+OpenAI — платный ключ	OpenAI — ücretli anahtar
+Подключить бесплатно	Ücretsiz bağla
+Войти в 	Giriş yap: 
+Опишите изображение	Görseli tarif et
+Формат картинки	Görsel formatı
+Стиль	Stil
+  фото прикреплено · убрать	  fotoğraf eklendi · kaldır
+Подключить бесплатный ИИ?	Ücretsiz AI bağlansın mı?
+Один бесплатный ключ Pollinations — и чат, и картинки. Вход прямо в приложении, ключ подхватится сам.	Tek bir ücretsiz Pollinations anahtarı — sohbet ve görseller için. Doğrudan uygulamada giriş yap, anahtar otomatik alınır.
+Подключить	Bağla
+Вот моё фото — что можно сделать для обложки?	İşte fotoğrafım — bununla kapak için ne yapılabilir?
+Google (платный ключ)	Google (ücretli anahtar)
+OpenAI (платный ключ)	OpenAI (ücretli anahtar)
+Чат: 	Sohbet: 
+нет ключа — запрос сразу идёт в генератор	anahtar yok — istek doğrudan üreticiye gider
+ · Картинки: 	 · Görseller: 
+Опишите картинку — сделаю её под выбранный формат	Bir görsel tarif et — seçilen formatta yaparım
+Например: «рыцарь в маске под дождём, тёмные тона». Потом картинку можно оживить эффектом и отправить в конструктор.	Örneğin: «yağmurda maskeli bir şövalye, koyu tonlar». Görsel sonra bir efektle canlandırılıp editöre gönderilebilir.
+Подключите ИИ за минуту — вход прямо здесь, ключ подхватится сам. Pollinations бесплатен: один ключ и на чат, и на картинки.	AI'yi bir dakikada bağla — burada giriş yap, anahtar otomatik alınır. Pollinations ücretsiz: sohbet ve görseller için tek anahtar.
+Подключить бесплатный ИИ	Ücretsiz AI bağla
+Бесплатно в Gemini → «Поделиться» → Cover Studio	Gemini'de ücretsiz → «Paylaş» → Cover Studio
+В 	Şuna: 
+Ещё 4 варианта	4 varyant daha
+Оживить: 	Canlandır: 
+Оживить	Canlandır
+Другой формат	Başka format
+Подогнать под	Şuna uyarla:
+Работаю…	Çalışıyor…
+Последний запрос сохранён — продолжу сам с тем же разговором.	Son istek kaydedildi — aynı sohbete kendim devam edeceğim.
+Повтор через 	Yeniden deneme: 
+   ⟳ Новая сессия	   ⟳ Yeni oturum
+Отменить	İptal
+   Отменить	   İptal
+Если сервис завис дольше минуты — чат перезапускается сам	Servis bir dakikadan uzun takılırsa sohbet kendini yeniden başlatır
+Недавние игры	Son oyunlar
+Добавьте Grid и Hero — здесь появится превью	Grid ve Hero ekle — burada önizleme görünür
+Все	Tümü
+пример	örnek
+Это пример — пробуйте рамки, лого и анимации. Добавьте свою картинку, и настройки перенесутся на неё.	Bu bir örnek — çerçeveleri, logoları ve animasyonları dene. Kendi görselini ekle, ayarlar ona aktarılır.
+Своё фото	Kendi fotoğrafın
+С SteamGridDB	SteamGridDB'den
+В ИИ	AI ile
+Сначала найдите игру	Önce bir oyun bul
+Лого: тянуть — двигать · два пальца — размер и поворот · розовые линии — центр	Logo: taşımak için sürükle · iki parmak — boyut ve döndürme · pembe çizgiler — orta
+Готово → в Экспорт	Hazır → Dışa aktara
+Откуда взять лого	Logo nereden alınır
+Лого на обложке	Kapaktaki logo
+Без лого	Logo yok
+Сменить лого	Logoyu değiştir
+Положение — как в Steam	Konum — Steam'deki gibi
+Готовые места	Hazır yerler
+Внизу слева	Sol alt
+Сверху по центру	Üst orta
+По центру	Orta
+Внизу по центру	Alt orta
+Слева ↑90°	Sol ↑90°
+Справа ↓90°	Sağ ↓90°
+Слева сверху ↑	Sol üst ↑
+Свободно	Serbest
+Сверху	Üst
+Снизу	Alt
+Размер	Boyut
+Прозрачность	Opaklık
+Тень / свечение	Gölge / parlama
+Поворот	Döndürme
+Отступ от края	Kenardan boşluk
+Лого над рамкой	Logo çerçevenin üstünde
+Под рамкой	Çerçevenin altında
+Сброс	Sıfırla
+Своё PNG	Kendi PNG'n
+Шаблон	Şablon
+Поиск рамок…	Çerçeve ara…
+Фото в окне рамки	Fotoğraf çerçeve penceresinde
+В окне	Pencerede
+Фото на весь кадр	Fotoğraf çerçeveyi doldurur
+Шаблон коробки с оригинальной полосой платформы: на Wide и Hero полоса сама становится корешком.	Platformun orijinal şeridine sahip kutu şablonu: Wide ve Hero'da şerit kendiliğinden sırta dönüşür.
+Цвет полосы	Şerit rengi
+А	A
+Надпись на рамке	Çerçevedeki metin
+Значок платформы	Platform rozeti
+Вместо надписи можно поставить свою картинку — значок консоли, лого издателя. Она встанет в слот рамки без искажений и будет у этой рамки на всех обложках.	Metin yerine kendi görselini koyabilirsin — bir konsol rozeti, bir yayıncı logosu. Çerçevenin yerine bozulmadan oturur ve tüm kapaklarda bu çerçevede kalır.
+Загрузить значок	Rozet yükle
+Не удалось сохранить значок	Rozet kaydedilemedi
+Убрать значок	Rozeti kaldır
++ Своя рамка (PNG)	+ Kendi çerçeven (PNG)
+PlayStation, Nintendo, Xbox и Steam — шаблоны коробок с оригинальными полосами: полоса, корешок, уголок, рамка со значком и тонкая плашка для больших лого. Для остальных платформ — нарисованные шаблоны со слотом под свой значок.	PlayStation, Nintendo, Xbox ve Steam — orijinal şeritli kutu şablonları: şerit, sırt, köşe, rozetli çerçeve ve büyük logolar için ince plaka. Diğer platformlar için — kendi rozetin için yeri olan çizilmiş şablonlar.
+Мои	Benimkiler
+Без рамки	Çerçeve yok
+Моя	Benimkiler
+Анимация лого	Logo animasyonu
+Сначала добавьте лого — вкладка «Лого» или «Текст».	Önce bir logo ekle — «Logo» veya «Metin» sekmesi.
+Лого сейчас выключено на этой обложке — включите его во вкладке «Лого».	Bu kapakta logo kapalı — «Logo» sekmesinden aç.
+Все анимации лого →	Tüm logo animasyonları →
+Цвет  	Renk  
+Фон и частицы	Arka plan ve parçacıklar
+Этот эффект меняет всю картинку в каждом кадре — файл получится тяжелее.	Bu efekt her karede tüm görseli değiştirir — dosya daha ağır olur.
+Длительность и плавность	Süre ve akıcılık
+ с	 sn
+ к/с	 kare/sn
+Анимация сохраняется как APNG (.png) — Steam показывает её в библиотеке. Блёстки, искры, блик и свечение дают самые лёгкие файлы.	Animasyon APNG (.png) olarak kaydedilir — Steam onu kitaplıkta gösterir. Parıltı, kıvılcımlar, ışıltı ve parlama en hafif dosyaları verir.
+Текстовое лого из шаблона	Şablondan metin logosu
+Название игры	Oyun adı
+Нажмите на стиль — лого встанет на обложку. Потом его можно двигать и анимировать (вкладка «Анимация»).	Bir stile dokun — logo kapağa yerleşir. Sonra taşınabilir ve canlandırılabilir («Animasyon» sekmesi).
+Рисую лого…	Logo çiziliyor…
+шаблон «	şablon «
+Картинка	Görsel
+Источник: 	Kaynak: 
+Размер 	Boyut 
+Это анимированная обложка с SteamGridDB. Пока вы её не меняете, она экспортируется как есть. 	Bu SteamGridDB'den animasyonlu bir kapak. Değiştirmediğin sürece olduğu gibi dışa aktarılır. 
+Если добавить рамку, лого или эффект — сохранится ваш вариант (на основе первого кадра).	Çerçeve, logo veya efekt eklersen senin sürümün kaydedilir (ilk kareye göre).
+Заменить фото	Fotoğrafı değiştir
+Взять с SGDB	SGDB'den al
+Сделать в ИИ	AI ile yap
+Убрать 	Kaldır 
+ из проекта	 projeden
+Убрать картинку?	Görsel kaldırılsın mı?
+ будет удалён из проекта.	 projeden kaldırılacak.
+Убрать	Kaldır
+Пока нечего сохранять	Henüz kaydedilecek bir şey yok
+Здесь появятся ваши обложки: Grid, Wide, Hero, лого и иконка — PNG или анимированный APNG, сразу в «Загрузки/SteamGrid». Создайте первую любым способом:	Kapakların burada görünecek: Grid, Wide, Hero, logo ve simge — PNG veya animasyonlu APNG, doğrudan «Downloads/SteamGrid» klasörüne. İlkini istediğin gibi yap:
+Найти игру	Oyun bul
+Конструктор (пример)	Editör (örnek)
+Без игры	Oyun yok
+ · отметьте нужные размеры	 · gereken boyutları işaretle
+анимированное лого · APNG · 	animasyonlu logo · APNG · 
+PNG с прозрачным фоном	şeffaf arka planlı PNG
+анимация · APNG (.png) · 	animasyon · APNG (.png) · 
+с сайта	siteden
+лого: 	logo: 
+статичная · PNG	sabit · PNG
+эффект на весь кадр — файл будет тяжёлым	tam kare efekt — dosya ağır olur
+по размеру лого	logo boyutu
+основной	ana
+ · тяжёлый в анимации	 · animasyonda ağır
+Анимация: 	Animasyon: 
+ с · 	 sn · 
+ кадров/с · формат APNG (.png). Steam показывает такие файлы анимированными.	 kare/sn · APNG (.png) formatı. Steam bu dosyaları animasyonlu gösterir.
+Сохранить в Загрузки	Downloads'a kaydet
+На SGDB	SGDB'ye
+Папка: Загрузки/SteamGrid/	Klasör: Downloads/SteamGrid/
+Ничего не отмечено	Hiçbir şey seçilmedi
+Готовлю 	Hazırlanıyor 
+ из 	 / 
+не хватило памяти — уберите 4K или анимацию	yeterli bellek yok — 4K'yı veya animasyonu kaldır
+Не удалось сохранить	Kaydedilemedi
+Сохранено в 	Şuraya kaydedildi: 
+Без названия	Adsız
+не удалось создать файл	dosya oluşturulamadı
+Загрузки/	Downloads/
+прозрачный	şeffaf
+обложка в библиотеке	kitaplıktaki kapak
+старый размер	eski boyut
+Grid широкий	Geniş Grid
+«недавние игры»	«son oyunlar»
+маленький	küçük
+ГЕРОЙ	HERO
+фон страницы игры	oyun sayfası arka planı
+ЛОГО	LOGO
+ИКОНКА	SİMGE
+Иконка	Simge
+КВАДРАТ	KARE
+Квадрат	Kare
+квадратный grid	kare grid
+ПК / Steam	PC / Steam
+Постеры	Posterler
+Wii · кейс	Wii · kutu
+DS · корешок	DS · sırt
+ПК	PC
+Аркада	Atari
+Постер · белый	Poster · beyaz
+Постер · чёрный	Poster · siyah
+Кино	Sinema
+Только значок	Yalnızca rozet
+Раскладка как на коробках разных платформ: полоса, уголок, корешок, кейс, картридж, постер. На широких форматах полоса сама становится вертикальным корешком.	Farklı platformların kutularındaki gibi düzenler: şerit, köşe, sırt, kutu, kartuş, poster. Geniş formatlarda şerit kendiliğinden dikey sırta dönüşür.
+Здесь будут ваши рамки для 	Bu format için çerçevelerin burada olacak: 
++ Своя рамка (PNG с прозрачным окном)	+ Kendi çerçeven (şeffaf pencereli PNG)
+Сначала добавьте картинку для 	Önce şunun için görsel ekle: 
+Поставить рамку на 	Çerçeveyi şuna koy: 
+ или задать свой значок для её слота (картинка встанет вместо надписи на всех обложках с этой рамкой).	 ya da yerine kendi rozetini koy (görsel, bu çerçeveli tüm kapaklarda metnin yerini alır).
+\n\nСвой значок уже задан.	\n\nKendi rozetin zaten ayarlı.
+Свой значок	Kendi rozetin
+Значок сохранён	Rozet kaydedildi
+ с SteamGridDB	 SteamGridDB'den
+Статичные	Sabit
+Анимированные	Animasyonlu
+Загружаю…	Yükleniyor…
+Показать ещё	Daha fazla göster
+Здесь пока пусто — можно сделать свою обложку	Burada henüz bir şey yok — kendi kapağını yapabilirsin
+Нажмите на картинку, чтобы взять её в проект	Projeye almak için bir görsele dokun
+анимир.	anim.
+Скачиваю…	İndiriliyor…
+не удалось открыть картинку	görsel açılamadı
+, автор 	, yapan: 
+, анимированная	, animasyonlu
+Ошибка: 	Hata: 
+Поиск игры: название, сокращение, по-русски…	Oyun ara: ad, kısaltma, Rusça…
+Не Steam / эмуляторы	Steam dışı / emülatörler
+Опечатки, сокращения («hk») и русские названия понимаются	Yazım hataları, kısaltmalar («hk») ve Rusça adlar anlaşılır
+Поиск игр работает через ваш аккаунт SteamGridDB	Oyun araması SteamGridDB hesabın üzerinden çalışır
+Вход — через Steam, отдельного пароля нет. Ключ подхватится сам.	Steam ile giriş, ayrı şifre yok. Anahtar otomatik alınır.
+Войти в SteamGridDB	SteamGridDB'ye giriş yap
++ Добавить своё фото, рамку или лого	+ Kendi fotoğrafını, çerçeveni veya logonu ekle
+Как будет на Steam Deck	Steam Deck'te nasıl görünür
+Главная и страница игры в игровом режиме: Hero с лого сверху, обложки Grid в ряду.	Oyun modunda ana ekran ve oyun sayfası: üstünde logo olan Hero, sıra halinde Grid kapaklar.
+без SteamGridDB	SteamGridDB olmadan
+Ищу…	Aranıyor…
+Ничего не нашлось — попробуйте по-английски	Bir şey bulunamadı — İngilizce dene
+Найдено: 	Bulundu: 
+» сохранён в «Игры → Недавние»	» «Oyunlar → Son açılanlar» içine kaydedildi
+ — инструменты	 — araçlar
+Игра без SteamGridDB: можно делать свои обложки, загрузка на сайт недоступна	SteamGridDB'siz oyun: kendi kapaklarını yapabilirsin, siteye yükleme yapılamaz
+✓ готово — открыть конструктор	✓ hazır — editörü aç
+на SGDB: …	SGDB'de: …
+С SGDB	SGDB'den
+ИИ	AI
+SteamGridDB не ответил	SteamGridDB yanıt vermedi
+на SGDB 	SGDB'de 
+ · анимир. 	 · anim. 
+на SGDB пока нет — сделайте первым	SGDB'de henüz bir şey yok — ilk sen ol
+Ваше лого	Logon
+Сейчас показан пример. Загрузите фото логотипа — фон уберётся на следующем шаге — или возьмите лого игры из библиотеки.	Şu an bir örnek gösteriliyor. Bir logonun fotoğrafını yükle — arka plan bir sonraki adımda kaldırılır — ya da kitaplıktan bir oyun logosu al.
+Загрузить фото лого	Logo fotoğrafı yükle
+Текстом	Metin olarak
+Сделать это текстовое лого моим	Bu metin logosunu al
+шаблон «metal»	şablon «metal»
+Применить к лого и обложкам	Logoya ve kapaklara uygula
+Сохранить анимированное лого	Animasyonlu logoyu kaydet
+APNG с прозрачным фоном · 	şeffaf arka planlı APNG · 
+ с цикл	 sn döngü
+» — на лого	» — logoda
+ и 	 ve 
+ обложк	 kapak
+ах	sn
+Готовлю анимацию…	Animasyon hazırlanıyor…
+Кадры: 	Kareler: 
+✓ Сохранено: 	✓ Kaydedildi: 
+Не вышло: 	Başarısız: 
+Пульс свечения	Parlama nabzı
+Золотой перелив	Altın parıltı
+Неон-мерцание	Neon titremesi
+Глитч	Glitch
+Голограмма	Hologram
+Появление	Beliriş
+Сборка из искр	Kıvılcımlardan oluşum
+Огонь	Ateş
+Волна	Dalga
+3D-поворот	3D dönüş
+Парение	Süzülme
+Удар	Darbe
+прозрачные PNG · SteamGridDB	şeffaf PNG · SteamGridDB
+Поиск логотипа по игре…	Oyuna göre logo ara…
+Официальный	Resmi
+Белый	Beyaz
+Чёрный	Siyah
+Фанатский	Hayran yapımı
+♥ Избранное	♥ Favoriler
+Логотипы игр — с SteamGridDB	Oyun logoları — SteamGridDB'den
+Тысячи официальных и фанатских логотипов с прозрачным фоном. Чтобы искать их, войдите в SteamGridDB — через Steam, ключ подхватится сам.	Şeffaf arka planlı binlerce resmi ve hayran logosu. Aramak için SteamGridDB'ye giriş yap — Steam ile, anahtar otomatik alınır.
+Долгое нажатие — в избранное (хранится на телефоне, работает без интернета).	Uzun basma — favorilere ekle (cihazda saklanır, çevrimdışı çalışır).
+Войдите в SteamGridDB (раздел «Профиль»), чтобы искать логотипы	Logo aramak için SteamGridDB'ye giriş yap («Profil» bölümü)
+Найдите игру, чтобы увидеть её логотипы	Logolarını görmek için bir oyun bul
+Логотипы «	Logolar «
+Логотипов этого вида нет — попробуйте «Все» или сделайте своё лого из шаблона	Bu türde logo yok — «Tümü»nü dene ya da şablondan kendi logonu yap
+Избранного пока нет — долгое нажатие на лого добавит его сюда	Henüz favori yok — bir logoya uzun basmak onu buraya ekler
+Избранное: 	Favoriler: 
+Убрать из избранного?	Favorilerden kaldırılsın mı?
+Добавлено в избранное	Favorilere eklendi
+Не удалось сохранить: 	Kaydedilemedi: 
+Скачиваю лого…	Logo indiriliyor…
+не картинка	görsel değil
+Лого поставлено	Logo yerleştirildi
+Металл	Metal
+Неон	Neon
+Пиксель 8-bit	Piksel 8-bit
+Золото	Altın
+Минимал	Minimal
+SteamGridDB · вход выполнен	SteamGridDB · giriş yapıldı
+Вход в SteamGridDB	SteamGridDB'ye giriş yap
+Ключ API ✓ · загружено из приложения: 	API anahtarı ✓ · uygulamadan yüklenen: 
+Регистрация и вход — через Steam, ключ API подхватится сам	Kaydol ve Steam ile giriş yap, API anahtarı otomatik alınır
+Выйти	Çıkış yap
+Выйти из аккаунта?	Hesaptan çıkılsın mı?
+Ключ будет удалён с устройства.	Anahtar cihazdan silinecek.
+Пока нет проектов	Henüz proje yok
+Найдите игру во вкладке «Поиск» — для каждой игры заводится свой проект, и он сохраняется здесь.	«Arama» sekmesinden bir oyun bul — her oyunun kendi projesi olur ve burada saklanır.
+К поиску	Aramaya git
+Нажмите, чтобы продолжить. Удержите — удалить проект (файлы в Загрузках останутся).	Devam etmek için dokun. Projeyi silmek için basılı tut (Downloads'daki dosyalar kalır).
+открыт · 	açık · 
+Открыт проект «	Proje «
+Это открытый проект — сначала откройте другой	Bu açık olan proje — önce başka birini aç
+Удалить проект?	Proje silinsin mi?
+» исчезнет из приложения. Сохранённые файлы в Загрузках останутся.	» uygulamadan kaybolacak. Downloads'daki kayıtlı dosyalar kalır.
+Удалить	Sil
+Анимация по умолчанию	Varsayılan animasyon
+Длина цикла	Döngü uzunluğu
+Кадров в секунду	Saniyedeki kare
+Формат — APNG (.png): Steam и Steam Deck показывают его анимированным. Больше кадров — плавнее, но файл тяжелее.	Format — APNG (.png): Steam ve Steam Deck onu animasyonlu gösterir. Daha fazla kare daha akıcıdır ama dosya ağırlaşır.
+Проекты: 	Projeler: 
+ шт.	 adet
+Свои рамки и значки: 	Kendi çerçeve ve rozetlerin: 
+Картинки чата: 	Sohbet görselleri: 
+Кэш превью: 	Önizleme önbelleği: 
+Очистить кэш	Önbelleği temizle
+Очистить чат	Sohbeti temizle
+Кэш очищен	Önbellek temizlendi
+Очистить чат?	Sohbet temizlensin mi?
+Вся переписка и картинки чата будут удалены.	Sohbetin tüm mesajları ve görselleri silinecek.
+Готовые обложки сохраняются в Загрузки/SteamGrid/<игра> и не зависят от этих данных.	Hazır kapaklar Downloads/SteamGrid/<oyun> klasörüne kaydedilir ve bu verilere bağlı değildir.
+Обложки, герои, лого и иконки для Steam Deck и SteamGridDB: поиск игр, свои фото с умной подгонкой, рамки платформ, анимации лого, ИИ-чат и загрузка на сайт.	Steam Deck ve SteamGridDB için kapaklar, hero'lar, logolar ve simgeler: oyun arama, akıllı uyarlamalı kendi fotoğrafların, platform çerçeveleri, logo animasyonları, AI sohbet ve siteye yükleme.
+Рамки повторяют раскладку коробок и нарисованы с нуля; официальные логотипы консолей не встроены — для них есть слот «свой значок». Логотипы игр берутся с SteamGridDB.	Kutu şablonları gerçek kutuların düzenini izler; orijinal şeridi olmayan platformlar için kendi rozetine yer vardır. Oyun logoları SteamGridDB'den gelir.
+Нет ключа SteamGridDB — войдите в аккаунт в Настройках	SteamGridDB anahtarı yok — Profil'de hesaba giriş yap
+Ключ SteamGridDB не подходит — войдите в аккаунт заново	SteamGridDB anahtarı çalışmıyor — hesaba yeniden giriş yap
+SteamGridDB просит подождать (слишком много запросов)	SteamGridDB beklemeni istiyor (çok fazla istek)
+SteamGridDB: ошибка 	SteamGridDB: hata 
+Не удалось скачать (	İndirilemedi (
+Сначала войдите в аккаунт SteamGridDB (Настройки)	Önce SteamGridDB hesabına giriş yap (Profil)
+Файл слишком большой для сайта	Dosya site için çok büyük
+Ошибка 	Hata 
+Своё лого	Kendi logon
+шаблоны · пишешь название — готово	şablonlar · bir ad yaz — hazır
+Цвет	Renk
+«А» — цвета стиля. Шрифты, обводка и свечение подобраны под каждый стиль.	«A» — stilin renkleri. Yazı tipi, kontur ve parlama her stil için ayarlıdır.
+Использовать	Kullan
+Использовать «	Kullan «
+Рисую…	Çiziliyor…
+ · найдено на сайте ✓	 · sitede bulundu ✓
+Сначала войдите в аккаунт	Önce hesaba giriş yap
+Справа	Sağda
+Ниже	Aşağıda
+ — вход на SteamGridDB через Steam. Ключ подхватится сам, и здесь появится список обложек для загрузки, а рядом — ваш профиль на сайте.	 — Steam ile SteamGridDB'ye giriş yap. Anahtar otomatik alınır, sonra burada yüklenecek kapakların listesi, yanında sitedeki profilin görünür.
+Игра не выбрана на SteamGridDB	SteamGridDB'de oyun seçilmedi
+Найдите игру в разделе «Игры» — загрузка идёт на её страницу. 	«Oyunlar» bölümünden bir oyun bul — yükleme onun sayfasına gider. 
+ — ваш профиль на сайте.	 — sitedeki profilin.
+К поиску игр	Oyun aramasına
+ · анимация	 · animasyon
+Стиль (как на сайте)	Stil (sitedeki gibi)
+Нечего загружать	Yüklenecek bir şey yok
+Картинки, взятые с SteamGridDB без изменений, уже есть на сайте.	SteamGridDB'den değiştirilmeden alınan görseller zaten sitede.
+Метки	Etiketler
+Юмор	Mizah
+«Мерцание» — если в анимации есть вспышки (правило сайта).	«Yanıp sönme» — animasyonda flaşlar varsa (site kuralı).
+Проверка перед загрузкой	Yüklemeden önce kontrol et
+Открыть страницу игры на сайте	Oyunun sitedeki sayfasını aç
+Проверяю…	Kontrol ediliyor…
+: размер 	: boyut 
+ совпадает с форматом	 formata uyuyor
+ не совпадает	 uymuyor
+: файл 	: dosya 
+: не удалось подготовить файл	: dosya hazırlanamadı
+Без растяжения: картинки подогнаны с сохранением пропорций	Esnetme yok: görseller oranları korunarak uyarlanır
+Большие файлы сайт может не принять — тогда уменьшите длительность анимации или кадры в секунду.	Site büyük dosyaları reddedebilir — o zaman animasyonu kısalt ya da saniyedeki kareyi azalt.
+Загрузить	Yükle
+Загружаю 	Yükleniyor 
+ загружен — появится на сайте после проверки	 yüklendi — incelemeden sonra sitede görünür
+Готово	Tamam
+Часть не загрузилась — можно загрузить вручную на странице игры (файлы есть в Экспорте)	Bazı yüklemeler başarısız oldu — oyun sayfasında elle yükleyebilirsin (dosyalar Dışa aktar'da)
+Загрузок пока нет	Henüz yükleme yok
+Когда отправите обложки на SteamGridDB из раздела «Экспорт → На SteamGridDB», они появятся здесь со ссылкой на страницу игры.	«Dışa aktar → SteamGridDB'ye» üzerinden SteamGridDB'ye kapak gönderdiğinde, oyun sayfası bağlantısıyla burada görünürler.
+К загрузке	Yüklemeye git
+Загружено отсюда: 	Buradan yüklenen: 
+. Новые работы появляются на сайте после проверки модераторами.	. Yeni çalışmalar moderatör incelemesinden sonra sitede görünür.
+На сайте ›	Sitede ›
+Очистить список	Listeyi temizle
+Очистить список?	Liste temizlensin mi?
+Работы на сайте не удалятся — только этот список.	Sitedeki çalışmalar silinmez — yalnızca bu liste.
+полоса	şerit
+корешок	sırt
+уголок	köşe
+рамка	çerçeve
+плашка	plaka
+чёрный кейс	siyah kutu
+тёмная рамка	koyu çerçeve
+кейс	kutu
+КБ	KB
+МБ	MB
+обложк	kapak
+Язык	Dil
+Язык интерфейса	Arayüz dili
+Как в системе	Sistem varsayılanı
+Меняется только язык меню и подсказок. Проекты, ключи, чат и файлы остаются как есть. ИИ в чате отвечает на выбранном языке.	Yalnızca menülerin ve ipuçlarının dili değişir. Projeler, anahtarlar, sohbet ve dosyalar olduğu gibi kalır. Sohbetteki AI seçilen dilde yanıt verir.
+Анимация по умолчанию, хранилище, версия, язык	Varsayılan animasyon, depolama, sürüm, dil
+Pollinations, Gemini или OpenAI: картинки и советы прямо в чате	Pollinations, Gemini veya OpenAI: görseller ve ipuçları doğrudan sohbette
+ МБ	 MB
+ КБ	 KB
+Без ключей	Anahtar yok
+Чат без ключей	Anahtarsız sohbet
+Вход / регистрация	Giriş yap / kaydol
+⟳ Новый чат	⟳ Yeni sohbet
+Без ключей: пишите сразу как гость или войдите в свой аккаунт сервиса. Долгое нажатие на картинку в чате — забрать её в обложку.	Anahtar yok: hemen misafir olarak yaz ya da servisteki hesabına giriş yap. Kapakta kullanmak için sohbetteki bir görsele basılı tut.
+Картинка из чата	Sohbetten görsel
+Забрать эту картинку в приложение и подогнать под формат обложки?	Bu görsel uygulamaya alınıp bir kapak formatına uyarlansın mı?
+Забрать	Al
+Скачивание файлов в веб-чате не поддерживается	Web sohbetinde dosya indirme desteklenmiyor
+Забираю картинку…	Görsel alınıyor…
+Не удалось забрать картинку — сохраните её на сайте кнопкой загрузки и добавьте через «Добавить».	Görsel alınamadı — sitenin indirme düğmesiyle kaydet ve «Ekle» üzerinden ekle.
+Готово ✓ Выберите формат — картинка подгонится без растяжения.	Tamam ✓ Bir format seç — görsel esnetilmeden uyarlanır.
+Чат с ИИ	AI sohbet
+Можно сразу общаться без ключей — в чате ChatGPT, Copilot или Duck.ai прямо в приложении (как гость или со входом). Или подключить бесплатный ключ Pollinations для этого чата.	Hemen anahtarsız sohbet edebilirsin — doğrudan uygulamada ChatGPT, Copilot veya Duck.ai ile (misafir ya da giriş yapmış). Ya da bu sohbete ücretsiz bir Pollinations anahtarı bağla.
+Ключ Pollinations	Pollinations anahtarı
+: файл 	: dosya 
+Проекты → SteamGridDB	Projeler → SteamGridDB
+Сохранить на планшет	Tablete kaydet
+Проекты наборами — прямо на SteamGridDB или на планшет	Projeler set halinde — doğrudan SteamGridDB'ye ya da tablete
+Сначала войдите в аккаунт SteamGridDB	Önce SteamGridDB hesabına giriş yap
+Ниже — вход на сайт через Steam. Ключ подхватится сам, и здесь появятся ваши проекты для загрузки.	Aşağıda — siteye Steam ile giriş yap. Anahtar otomatik alınır ve yüklenecek projelerin burada görünür.
+Пока нет проектов	Henüz proje yok
+Соберите обложку в «Конструкторе» или найдите игру в «Игры» — проект появится здесь, и его можно будет загрузить на сайт одной кнопкой.	«Editör»de bir kapak yap ya da «Oyunlar»da bir oyun bul — proje burada görünür ve tek düğmeyle siteye yüklenebilir.
+Мой профиль на сайте	Sitedeki profilim
+Загрузить на SteamGridDB	SteamGridDB'ye yükle
+Мои проекты	Projelerim
+Все	Tümü
+Снять	Temizle
+✓ игра на сайте	✓ oyun sitede
+ищу игру на сайте…	oyun sitede aranıyor…
+⚠ выберите игру	⚠ oyunu seç
+ файлов	 dosya
+ файла	 dosya
+ файл	 dosya
+Отмечено: 	Seçilen: 
+ проектов	 proje
+ проекта	 proje
+ проект	 proje
+Открываю проект…	Proje açılıyor…
+Как будет на Steam Deck	Steam Deck'te nasıl görünecek
+Что и куда загрузится	Ne nereye gider
+Метки для сайта	Site için etiketler
+Вспышки (эпилепсия)	Yanıp sönme (epilepsi)
+«Вспышки» отмечены сами: в анимации есть мерцание — так требует сайт.	«Yanıp sönme» otomatik işaretlendi: animasyon yanıp sönüyor — site bunu istiyor.
+Всё заполнено автоматически: игра, раздел, стиль, формат файла и метки. Достаточно нажать «Загрузить на SteamGridDB». Если сайт не примет файл из‑за веса, приложение само пережмёт его и отправит ещё раз.	Her şey otomatik doldurulur: oyun, bölüm, stil, dosya formatı ve etiketler. Sadece «SteamGridDB'ye yükle»ye bas. Site bir dosyayı boyutu yüzünden reddederse uygulama onu hafifletip yeniden gönderir.
+Игра на SteamGridDB:	SteamGridDB'deki oyun:
+Сменить	Değiştir
+Выберите другую игру	Başka oyun seç
+Ищу игру на сайте по названию проекта…	Oyun sitede proje adına göre aranıyor…
+⚠ Игра не указана — выберите, к какой игре загрузить	⚠ Oyun yok — hangi oyuna yükleneceğini seç
+Найти	Bul
+Выбрать	Seç
+Ищу «	Aranıyor «
+Ничего не найдено — попробуйте по-английски, как в Steam	Bir şey bulunamadı — Steam'deki gibi İngilizce adı dene
+→ раздел 	→ bölüm 
+уже есть на сайте	zaten sitede
+лого с ваших обложек	kapaklarından logo
+анимация · WebP	animasyon · WebP
+файл как есть	dosya olduğu gibi
+ · стиль: 	 · stil: 
+Укажите игру для проекта «	«
+» — без неё сайт не примет загрузку.	» projesi için oyunu seç — o olmadan site yüklemeyi kabul etmez.
+ → раздел 	 → bölüm 
+ · появится после проверки сайтом	 · site incelemesinden sonra görünür
+Готово: всё отправлено на SteamGridDB. Проверить — «Мой профиль на сайте».	Tamam: her şey SteamGridDB'ye gönderildi. Kontrol için — «Sitedeki profilim».
+Загружено 	Yüklendi 
+. Причины — в строках выше.	. Nedenler yukarıdaki satırlarda.
+не удалось подготовить файл	dosya hazırlanamadı
+Через сайт	Site üzerinden
+Файл подставлен из приложения	Dosya uygulamadan dolduruldu
+На сайте нажмите загрузку (Upload) и выберите раздел — файл подставится сам	Sitede Upload'a bas ve bölümü seç — dosya otomatik doldurulur
+Не удалось подготовить файл для сайта	Dosya site için hazırlanamadı
+Сайт не принял сохранённый ключ — войдите заново, новый ключ подхватится сам	Site kayıtlı anahtarı reddetti — yeniden giriş yap, yeni anahtar otomatik alınır
+анимация как на обложке: 	kapaktaki gibi animasyon: 
+Свой шаблон	Kendi şablonun
+Свой шаблон · правка	Kendi şablonun · düzenle
+собирается как встроенные и сам подстраивается под Grid, Wide и Hero	yerleşikler gibi yapılır ve Grid, Wide ve Hero'ya kendiliğinden uyar
+Живой предпросмотр сразу на всех форматах	Tüm formatlarda aynı anda canlı önizleme
+Wide — полоса сама становится корешком	Wide — şerit kendiliğinden sırta dönüşür
+Мои шаблоны — появятся в списке рамок рядом со встроенными	Şablonlarım — çerçeve listesinde yerleşiklerin yanında görünür
+Дублировать	Çoğalt
+Удалить	Sil
+Удалить шаблон?	Şablon silinsin mi?
+Сохранить шаблон	Şablonu kaydet
+Основа	Temel
+С нуля	Sıfırdan
+На основе встроенного	Yerleşik birinden
+Из своей картинки	Kendi görselinden
+Нажмите на шаблон — его цвета, надпись и значок станут основой, дальше меняйте что угодно.	Bir şablona dokun — renkleri, metni ve rozeti temel olur, sonra istediğini değiştir.
+Тип	Tür
+Полоса сверху	Üst şerit
+Полоса снизу	Alt şerit
+Корешок слева	Sol sırt
+Корешок справа	Sağ sırt
+Узкая плашка	İnce plaka
+Уголок	Köşe
+Рамка	Çerçeve
+Рамка + полоса	Çerçeve + şerit
+Цвета	Renkler
+Плашка	Plaka
+Надпись	Metin
+Кант	Kenar
+Свой	Özel
+Градиент	Geçiş
+Толщина	Kalınlık
+Текст на плашке (можно пусто)	Plakadaki metin (boş olabilir)
+Жирный	Kalın
+Курсив	İtalik
+Узкий	Dar
+Слева	Sol
+По центру	Orta
+Значок или логотип	Rozet veya logo
+Свой файл (фон уберётся сам)	Dosyan (arka plan otomatik kaldırılır)
+Заменить значок	Rozeti değiştir
+Без значка	Rozet yok
+В начале	Başta
+В конце	Sonda
+Название и раздел	Ad ve bölüm
+Название шаблона	Şablon adı
+Оттенок	Ton
+Насыщенность	Doygunluk
+Яркость	Parlaklık
+Не удалось сохранить шаблон	Şablon kaydedilemedi
+Шаблон удалён	Şablon silindi
+Копия сохранена	Kopya kaydedildi
+Не удалось скопировать	Kopyalanamadı
+Не удалось удалить	Silinemedi
++ Свой шаблон	+ Kendi şablonun
+Изменить	Düzenle
+Удалить фон	Arka planı kaldır
+розовым — что станет прозрачным (там будет видно фото)	pembe — şeffaf olacak yer (orada fotoğraf görünür)
+Готовые формы	Hazır şekiller
+Вручную — заливка	Elle — dolgu
+Формат:	Format:
+⤢ целиком	⤢ sığdır
+Сохранить и для:	Şunlar için de kaydet:
+Сделать шаблон	Şablon oluştur
+Считаю…	Çalışıyor…
+ · фото подогнано без растяжения	 · görsel esnetilmeden uyarlandı
+По цвету картинки	Görselin renklerine göre
+Окно для фото — по форме	Fotoğraf için pencere — şekle göre
+Оставить только часть картинки	Görselin yalnızca bir kısmını tut
+Форма — только основа: дальше любой кусок можно убрать или вернуть на вкладке «Вручную — заливка».	Şekil yalnızca temeldir: sonra herhangi bir kısım «Elle — dolgu» sekmesinde kaldırılabilir ya da geri getirilebilir.
+Середину и фон вокруг	Orta ve çevredeki arka plan
+Только середину	Yalnızca orta
+Только фон вокруг	Yalnızca çevredeki arka plan
+Прямоугольное окно	Dikdörtgen pencere
+Под полосой сверху	Üst şeridin altında
+Справа от корешка	Sırtın sağında
+Над полосой снизу	Alt şeridin üstünde
+Между двумя полосами	İki şerit arasında
+Только уголок	Yalnızca köşe
+Лента в углу	Köşe kurdelesi
+Только тонкие края	Yalnızca ince kenarlar
+Овальное окно	Oval pencere
+Оставить как есть	Olduğu gibi bırak
+Инструмент	Araç
+Убрать заливкой	Dolguyla kaldır
+станет прозрачным	şeffaf olur
+Залить цветом	Renkle doldur
+перекрасить область	bir alanı yeniden renklendir
+Вернуть заливкой	Dolguyla geri getir
+вернуть как было	eski haline getir
+Пипетка	Damlalık
+взять цвет	renk seç
+Цвет заливки:	Dolgu rengi:
+Допуск цвета — сколько похожих оттенков захватить	Renk toleransı — kaç benzer ton alınacak
+Мало … много	Az … çok
+Сгладить край	Kenarı yumuşat
+Только связанная область	Yalnızca bağlantılı alan
+Этот цвет по всей картинке	Bu renk tüm görselde
+Как это работает	Nasıl çalışır
+1. Нажмите на картинку — область под пальцем и всё похожее по цвету рядом зальётся.\n2. Захватило лишнее — «Отменить» и уменьшите допуск. Не хватило — увеличьте.\n3. Мелкие места — приблизьте двумя пальцами или кнопкой ＋, двигайте одним пальцем.	1. Görsele dokun — parmağın altındaki alan ve yanındaki benzer renkli her şey doldurulur.\n2. Fazla aldı — «Geri al» ve toleransı düşür. Az aldı — artır.\n3. Küçük yerler — iki parmakla ya da ＋ düğmesiyle yakınlaştır, tek parmakla kaydır.
+↶ Отменить	↶ Geri al
+↷ Повторить	↷ Yinele
+⟲ Сбросить всё	⟲ Hepsini sıfırla
+Показать прозрачное:	Şeffafı şöyle göster:
+розовым	pembe
+клетками	dama
+на фото	fotoğrafın üstünde
+Цвет взят — нажмите, что залить им	Renk seçildi — onunla neyin doldurulacağına dokun
+Сохраняю шаблон…	Şablon kaydediliyor…
+Шаблон готов для 	Şablon hazır: 
+ формата — он в «Мои»	 format — «Benimkiler»de
+ форматов — он в «Мои»	 format — «Benimkiler»de
+Не удалось открыть картинку	Görsel açılamadı
+Изменить шаблон «	Şablonu düzenle «
+Страница не открылась — нажмите «←», чтобы вернуться, или «⟳», чтобы повторить.	Sayfa açılmadı — geri dönmek için «←», tekrar denemek için «⟳» bas.
+Свой шаблон. Удалить его или перенести в другой раздел списка рамок?	Kendi şablonun. Silinsin mi, yoksa çerçeve listesinin başka bir bölümüne mi taşınsın?
+В другой раздел	Başka bölüme
+В какой раздел перенести «	«
+»?	» hangi bölüme taşınsın?
+Шаблон перенесён в «	Şablon şuraya taşındı «
+Свои шаблоны: удержите плитку — удалить или перенести в другой раздел.	Kendi şablonların: silmek ya da başka bölüme taşımak için bir kutucuğa basılı tut.
++ Сразу несколько	+ Birkaç tane birden
+Выберите картинки	Görsel seç
+Добавляю рамки: 	Çerçeveler ekleniyor: 
+Не удалось добавить рамки	Çerçeveler eklenemedi
+Добавлено рамок для 	Çerçeveler eklendi: 
+. У картинок без прозрачности середина вырезана сама — точнее можно через «+ Свой шаблон».	. Şeffaflığı olmayan görsellerde orta kısım otomatik kesildi — daha hassası için «+ Kendi şablonun»u kullan.
+Нажмите, чтобы продолжить. Кружок с тремя точками или удержание — переименовать или удалить проект (файлы в Загрузках останутся).	Devam etmek için dokun. Üç nokta düğmesi ya da basılı tutma — projeyi yeniden adlandır veya sil (Downloads'daki dosyalar kalır).
+Что сделать с проектом?	Projeyle ne yapılsın?
+Переименовать	Yeniden adlandır
+Сбросить название	Adı sıfırla
+Сохранить	Kaydet
+Своё название видно только вам.	Kendi verdiğin adı yalnızca sen görürsün.
+Своё название видно только вам. Загрузка на SteamGridDB по-прежнему уйдёт в игру «	Kendi verdiğin adı yalnızca sen görürsün. SteamGridDB'ye yüklemeler yine şu oyuna gider «
+Взять в приложение	Uygulamaya al
+Обложка Grid · 600×900	Grid kapak · 600×900
+Обложка Wide · 920×430	Wide kapak · 920×430
+Hero · 1920×620	Hero · 1920×620
+Квадрат · 1024×1024	Kare · 1024×1024
+Лого — для текущего проекта	Logo — mevcut proje için
+Иконка	Simge
+Рамка или плашка — «Удалить фон» → «Сделать шаблон»	Çerçeve veya plaka — «Arka planı kaldır» → «Şablon oluştur»
+Беру картинку с сайта…	Görsel siteden alınıyor…
+Не удалось взять картинку — откройте её на сайте и попробуйте ещё раз.	Görsel alınamadı — sitede aç ve tekrar dene.
+Это уменьшенная копия: для полного размера откройте картинку на сайте и возьмите её там.	Bu küçük bir önizleme: tam boyut için görseli sitede aç ve oradan al.
+Картинка получена — выберите, чем она станет.	Görsel alındı — neye dönüşeceğini seç.
+Этот файл не картинка — его нельзя взять в приложение	Bu dosya bir görsel değil — uygulamaya alınamaz
+можно выбрать сразу несколько файлов	aynı anda birkaç dosya seçebilirsin
+Добавить рамки	Çerçeve ekle
+Добавить с SteamGridDB	SteamGridDB'den ekle
+Удержите картинку или нажмите на сайте кнопку скачивания — она сразу станет: 	Bir görsele basılı tut ya da sitenin indirme düğmesine dokun — doğrudan şuna dönüşür: 
+фото для 	şunun için fotoğraf: 
+иконка	simge
+Шаблоны	Şablonlar
+Переместить шаблоны	Şablonları taşı
+Удалить шаблоны	Şablonları sil
+Переместить	Taşı
+Перенесено шаблонов: 	Taşınan şablonlar: 
+Отмечено шаблонов: 	İşaretlenen şablonlar: 
+. Они пропадут из списка рамок. Обложки с ними останутся без этой рамки.	. Çerçeve listesinden kaybolacaklar. Onları kullanan kapaklar bu çerçevesiz kalacak.
+Удалить шаблоны?	Şablonlar silinsin mi?
+Удалено шаблонов: 	Silinen şablonlar: 
+Поиск фото	Fotoğraf ara
+Поиск рамок	Çerçeve ara
+Поиск лого	Logo ara
+Поиск работает через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Arama SteamGridDB hesabın üzerinden çalışır — «Profil»de giriş yap
+Ничего не нашлось — попробуйте другое название	Bir şey bulunamadı — başka bir ad dene
+Рамки для 	Şunun için çerçeveler: 
+двойное нажатие или синий значок — поставить	çift dokunma ya da mavi düğme — uygula
+Открываю «Steam»…	«Steam» açılıyor…
+Не удалось открыть «Steam» — найдите игру в строке поиска	«Steam» açılamadı — arama satırında bir oyun bul
+Дважды нажмите на картинку или на синий значок загрузки, чтобы взять её	Almak için görsele iki kez dokun ya da mavi indirme düğmesine bas
+ рамкой	 çerçeve olarak
+ в проект	 projeye
+Страница не открылась — нажмите «←», чтобы вернуться, или круглые стрелки, чтобы повторить.	Sayfa açılmadı — geri dönmek için «←», tekrar denemek için yuvarlak oklara dokun.
+Лого с SteamGridDB	SteamGridDB'den logolar
+Найдите игру в строке поиска выше	Yukarıdaki arama satırında bir oyun bul
+ Конструктор станет пустым — можно начать новый проект.	 Editör boş kalacak — yeni bir proje başlatabilirsin.
+У проекта ещё нет игры — введите её название в строке поиска выше, и здесь появятся картинки	Projenin henüz oyunu yok — adını yukarıdaki arama satırına yaz, görseller burada görünecek
+Подбираю картинки с SteamGridDB…	SteamGridDB'den görseller seçiliyor…
+Картинки берутся через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»	Görseller SteamGridDB hesabın üzerinden gelir — «Profil»de giriş yap
+Не удалось загрузить картинки — проверьте интернет	Görseller yüklenemedi — internet bağlantısını kontrol et
+Подборка с SteamGridDB · найдите свою игру в поиске выше · дважды нажмите на картинку или на синий значок, чтобы взять её	SteamGridDB'den bir seçki · oyununu yukarıdaki aramada bul · almak için görsele ya da mavi düğmesine iki kez dokun
+Лого игры	Oyun logosu
+Лого игр	Oyun logoları
+Выбор лого	Logo seç
+Расположение	Konum
+Мои шаблоны	Şablonlarım
+С сайта	Siteden
+Все шаблоны	Tüm şablonlar
+⟳ Обновить ключ	⟳ Anahtarı yenile
+Обновляю ключ…	Anahtar yenileniyor…
+Рамки всех платформ и логотипы игр	Tüm platformlar için çerçeveler ve oyun logoları
++ Своё PNG	+ Kendi PNG'n
++ Добавить с SteamGridDB	+ SteamGridDB'den ekle
+Шаблон сохранён: 	Şablon kaydedildi: 
+Библиотека → Лого игр	Kitaplık → Oyun logoları
+Не удалось сохранить шаблон: 	Şablon kaydedilemedi: 
+Шаблоны лого · 	Logo şablonları · 
+шаблон лого · 	logo şablonu · 
+Выберите консоль или «Все шаблоны»	Bir konsol seçin ya da «Tüm şablonlar»
+Шаблонов в «	«
+» пока нет	» içinde henüz şablon yok
+Шаблонов пока нет — в конструкторе: «Лого игры» → «Анимация» → «Сделать шаблон»	Henüz şablon yok — editörde: «Oyun logosu» → «Animasyon» → «Şablon oluştur»
+. Они пропадут из «Лого игр».	. «Oyun logoları» bölümünden kaybolacaklar.
+Сначала выберите лого — «Лого игры» → «Выбор лого» или «Лого» → «Текст».	Önce bir logo seçin — «Oyun logosu» → «Logo seç» ya da «Logo» → «Metin».
+Лого сейчас выключено на этой обложке — включите его в «Расположении».	Bu kapakta logo kapalı — «Konum» bölümünden açın.
+Цвет лого  	Logo rengi  
+Сначала выберите лого	Önce bir logo seçin
+↺ Фото по центру	↺ Fotoğrafı ortala
+Положение фото: тяни фото прямо на обложке · два пальца — масштаб	Fotoğraf konumu: fotoğrafı doğrudan kapakta sürükleyin · iki parmak — yakınlaştırma
+Стиль текста с сайта	Siteden metin stili
+Анимация с сайта	Siteden animasyon
+Откройте шрифт и скачайте его («Download family» / «Download») — он сам появится в стилях. Форматы: TTF, OTF или ZIP с ними.	Bir yazı tipini açıp indirin («Download family» / «Download») — stillerde kendiliğinden görünür. Biçimler: TTF, OTF ya da bunları içeren ZIP.
+Нажмите на стикер и подержите — он добавится в анимации лого. Формат: GIF с прозрачным фоном (берётся сам).	Bir çıkartmaya basılı tutun — logo animasyonlarına eklenir. Biçim: şeffaf arka planlı GIF (kendiliğinden alınır).
+Забираю файл…	Dosya alınıyor…
+Не удалось забрать файл	Dosya alınamadı
+Не удалось скачать файл	Dosya indirilemedi
+Готово ✓ Добавлено стилей: 	Tamam ✓ Eklenen stil: 
+Можно взять ещё или нажать «Готово».	Daha fazla alabilir ya da «Tamam»a dokunabilirsiniz.
+Готово ✓ Анимация добавлена: 	Tamam ✓ Eklenen animasyon: 
+Пустой файл	Boş dosya
+WOFF / WOFF2 не подходят — нужен TTF или OTF	WOFF / WOFF2 uygun değil — TTF ya da OTF gerekli
+Это не шрифт — нужен TTF, OTF или ZIP с ними	Bu bir yazı tipi değil — TTF, OTF ya da bunları içeren ZIP gerekli
+В архиве нет шрифтов TTF или OTF	Arşivde TTF ya da OTF yazı tipi yok
+Шрифты из архива не открылись	Arşivdeki yazı tipleri açılmadı
+WebP не подходит — нужен GIF или APNG (на GIPHY берётся GIF сам)	WebP uygun değil — GIF ya da APNG gerekli (GIPHY'de GIF kendiliğinden alınır)
+Нужен GIF или APNG с прозрачным фоном (видео и Lottie не подходят)	Şeffaf arka planlı GIF ya da APNG gerekli (video ve Lottie uygun değil)
+Это обычная картинка, а не анимация — нужен анимированный PNG или GIF	Bu durağan bir resim, animasyon değil — animasyonlu PNG ya da GIF gerekli
+Анимация не открылась	Animasyon açılmadı
+Анимация: GIF или APNG	Animasyon: GIF ya da APNG
+Шрифт: TTF, OTF или ZIP	Yazı tipi: TTF, OTF ya da ZIP
++ Анимация с сайта (GIPHY)	+ Siteden animasyon (GIPHY)
++ Свой файл	+ Kendi dosyan
+Анимация добавлена: 	Eklenen animasyon: 
+Форматы: GIF или APNG (анимированный PNG) с прозрачным фоном · видео, WebP и Lottie не подходят · долгое нажатие на свою — удалить	Biçimler: şeffaf arka planlı GIF ya da APNG (animasyonlu PNG) · video, WebP ve Lottie uygun değil · kendinkine uzun bas — sil
+Удалить анимацию?	Animasyon silinsin mi?
++ Стиль с сайта (Google Fonts)	+ Siteden stil (Google Fonts)
+Добавлено стилей: 	Eklenen stil: 
+Форматы: TTF, OTF или ZIP с ними · WOFF / WOFF2 не подходят · долгое нажатие на свой стиль — удалить	Biçimler: TTF, OTF ya da bunları içeren ZIP · WOFF / WOFF2 uygun değil · kendi stiline uzun bas — sil
+Удалить стиль?	Stil silinsin mi?
+Откройте страницу шрифта и нажмите «Скачать в приложение» — регистрация не нужна. Форматы: TTF, OTF, ZIP.	Bir yazı tipinin sayfasını açıp «Uygulamaya indir»e dokunun — kayıt gerekmez. Biçimler: TTF, OTF, ZIP.
+Откройте стикер и нажмите «Скачать в приложение» — без входа и регистрации, берётся GIF.	Bir çıkartmayı açıp «Uygulamaya indir»e dokunun — giriş yok, GIF alınır.
+Скачать в приложение	Uygulamaya indir
+Сначала откройте страницу шрифта (нажмите на шрифт), потом «Скачать в приложение».	Önce bir yazı tipinin sayfasını açın (yazı tipine dokunun), sonra «Uygulamaya indir».
+Сначала откройте стикер (нажмите на него), потом «Скачать в приложение».	Önce bir çıkartmayı açın (ona dokunun), sonra «Uygulamaya indir».
+Animista · текст	Animista · metin
+Выберите анимацию — она проиграется на образце — и нажмите «Скачать в приложение». Формат: CSS-анимация.	Bir animasyon seçin — örnekte oynar — ve «Uygulamaya indir»e dokunun. Biçim: CSS animasyonu.
+Забираю анимацию…	Animasyon alınıyor…
+Сначала выберите анимацию на сайте — пусть проиграется на образце, потом «Скачать в приложение».	Önce sitede bir animasyon seçin — örnekte oynasın — sonra «Uygulamaya indir».
++ Анимация с сайта (Animista · текст)	+ Siteden animasyon (Animista · metin)
++ Анимация с сайта (Animate.css)	+ Siteden animasyon (Animate.css)
++ Свой файл (.css)	+ Kendi dosyan (.css)
+CSS-анимация (.css)	CSS animasyonu (.css)
+Формат: CSS-анимация (@keyframes): движение, масштаб, поворот, прозрачность, размытие · GIF и видео не подходят · долгое нажатие на свою — удалить	Biçim: CSS animasyonu (@keyframes): hareket, ölçek, dönüş, saydamlık, bulanıklık · GIF ve video uygun değil · kendinkine uzun bas — sil
+Стандартные	Standart
+Не нашёл анимацию (@keyframes) — выберите анимацию на сайте, чтобы она проигралась, и нажмите ещё раз	Animasyon (@keyframes) bulunamadı — sitede bir animasyon seçip oynatın ve yeniden dokunun
+В файле нет CSS-анимации (@keyframes)	Dosyada CSS animasyonu (@keyframes) yok
+Анимация из файла не прочиталась	Dosyadaki animasyon okunamadı
+Откуда:	Kaynak:
++ Другой сайт	+ Başka site
+Мои сайты	Sitelerim
+Удалить сайты	Siteleri sil
+В «Моих сайтах» пока пусто — сохраните сайт кнопкой «☆ Сохранить в «Мои сайты»»	«Sitelerim» henüz boş — bir siteyi «☆ «Sitelerim»e kaydet» ile kaydedin
+Отметьте лишние сайты · встроенные удалить нельзя	Fazla siteleri işaretleyin · yerleşik olanlar silinemez
+Отметьте лишние сайты	Fazla siteleri işaretleyin
+Другой сайт	Başka site
+Адрес сайта, например cssanimation.io — он откроется в приложении. Там его можно сохранить в «Мои сайты».	Site adresi, ör. cssanimation.io — uygulamada açılır. Orada «Sitelerim»e kaydedebilirsiniz.
+Открыть	Aç
+Это не похоже на адрес сайта	Bu bir site adresine benzemiyor
+текст	metin
+лого игр	oyun logoları
+стили текста	metin stilleri
+Анимации для текста	Metin animasyonları
+Анимации для лого игр	Oyun logosu animasyonları
+Каталог Magic.css · все анимации сразу играют на вашем тексте	Magic.css kataloğu · tüm animasyonlar doğrudan metninizde oynar
+Каталог Animate.css · все анимации сразу играют на вашем лого	Animate.css kataloğu · tüm animasyonlar doğrudan logonuzda oynar
+Загружаю каталог…	Katalog yükleniyor…
+Не удалось загрузить каталог — проверьте интернет и нажмите ещё раз	Katalog yüklenemedi — interneti kontrol edip tekrar dokunun
+Магия	Sihir
+Блеск	Parıltı
+Космос	Uzay
+Перспектива	Perspektif
+Повороты	Dönüşler
+Скольжение	Kayma
+Взрыв	Patlama
+Пружина	Yay
+Другие	Diğer
+Внимание	Dikkat
+Исчезновение	Kaybolma
+Отскоки	Zıplamalar
+Зум	Yakınlaştırma
++ В «Мои»	+ «Benimkiler»e
+✓ В «Моих»	✓ «Benimkiler»de
+Добавлено в «Мои»: 	«Benimkiler»e eklendi: 
+Адрес сайта	Site adresi
+☆ Сохранить в «Мои сайты»	☆ «Sitelerim»e kaydet
+★ В Моих сайтах	★ Sitelerimde
+Сайт сохранён в «Мои сайты»	Site «Sitelerim»e kaydedildi
++ Анимации (Magic.css)	+ Animasyonlar (Magic.css)
++ Анимации (Animate.css)	+ Animasyonlar (Animate.css)
+Буквы по одной	Harf harf
+Сборка и рассыпание	Birleşme ve dağılma
+Разрез и шторки	Kesikler ve panjurlar
+Объём и контур	Derinlik ve kontur
+Свечение	Parıltı
+Блики	Işıltılar
+Взрывы	Patlamalar
+Печатная машинка	Daktilo
+Волна букв	Harf dalgası
+Буквы падают по одной	Harfler tek tek düşer
+Пружинки по очереди	Yaylı harfler
+Сборка из разлёта	Dağınıktan birleşme
+Домино	Domino
+Рассыпание	Ufalanma
+Дрожь букв	Titreyen harfler
+Радуга по буквам	Gökkuşağı harfler
+Перелив цвета	Renk akışı
+Разрез пополам	İkiye bölünme
+Жалюзи	Panjur
+Шторка	Perde
+Из пикселей	Piksellerden
+Выдавливание 3D	3D kabartma
+Отражение	Yansıma
+Контур рисуется	Kontur çizilir
+Качели букв	Sallanan harfler
+Бегущий огонёк	Koşan ışık
+Лучи из-за текста	Metnin arkasından ışınlar
+Световой контур	Işıklı kontur
+Кольцо света	Işık halkası
+Подсветка снизу	Alttan ışık
+Двойной блик	Çift ışıltı
+Звёздочки-искорки	Parlayan yıldızlar
+Блик по буквам	Harf harf parlama
+Хромовый отлив	Krom yansıma
+Вспышка объектива	Mercek parlaması
+Взрыв букв	Harfler patlar
+Ударная волна	Şok dalgası
+Осколки стекла	Cam kırıkları
+Салют	Havai fişek
+Из облака пыли	Toz bulutundan
+Вспышка взрыва	Patlama parlaması
++ Эффекты текста	+ Metin efektleri
+Эффекты текста	Metin efektleri
+Эффекты текста и Magic.css · все анимации сразу играют на вашем тексте	Metin efektleri ve Magic.css · tüm animasyonlar doğrudan metninizde oynar
+Возврат	Geri dönüş
+Убрать из «Моих»?	«Benimkiler»den çıkarılsın mı?
+— его можно снова взять в «Эффектах текста».	— «Metin efektleri»nden yeniden alabilirsiniz.
+Здесь будут ваши шрифты — добавьте их кнопками выше (Google Fonts, DaFont, другой сайт или свой файл).	Yazı tipleriniz burada olacak — yukarıdaki düğmelerle ekleyin (Google Fonts, DaFont, başka site veya kendi dosyanız).

@@ -1,0 +1,10 @@
+# сборка / build output
+build/
+proj/build/
+*.apk
+*.dex
+# ключи подписи — никогда не публиковать / signing keys — never commit
+*.keystore
+*.jks
+# SDK и инструменты / SDK and tools
+*.jar
