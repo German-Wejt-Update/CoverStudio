@@ -527,7 +527,7 @@ public class SiteExportScr extends Scr {
             // is the saved key still accepted? (a key made again on the site makes the old one invalid)
             try {
                 Net.Resp kr = Net.get(Sgdb.BASE + "/search/autocomplete/portal", api.auth());
-                if (kr.code == 401 || kr.code == 403) { Net.UI.post(this::keyLost); return; }
+                if ((kr.code == 401 || kr.code == 403) && !Sgdb.blocked(kr)) { Net.UI.post(this::keyLost); return; }
             } catch (Exception ignored) {}           // no connection: carry on, the upload says what is wrong
             for (final Entry e : es) {
                 Bitmap th = null;

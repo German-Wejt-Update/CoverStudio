@@ -73,6 +73,7 @@ public class App extends Activity {
         Ui.density = getResources().getDisplayMetrics().density;
         Ui.screenDp = getResources().getDisplayMetrics().widthPixels / Ui.density;
         prefs = getSharedPreferences("cs", 0);
+        try { Sgdb.webUa = android.webkit.WebSettings.getDefaultUserAgent(this); } catch (Throwable ignored) {}
         L.init(this, prefs);
         proj = new Proj(this);
         proj.load();
