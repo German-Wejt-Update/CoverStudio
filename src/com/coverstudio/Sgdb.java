@@ -37,16 +37,42 @@ public final class Sgdb {
 
     public boolean hasKey() { return key.length() > 0; }
 
+    /** User-Agent of the app's own browser (set at start); the site lets that browser in */
+    public static volatile String webUa = "";
+
+    /** Asks the site the way the app's browser does: same User-Agent and the site's cookies from «Профиль» */
+    static Map<String, String> like(Map<String, String> h) {
+        if (webUa.length() > 0) h.put("User-Agent", webUa);
+        h.put("Accept", "application/json");
+        try {
+            String ck = android.webkit.CookieManager.getInstance().getCookie(SITE);
+            if (ck != null && ck.length() > 0) h.put("Cookie", ck);
+        } catch (Throwable ignored) {}
+        return h;
+    }
+
     Map<String, String> auth() {
         Map<String, String> h = new HashMap<>();
         h.put("Authorization", "Bearer " + key);
-        return h;
+        return like(h);
     }
+
+    /** 401/403 with a web page instead of the API's JSON: the site's protection stopped the request, the key is not to blame */
+    static boolean blocked(Net.Resp r) {
+        String t;
+        try { t = r.text(); } catch (Exception e) { return false; }
+        if (t == null) return false;
+        t = t.trim().toLowerCase();
+        return t.startsWith("<") || t.contains("<html") || t.contains("cloudflare");
+    }
+
+    static final String BLOCKED = "Сайт SteamGridDB не пустил запрос. Откройте «Профиль», дождитесь, пока сайт загрузится, и повторите";
 
     JSONObject call(String path) throws Exception {
         if (!hasKey()) throw new ApiErr(401, "Нет ключа SteamGridDB — войдите в аккаунт в Настройках");
         Net.Resp r = Net.get(BASE + path, auth());
-        if (r.code == 401 || r.code == 403) throw new ApiErr(r.code, "Ключ SteamGridDB не подходит — войдите в аккаунт заново");
+        if ((r.code == 401 || r.code == 403) && blocked(r)) throw new ApiErr(r.code, BLOCKED);
+        if (r.code == 401 || r.code == 403) throw new ApiErr(r.code, "Ключ SteamGridDB не подходит — откройте в «Профиле» страницу API (Preferences → API)");
         if (r.code == 404) return new JSONObject("{\"success\":true,\"data\":[]}");
         if (r.code == 429) throw new ApiErr(429, "SteamGridDB просит подождать (слишком много запросов)");
         if (r.code >= 400) throw new ApiErr(r.code, "SteamGridDB: ошибка " + r.code);
@@ -158,7 +184,7 @@ public final class Sgdb {
         try {
             Map<String, String> h = new HashMap<>();
             h.put("Authorization", "Bearer " + key.trim());
-            Net.Resp r = Net.get(BASE + "/search/autocomplete/portal", h);
+            Net.Resp r = Net.get(BASE + "/search/autocomplete/portal", like(h));
             return r.code == 200;
         } catch (Exception e) { return false; }
     }

@@ -75,7 +75,7 @@ public class SettingsScr extends Scr {
     }
 
     void about(LinearLayout l) {
-        LinearLayout c = Ui.card(a, "Cover Studio 2.4", null);
+        LinearLayout c = Ui.card(a, "Cover Studio 2.5", null);
         c.addView(Ui.text(a, "Обложки, герои, лого и иконки для Steam Deck и SteamGridDB: поиск игр, свои фото с умной подгонкой, рамки платформ, анимации лого, ИИ-чат и загрузка на сайт.", 14, Ui.SUB, false));
         c.addView(Ui.text(a, "Рамки повторяют раскладку коробок и нарисованы с нуля; официальные логотипы консолей не встроены — для них есть слот «свой значок». Логотипы игр берутся с SteamGridDB.", 13, Ui.SUB, false), Ui.lpm(Ui.MATCH, Ui.WRAP, 0, 10, 0, 0));
         TextView site = Ui.small(a, "SteamGridDB", false);

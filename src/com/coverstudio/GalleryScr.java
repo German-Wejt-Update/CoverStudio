@@ -188,16 +188,17 @@ public class GalleryScr extends Scr {
         if (!api.hasKey()) { status.setText("Поиск работает через ваш аккаунт SteamGridDB — войдите в разделе «Профиль»"); status.setTextColor(Ui.WARN); return; }
         Net.IO.execute(() -> {
             int id = 0;
-            String nm = "Steam";
+            String nm = "Steam", err = null;
             try {
                 List<Sgdb.Game> res = api.search("Steam");
                 for (Sgdb.Game g : res) if (g.name.equalsIgnoreCase("Steam")) { id = g.id; nm = g.name; break; }
                 if (id == 0 && !res.isEmpty()) { id = res.get(0).id; nm = res.get(0).name; }
-            } catch (Exception ignored) {}
+            } catch (Sgdb.ApiErr e) { err = e.getMessage(); }
+            catch (Exception ignored) {}
             final int fid = id;
-            final String fn = nm;
+            final String fn = nm, ferr = err;
             Net.UI.post(() -> {
-                if (fid == 0) { status.setText("Не удалось открыть «Steam» — найдите игру в строке поиска"); status.setTextColor(Ui.WARN); return; }
+                if (fid == 0) { status.setText(ferr != null ? ferr : "Не удалось открыть «Steam» — найдите игру в строке поиска"); status.setTextColor(Ui.WARN); return; }
                 if (startGid == 0) { startGid = fid; startName = fn; }
                 if (gid == 0) { gid = fid; gname = fn; reload(); }
             });
